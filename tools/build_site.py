@@ -286,7 +286,7 @@ def main():
 
 ## Abstract
 
-This repository indexes **{n}** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a single identifier (**T001–{last_id}**), four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review; the delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
+This repository indexes **{n}** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a single identifier (**T001–{last_id}**), four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review (†); entries whose delay cell was adjudicated against the **full text** carry no dagger and `verified: full` in the data. The delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
 
 * * *
 
@@ -334,7 +334,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 
 ## 延时器件与电路
 
-器件与电路层的全部条目，含背景条目（标 bg）。实现方式按原文题名与摘要可判读的机理人工核定，一类工作只记其延时真正成型的环节；摘要未披露者记「待核」，不据期刊名或常识推测。标 **†** 的字段取自题名或摘要原文，尚未与全文逐项核对。延时范围为原文声明的可编程区间，未做换算以外的加工。
+器件与电路层的全部条目，含背景条目（标 bg）。实现方式按原文题名与摘要可判读的机理人工核定，一类工作只记其延时真正成型的环节；摘要未披露者记「待核」，不据期刊名或常识推测。标 **†** 的字段取自题名或摘要原文，尚未与全文逐项核对；无 † 者已按正文逐项核校（`verified: full`）。延时范围为原文声明的可编程区间，未做换算以外的加工。
 
 {table_b}
 
@@ -384,7 +384,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 | 发表时间 | 正式发表取出版时间；会议取会议时间；预印本取首版公开时间。同一工作存在预印本与正式版时只保留正式版。 |
 | 相时结构 | 依据题名与摘要判定，属**归一化标签**而非原文用语；一条工作只取一个主标签。 |
 | 层级 | 多值。器件类工作常同时涉及阵列与系统，故各层合计大于条目总数。 |
-| 延时范围 | 原文声明的可编程延时区间。标 † 者为题名中直接给出的数值，未与正文核对。 |
+| 延时范围 | 原文声明的可编程延时区间。标 † 者为题名或摘要中给出的数值，未与正文核对；无 † 者取自正文。 |
 | 频段 | 优先取原文给出的频率数值并按区间归类；仅作定性表述（“毫米波”“太赫兹”）时按键词归一；跨两个区间记「跨频段」。 |
 | 工艺／面积／功耗／位数 | 仅在原文明确给出时填写。**不做推算**，空缺以「—」表示。 |
 | 范围 | `core` 为直接研究相时阵/真时延的工作；`bg` 为提供背景的相关文献。 |
@@ -403,7 +403,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - **范围**：相时阵波束赋形的器件、电路、阵列架构、信号处理与系统研究，含延时单元与芯片、光子与漏波器件、混合波束赋形架构、波束斜视与分裂抑制、波束训练与码本、时延-相位预编码、近场宽带赋形、彩虹波束与频向映射、感知定位与通感一体化。
 - **数据来源**：条目元数据取自维护者的 Zotero 文献库（TTD 分类），经 `tools/fetch_zotero.py` 抓取、`tools/build_data.py` 归一后由 `tools/build_site.py` 生成本文。
 - **去重**：同一工作若同时存在预印本与正式版、会议版与期刊版，只保留正式发表的一条，优先级为期刊 > 会议 > 预印本。共合并 {nm} 组重复，明细见 `data/merges.csv`。
-- **核验层级**：所有条目题录信息已核；标 † 的硬件指标取自题名待与全文核对；其余指标空缺表示原文未披露或尚未核校，`data/review.csv` 给出待补字段清单。
+- **核验层级**：所有条目题录信息已核；标 † 的硬件指标取自题名或摘要、未与全文逐项核对；无 † 者取自原文正文（对应 `verified: full`，见 `data/pta.json`）；其余指标空缺表示原文未披露或尚未核校，`data/review.csv` 给出待补字段清单。
 - **剔除**：{nd} 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 

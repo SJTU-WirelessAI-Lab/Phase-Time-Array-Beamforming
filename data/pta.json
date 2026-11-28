@@ -233,10 +233,10 @@
    "nearfield": 28
   },
   "by_pt_mode": {
-   "ttd_only": 78,
+   "ttd_only": 77,
    "na": 25,
    "delay_phase": 18,
-   "joint_phase_time": 17,
+   "joint_phase_time": 18,
    "quasi_ttd": 14,
    "phase_only": 9
   },
@@ -3614,7 +3614,7 @@
    "url": "https://ieeexplore.ieee.org/document/10528972/?arnumber=10528972",
    "abstract": "The swift progression of mm-Wave phased arrays is aimed at addressing the escalating demand for high data rates and link throughput. Simultaneously, harnessing the arrays capabilities for multifunctionality, specifically in the realms of joint communication and sensing, has stimulated growing technical interests. Both facets mandate architectures that support larger modulation/beam bandwidth (BW) and are easily scalable to large arrays. However, as phased arrays use phase shifts to approximate time delays, scaling them in instantaneous BW is fundamentally limited by the beam squinting effect, especially for large-sized arrays and wide field-of-view (FoV), resulting in challenges in realizing both wideband beamforming (BF) and wideband spatial nulling (SN). In practice, wideband SN is often more critical, as broadband spatial interference rejection is essential to protect the receiver (Rx) frontends from unknown jammers. In [1], a four-element self-interference cancellation (SIC) Rx array with 320 MHz cancellation bandwidth (BW) is proposed using baseband-to-RF impedance translation. However, this cancellation BW is solely demonstrated at 0° incident angle, where the array received signals experience no time-delay difference and thus no beam squinting. In [2], a four-element MIMO Rx array with autonomous spatial filtering is proposed. However, its phase-shifter based method cannot support BF/SN with large instantaneous BW. A 500-modulated-BW four-element baseband chain with true-time-delay (TTD) based BF/SN capabilities is proposed in [3]. However, it requires sophisticated digital signal processing to set the simultaneous BF/SN angle of arrival (AoA), an approach that is not suitable for low-latency communication. In [4], SN is achieved by setting the TTD of the array elements to point toward the interferer, instead of the desirable signal, then subtracting half of the time-aligned outputs from the other half. However, these systems do not have a degree of freedom to control the BF AoA and rely on back-end digital equalization to reconstruct the desirable BF signal, an approach that is not scalable to larger arrays and is not suitable as well for low-latency communication.",
    "scope": "core",
-   "verified": "meta",
+   "verified": "full",
    "facets": {
     "layer": [
      "device"
@@ -3623,12 +3623,24 @@
      "delay_circuit"
     ],
     "pt_mode": "joint_phase_time",
-    "delay_impl": [],
+    "delay_impl": [
+     "switched_cap"
+    ],
     "band": "mmwave"
    },
-   "metrics": {},
+   "metrics": {
+    "tech": "CMOS 45 nm SOI",
+    "node_nm": 45,
+    "freq_lo_ghz": 25,
+    "freq_hi_ghz": 32,
+    "delay_max_ps": 120,
+    "res_ps": 4,
+    "area_mm2": 12.5,
+    "n_ant": 4,
+    "n_ttd": 4
+   },
    "metrics_auto": [],
-   "notes": "ETH Hua Wang 组相时共口径收发阵；摘要未披露延时单元结构，实现方式待核正文",
+   "notes": "TTD 链为 4 级级联，每级用 Gm-C 有源全通滤波 + 开关电容阵列调延时（带逐级旁路开关与工艺校准支路），模拟延时 120 ps、步进 4 ps；延时在 1–12 GHz 中频域实现，射频域由 5 位矢量调制器在 LO 上相移，故属相时联合阵；45 nm CMOS SOI，管芯 3.8×3.3 mm²，25–32 GHz 4 阵元双向收发阵（ETH/Georgia Tech，CICC 2024）",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
@@ -7355,7 +7367,7 @@
    "url": "https://link.springer.com/10.1007/s11432-025-4884-2",
    "abstract": "This paper designs a wideband phased array using a hybrid beamforming architecture that employs true-time-delay (TTD) circuits at the subarray level and phase shifters (PS) at the element level to eﬀectively mitigate beam squint. For a practical demonstration, a 1024-element large-scale array is constructed by tiling four 256-element Ku-band phased array panels, which are fed by four TTD chips. An experimental comparison is conducted between two conﬁgurations: a conventional architecture relying solely on internal phase shifters for beam steering, and the proposed hybrid architecture. The experimental results demonstrate that at a 60◦ scan angle, the proposed architecture reduces the maximum beam pointing error across an 800 MHz bandwidth from ±3.5◦ to ±1◦. This signiﬁcant improvement in scan dispersion characteristics directly translates to enhanced communication quality: when transmitting a 600 MHz bandwidth 64QAM signal, the system’s error vector magnitude (EVM) improves from an unacceptable <7% to <2%. This work validates the eﬀectiveness of the hybrid architecture for building scalable, high-performance, large-aperture phased array systems, oﬀering a critical technical pathway for the development of next-generation satellite communication and radar systems.",
    "scope": "core",
-   "verified": "meta",
+   "verified": "full",
    "facets": {
     "layer": [
      "algorithm",
@@ -7365,13 +7377,28 @@
      "hardware_sys",
      "squint_mitigation"
     ],
-    "pt_mode": "ttd_only",
-    "delay_impl": [],
+    "pt_mode": "joint_phase_time",
+    "delay_impl": [
+     "switched_line"
+    ],
     "band": "cmwave"
    },
-   "metrics": {},
+   "metrics": {
+    "tech": "CMOS 65 nm",
+    "node_nm": 65,
+    "freq_lo_ghz": 5,
+    "freq_hi_ghz": 34,
+    "delay_max_ps": 1000,
+    "res_ps": 8,
+    "bits": 7,
+    "area_mm2": 13.4,
+    "power_mw": 800,
+    "n_ant": 1024,
+    "n_ttd": 4,
+    "n_rf": 4
+   },
    "metrics_auto": [],
-   "notes": "子阵级 TTD 芯片 + 阵元级移相器的 Ku 段 1024 阵元混合阵；TTD 芯片内部延时结构摘要未披露，待核",
+   "notes": "TTD 芯片为选路式（path-selecting）开关线拓扑，65 nm 体硅、3.3 V、最大 0.8 W、封装 2.6×5.15 mm²；5–34 GHz 内延时 1 ns、7 位（步进 8 ps），10.7–12.7 GHz 群时延 RMS 误差 <2.5 ps，为作者前作 TCAS-I 2025 线延迟时的改进版；4 颗芯片分别馈 4 块 16×16 Ku 子阵，子阵内移相器以同步相位偏置补偿 TTD 量化残差（11.7 GHz 处 8 ps 折合 33.7°），属相时联合阵",
    "zotero_collections": [
     "TDD Hardware",
     "Beam Squint & Split Mitigation",

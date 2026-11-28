@@ -560,7 +560,8 @@ def build(args):
         o.update(ovr.get(rid) or {})
         if o.get("drop"):
             continue
-        for k in ("scope", "title", "venue", "venue_short", "year", "month", "notes", "first_affiliation"):
+        for k in ("scope", "title", "venue", "venue_short", "year", "month", "notes",
+                  "first_affiliation", "verified"):
             if k in o:
                 rec[k] = o[k]
         if "facets" in o:
@@ -569,7 +570,10 @@ def build(args):
             rec["metrics"].update(o["metrics"])
             # 人工补录的指标同样未经全文逐项核对，一并计入待核清单（README 标 †）
             rec["metrics_auto"] = sorted(set(rec["metrics_auto"]) | set(o["metrics"]))
-        if o.get("facets") or o.get("metrics"):
+        if o.get("verified") == "full":
+            # 已逐项核对全文的条目不再挂 †（含题名中抽取的指标）
+            rec["metrics_auto"] = []
+        elif o.get("facets") or o.get("metrics"):
             rec["verified"] = "meta"
 
         missing, inferred = [], []

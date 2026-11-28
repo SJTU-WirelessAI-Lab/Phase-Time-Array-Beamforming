@@ -154,7 +154,7 @@ QCXHG6NG:   # T059
     delay_impl: [switched_cap]
   notes: "时间交织多级开关电容（TIMS-SC），0.2–2 GHz、2.55–448.6 ns、330 ns/mm²；RFIC 2022 会议版的期刊扩展版"
 
-RV5IRWNK:   # T065
+RV5IRWNK:   # T064
   facets:
     delay_impl: [var_line]
   metrics:
@@ -164,15 +164,10 @@ RV5IRWNK:   # T065
     tech: "CMOS 40 nm"
   notes: "伸缩线（trombone）结构，3 位、125 ps，版图 1.6×0.53 mm²；驱动 1024 阵元相时混合阵"
 
-HR2TR6NY:   # T071
+HR2TR6NY:   # T070
   facets:
     delay_impl: [var_line]
   notes: "反射式结构，用 3D 可变 TTD 反射器改变波导到地的路径长度，在亚波长尺寸内实现准真时延（Nature 627: 88–94）"
-
-6UD7LY7I:   # T072
-  facets:
-    delay_impl: []
-  notes: "ETH Hua Wang 组相时共口径收发阵；摘要未披露延时单元结构，实现方式待核正文"
 
 LC2DTSYZ:   # T080
   facets:
@@ -235,11 +230,26 @@ ZHS5LC6G:   # T151
     delay_max_ps: 500
   notes: "选路式（path-selecting）TTD，标题 half-nanosecond 即约 500 ps；T 型线圈峰值电感做增益补偿"
 
-XSEUTXNT:   # T155
+XSEUTXNT:   # T154
+  verified: full
   facets:
     band: cmwave
-    delay_impl: []
-  notes: "子阵级 TTD 芯片 + 阵元级移相器的 Ku 段 1024 阵元混合阵；TTD 芯片内部延时结构摘要未披露，待核"
+    pt_mode: joint_phase_time
+    delay_impl: [switched_line]
+  metrics:
+    tech: "CMOS 65 nm"
+    node_nm: 65
+    freq_lo_ghz: 5
+    freq_hi_ghz: 34
+    delay_max_ps: 1000
+    res_ps: 8
+    bits: 7
+    area_mm2: 13.4
+    power_mw: 800
+    n_ant: 1024
+    n_ttd: 4
+    n_rf: 4
+  notes: "TTD 芯片为选路式（path-selecting）开关线拓扑，65 nm 体硅、3.3 V、最大 0.8 W、封装 2.6×5.15 mm²；5–34 GHz 内延时 1 ns、7 位（步进 8 ps），10.7–12.7 GHz 群时延 RMS 误差 <2.5 ps，为作者前作 TCAS-I 2025 线延迟时的改进版；4 颗芯片分别馈 4 块 16×16 Ku 子阵，子阵内移相器以同步相位偏置补偿 TTD 量化残差（11.7 GHz 处 8 ps 折合 33.7°），属相时联合阵"
 
 IXY4YQN5:   # T158
   facets:
@@ -251,6 +261,22 @@ IXY4YQN5:   # T158
     freq_lo_ghz: 21
     freq_hi_ghz: 31
   notes: "混合型：反射式 TTD + 两级全通网络（APN）TTD + 慢波传输线提面积效率；21–31 GHz、52.8 ps、4.8 ps 步进"
+
+6UD7LY7I:   # T071
+  verified: full
+  facets:
+    delay_impl: [switched_cap]
+  metrics:
+    tech: "CMOS 45 nm SOI"
+    node_nm: 45
+    freq_lo_ghz: 25
+    freq_hi_ghz: 32
+    delay_max_ps: 120
+    res_ps: 4
+    area_mm2: 12.5
+    n_ant: 4
+    n_ttd: 4
+  notes: "TTD 链为 4 级级联，每级用 Gm-C 有源全通滤波 + 开关电容阵列调延时（带逐级旁路开关与工艺校准支路），模拟延时 120 ps、步进 4 ps；延时在 1–12 GHz 中频域实现，射频域由 5 位矢量调制器在 LO 上相移，故属相时联合阵；45 nm CMOS SOI，管芯 3.8×3.3 mm²，25–32 GHz 4 阵元双向收发阵（ETH/Georgia Tech，CICC 2024）"
 
 # ---- 追加合并：ESSCIRC 2021 会议版 → JSSC 2022 期刊版 ----
 QXYDV32Z:   # T031

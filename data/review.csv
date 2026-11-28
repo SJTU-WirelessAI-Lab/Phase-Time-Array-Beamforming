@@ -69,7 +69,7 @@ T067,HL6WWB3H,IEEE ICNC,2024,affiliation,band?,Fast Frequency-Direction Mapping 
 T068,NHURI9ZY,IEEE JC&S,2024,affiliation,band?,Angle-of-Departure Estimation Algorithms for True-Time-Delay Antenna Arrays with
 T069,C3LR3JS7,IEEE TWC,2024,affiliation,,Fast and Accurate Terahertz Beam Management via Frequency-Dependent Beamforming
 T070,HR2TR6NY,Nature,2024,affiliation,band?,Ultra-compact quasi-true time delay for boosting wireless channel capacity
-T071,6UD7LY7I,IEEE CICC,2024,affiliation,delay_impl?,A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigati
+T071,6UD7LY7I,IEEE CICC,2024,affiliation,,A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigati
 T072,4TEZ5TAM,IEEE WCNC,2024,affiliation,,Rainbow Beams for Wideband mmWave Radar: Beam Training
 T073,T5D5LSYA,IEEE TWC,2024,affiliation,band?,Beam Squint Assisted User Localization in Near-Field Integrated Sensing and Comm
 T074,JCTAGUVJ,IEEE IWCMC,2024,affiliation,pt_mode?,Multicarrier Waveform Design for mmWave/THz Integrated Sensing and Communication
@@ -152,7 +152,7 @@ T150,ZHS5LC6G,IEEE TCAS-I,2026,affiliation,,A 6–33-GHz Half-Nanosecond True-Ti
 T151,YVK26UHK,IEEE WCNC,2026,affiliation,band?,MARBLE-Net: Learning to Localize in Multipath Environment with Adaptive Rainbow 
 T152,TMR2RD4L,arXiv,2026,affiliation,band?,"The Radon Transform, True Time Delay Beamforming, and Ultra-Wideband Antenna Arr"
 T153,8ZSXRKR4,npj Wireless Technol.,2026,affiliation,pt_mode?;band?,Volumetric beam focusing: a new paradigm in extreme MIMO
-T154,XSEUTXNT,Sci. China Inf. Sci.,2026,affiliation,delay_impl?,Design of a wideband phased array using true-time-delay and phase-shifter (TTD-P
+T154,XSEUTXNT,Sci. China Inf. Sci.,2026,affiliation,,Design of a wideband phased array using true-time-delay and phase-shifter (TTD-P
 T155,HXZDJDHR,arXiv,2026,affiliation,band?,Homomorphic Directional Beamforming with Analog True Time Delay Arrays
 T156,V6SK78AJ,IEEE ICASSP,2026,affiliation,pt_mode?;band?,Near-Field Wideband Beamforming for ISAC via Algorithm Unrolling
 T157,IXY4YQN5,IEEE IMS-RFTT,2026,affiliation,,A 0.14-mm2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Li

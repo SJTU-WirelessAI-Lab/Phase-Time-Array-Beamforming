@@ -10,7 +10,7 @@
 
 ## Abstract
 
-This repository indexes **161** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a single identifier (**T001–T161**), four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review; the delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
+This repository indexes **161** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a single identifier (**T001–T161**), four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review (†); entries whose delay cell was adjudicated against the **full text** carry no dagger and `verified: full` in the data. The delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
 
 * * *
 
@@ -54,8 +54,8 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 | 2023 | 1 | 6 | 2 | 1 | 1 | 1 | 12 |
 | 2024 | 3 | 17 | 5 | 2 | · | 2 | 29 |
 | 2025 | 5 | 20 | 4 | 3 | 3 | 7 | 42 |
-| 2026 | 5 | 13 | 4 | · | · | 6 | 28 |
-| **合计** | **17** | **78** | **18** | **14** | **9** | **25** | **161** |
+| 2026 | 6 | 12 | 4 | · | · | 6 | 28 |
+| **合计** | **18** | **77** | **18** | **14** | **9** | **25** | **161** |
 
 ![年度增长与累积](assets/fig-cumulative.png)
 
@@ -67,8 +67,8 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 
 | 代码 | 结构 | 条目数 | 含义 |
 |---|---|---|---|
-| `joint_phase_time` | 相时联合阵 | 17 | 每个阵元/子阵同时具备相移器与时延器 |
-| `ttd_only` | 纯时延阵 | 78 | 阵元仅做真时延，无相移器 |
+| `joint_phase_time` | 相时联合阵 | 18 | 每个阵元/子阵同时具备相移器与时延器 |
+| `ttd_only` | 纯时延阵 | 77 | 阵元仅做真时延，无相移器 |
 | `delay_phase` | 时延-相位预编码 | 18 | 基带或射频域联合优化相位与延时码字 |
 | `quasi_ttd` | 准真时延 | 14 | 用光子、色散、漏波等器件近似真时延 |
 | `phase_only` | 纯相移(对照) | 9 | 传统相控阵，作为斜视问题的对照组 |
@@ -78,7 +78,7 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 
 ## 延时器件与电路
 
-器件与电路层的全部条目，含背景条目（标 bg）。实现方式按原文题名与摘要可判读的机理人工核定，一类工作只记其延时真正成型的环节；摘要未披露者记「待核」，不据期刊名或常识推测。标 **†** 的字段取自题名或摘要原文，尚未与全文逐项核对。延时范围为原文声明的可编程区间，未做换算以外的加工。
+器件与电路层的全部条目，含背景条目（标 bg）。实现方式按原文题名与摘要可判读的机理人工核定，一类工作只记其延时真正成型的环节；摘要未披露者记「待核」，不据期刊名或常识推测。标 **†** 的字段取自题名或摘要原文，尚未与全文逐项核对；无 † 者已按正文逐项核校（`verified: full`）。延时范围为原文声明的可编程区间，未做换算以外的加工。
 
 | 编号 | 年份 | 首作者 | 工作 | 实现方式 | 频段 | 延时范围 | 工艺 | 面积(mm²) | 位数 | 出处 |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -102,7 +102,7 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 | [T059](https://ieeexplore.ieee.org/document/10089498/) | 2023 | Travis Forbes et al. | A 0.2–2 GHz Time-Interleaved Multistage Switched-Capacitor Delay Element Achieving 2.55–448.6 ns Programmable Delay Range and 330 ns/mm² Area Efficiency | 开关电容 | 0.2–2 GHz† | 2.55–448.6 ns† | — | — | — | IEEE JSSC |
 | [T064](https://ieeexplore.ieee.org/document/10193778/) | 2024 | Peigen Yu & Dixian Zhao | Design Considerations for Wideband Hybrid Large-Scale Antenna Array and Implementation of a 5–23-GHz CMOS True-Time-Delay Circuit | 变长线 | 5–23 GHz† | 125 ps† | CMOS 40 nm | 0.85† | 3† | IEEE TCAS-II |
 | [T070](https://www.nature.com/articles/s41586-024-07075-y) | 2024 | Bala Govind et al. | Ultra-compact quasi-true time delay for boosting wireless channel capacity | 变长线 | — | — | — | — | — | Nature |
-| [T071](https://ieeexplore.ieee.org/document/10528972/?arnumber=10528972) | 2024 | Mohamed Eleraky et al. | A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigation for Wideband Beamforming/Spatial-Nulling | 待核 | 毫米波 | — | — | — | — | IEEE CICC |
+| [T071](https://ieeexplore.ieee.org/document/10528972/?arnumber=10528972) | 2024 | Mohamed Eleraky et al. | A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigation for Wideband Beamforming/Spatial-Nulling | 开关电容 | 25–32 GHz | 120 ps | CMOS 45 nm SOI | 12.5 | — | IEEE CICC |
 | [T079](https://ieeexplore.ieee.org/document/10438862/) | 2024 | Yunli Li et al. | A Wideband Transmitarray Antenna Based on True-Time Delay Magneto-Electric Dipole Elements | 超表面/透射阵 + 天线级 | 跨频段 | — | — | — | — | IEEE TCAS-II |
 | [T104](https://ieeexplore.ieee.org/document/10858129/?arnumber=10858129) (bg) | 2025 | Changsheng You et al. | Next Generation Advanced Transceiver Technologies for 6G and Beyond | — | — | — | — | — | — | IEEE JSAC |
 | [T107](https://ycyk.spacejournal.cn/cn/article/doi/10.12347/j.ycyk.20250227005) | 2025 | HUANG Zifan | 一种面向多天线系统的高面积效率2~18 GHz真延迟电路设计 | 慢波/人工线 | 2–18 GHz† | 378 ps† | SiGe BiCMOS 0.13 µm | 2.7† | 6† | 遥测遥控 |
@@ -112,16 +112,16 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 | [T127](https://ieeexplore.ieee.org/document/11174193/) (bg) | 2025 | A. J. Mackay & G. V. Eleftheriades | Nonreciprocal Magnetless Phased-Array Antenna with Decoupled Beam Scanning | — | — | — | — | — | — | Metamaterials Congr. |
 | [T149](https://ieeexplore.ieee.org/document/11129214/) | 2026 | Mohmad Aasif Bhat & Imon Mondal | A 3–5.5 GHz Compact, Power-Efficient, Switched LC Delay-Line With 0.2–1.1 ns Delay Range | LC 交换/全通 | 3–5.5 GHz† | 0.2–1.1 ns† | CMOS 65 nm | — | — | IEEE JSSC |
 | [T150](https://ieeexplore.ieee.org/document/11202242/) | 2026 | Peigen Yu & Dixian Zhao | A 6–33-GHz Half-Nanosecond True-Time Delay Line With Gain Compensation for Wideband Large-Scale Antenna Array | 开关线 | 6–33 GHz† | 500 ps† | — | — | — | IEEE TCAS-I |
-| [T154](https://link.springer.com/10.1007/s11432-025-4884-2) | 2026 | Shan Jiang et al. | Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation | 待核 | 厘米波 | — | — | — | — | Sci. China Inf. Sci. |
+| [T154](https://link.springer.com/10.1007/s11432-025-4884-2) | 2026 | Shan Jiang et al. | Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation | 开关线 | 5–34 GHz | 1 ns | CMOS 65 nm | 13.4 | 7 | Sci. China Inf. Sci. |
 | [T157](https://ieeexplore.ieee.org/document/11602475/) | 2026 | Qingbin Li et al. | A 0.14-mm2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Lines Covering 52.8ps for 5G/B5G Carrier Aggregation | 变长线 + LC 交换/全通 + 慢波/人工线 | 21–31 GHz† | 52.8 ps† | CMOS 65 nm | 0.14† | — | IEEE IMS-RFTT |
 
 延时在哪个环节成型，决定了这一族工作的评价口径——器件看延迟带宽积与面积效率，阵列看控制维度，算法看训练开销。下表按实现机理归类，一篇工作可跨多类。
 
 | 实现方式 | 条数 | 机理要点 | 代表条目 |
 |---|---|---|---|
-| 开关线 | 3 | 以开关在若干段延时线间选路，延时离散、位数由段数决定 | T005、T021、T150 |
+| 开关线 | 4 | 以开关在若干段延时线间选路，延时离散、位数由段数决定 | T005、T021、T150、T154 |
 | 变长线 | 3 | 线长连续或准连续可变（伸缩线、反射式可变路径），面积换延时 | T064、T070、T157 |
-| 开关电容 | 2 | 多相时钟对电容充放电取样，延时由时钟相位决定，易做大延时但受时钟约束 | T024、T059 |
+| 开关电容 | 3 | 多相时钟对电容充放电取样，延时由时钟相位决定，易做大延时但受时钟约束 | T024、T059、T071 |
 | LC 交换/全通 | 4 | 交换电感-电容或全通网络，LPTV 工作，兼顾大延时与瞬时带宽 | T021、T047、T149、T157 |
 | 慢波/人工线 | 3 | 慢波线、人工传输线（ATL），靠减慢相速在有限长度内换取延时 | T005、T107、T157 |
 | 基带数字 | 3 | 延时在基带或离散时间域完成，随工艺缩放，需 ADC/DAC 支撑 | T007、T009、T048 |
@@ -268,7 +268,7 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 | [T142](https://ieeexplore.ieee.org/document/11721147/) | 2026 | Do Ngoc Tuan et al. | Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Links | 时延-相位预编码 | THz | IEEE CL |
 | [T147](https://ieeexplore.ieee.org/document/11339963/) | 2026 | Damir Salakhov et al. | TTD-Based Hybrid Beamforming for Multi-User Near-Field Communications: A Riemannian Optimization Approach | 纯时延阵 | — | IEEE OJ-COMS |
 | [T153](https://www.nature.com/articles/s44459-026-00026-1) | 2026 | Bitan Banerjee et al. | Volumetric beam focusing: a new paradigm in extreme MIMO | 不涉及 | — | npj Wireless Technol. |
-| [T154](https://link.springer.com/10.1007/s11432-025-4884-2) | 2026 | Shan Jiang et al. | Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation | 纯时延阵 | 厘米波 | Sci. China Inf. Sci. |
+| [T154](https://link.springer.com/10.1007/s11432-025-4884-2) | 2026 | Shan Jiang et al. | Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation | 相时联合阵 | 厘米波 | Sci. China Inf. Sci. |
 
 * * *
 
@@ -333,7 +333,7 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 | 发表时间 | 正式发表取出版时间；会议取会议时间；预印本取首版公开时间。同一工作存在预印本与正式版时只保留正式版。 |
 | 相时结构 | 依据题名与摘要判定，属**归一化标签**而非原文用语；一条工作只取一个主标签。 |
 | 层级 | 多值。器件类工作常同时涉及阵列与系统，故各层合计大于条目总数。 |
-| 延时范围 | 原文声明的可编程延时区间。标 † 者为题名中直接给出的数值，未与正文核对。 |
+| 延时范围 | 原文声明的可编程延时区间。标 † 者为题名或摘要中给出的数值，未与正文核对；无 † 者取自正文。 |
 | 频段 | 优先取原文给出的频率数值并按区间归类；仅作定性表述（“毫米波”“太赫兹”）时按键词归一；跨两个区间记「跨频段」。 |
 | 工艺／面积／功耗／位数 | 仅在原文明确给出时填写。**不做推算**，空缺以「—」表示。 |
 | 范围 | `core` 为直接研究相时阵/真时延的工作；`bg` 为提供背景的相关文献。 |
@@ -514,7 +514,7 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 - **范围**：相时阵波束赋形的器件、电路、阵列架构、信号处理与系统研究，含延时单元与芯片、光子与漏波器件、混合波束赋形架构、波束斜视与分裂抑制、波束训练与码本、时延-相位预编码、近场宽带赋形、彩虹波束与频向映射、感知定位与通感一体化。
 - **数据来源**：条目元数据取自维护者的 Zotero 文献库（TTD 分类），经 `tools/fetch_zotero.py` 抓取、`tools/build_data.py` 归一后由 `tools/build_site.py` 生成本文。
 - **去重**：同一工作若同时存在预印本与正式版、会议版与期刊版，只保留正式发表的一条，优先级为期刊 > 会议 > 预印本。共合并 9 组重复，明细见 `data/merges.csv`。
-- **核验层级**：所有条目题录信息已核；标 † 的硬件指标取自题名待与全文核对；其余指标空缺表示原文未披露或尚未核校，`data/review.csv` 给出待补字段清单。
+- **核验层级**：所有条目题录信息已核；标 † 的硬件指标取自题名或摘要、未与全文逐项核对；无 † 者取自原文正文（对应 `verified: full`，见 `data/pta.json`）；其余指标空缺表示原文未披露或尚未核校，`data/review.csv` 给出待补字段清单。
 - **剔除**：2 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 
