@@ -1,0 +1,673 @@
+#!/usr/bin/env python
+# -*- coding: utf-8 -*-
+"""build_data.py -- 归一化 Zotero 元数据，产出 data/pta.json。
+
+流程：清洗非文献条目 -> 去重合并 -> 按发表时间编号 T001.. -> 推断 facet -> 写盘
+所有推断字段在 review.csv 中标出，便于人工回填；不做任何数值推算。
+"""
+
+import argparse
+import collections
+import datetime
+import difflib
+import json
+import os
+import re
+import sys
+
+import yaml
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(HERE, ".."))
+RAW = os.path.join(ROOT, "data", "raw", "zotero-items.json")
+OUT = os.path.join(ROOT, "data", "pta.json")
+REVIEW = os.path.join(ROOT, "data", "review.csv")
+MERGES = os.path.join(ROOT, "data", "merges.csv")
+
+TYPE_RANK = {"journalArticle": 3, "conferencePaper": 2, "preprint": 1}
+TYPE_NAME = {"journalArticle": "journal", "conferencePaper": "conference", "preprint": "preprint"}
+
+VENUE_SHORT = {
+    "IEEE Transactions on Wireless Communications": "IEEE TWC",
+    "IEEE Transactions on Communications": "IEEE TCOM",
+    "IEEE Transactions on Signal Processing": "IEEE TSP",
+    "IEEE Journal on Selected Areas in Communications": "IEEE JSAC",
+    "IEEE Journal of Solid-State Circuits": "IEEE JSSC",
+    "IEEE Transactions on Circuits and Systems I: Regular Papers": "IEEE TCAS-I",
+    "IEEE Transactions on Circuits and Systems II: Express Briefs": "IEEE TCAS-II",
+    "IEEE Transactions on Microwave Theory and Techniques": "IEEE TMTT",
+    "IEEE Transactions on Antennas and Propagation": "IEEE TAP",
+    "IEEE Transactions on Terahertz Science and Technology": "IEEE TTHz",
+    "IEEE Transactions on Vehicular Technology": "IEEE TVT",
+    "IEEE Transactions on Broadcasting": "IEEE TBC",
+    "IEEE Microwave Magazine": "IEEE Microwave Mag.",
+    "IEEE Communications Magazine": "IEEE Commun. Mag.",
+    "IEEE Wireless Communications Letters": "IEEE WCL",
+    "IEEE Communications Letters": "IEEE CL",
+    "IEEE Internet of Things Journal": "IEEE IoT-J",
+    "IEEE Open Journal of the Communications Society": "IEEE OJ-COMS",
+    "IEEE Signal Processing Magazine": "IEEE SPM",
+    "IEEE Circuits and Systems Magazine": "IEEE CAS Mag.",
+    "IEEE Access": "IEEE Access",
+    "Proceedings of the IEEE": "Proc. IEEE",
+    "npj Wireless Technology": "npj Wireless Technol.",
+    "Nature Communications": "Nat. Commun.",
+    "Nature": "Nature",
+    "Optics Express": "Opt. Express",
+    "Science China Information Sciences": "Sci. China Inf. Sci.",
+    "IEEE Transactions on Emerging Topics in Computational Intelligence": "IEEE TETCI",
+    "Transactions on Emerging Telecommunications Technologies": "ETT",
+    "Wireless Personal Communications": "Wireless Pers. Commun.",
+    "电子与信息学报": "电子与信息学报",
+    "遥测遥控": "遥测遥控",
+}
+
+CONF_PATTERNS = [
+    (r"GLOBECOM", "IEEE GLOBECOM"),
+    (r"\bICC\b|International Conference on Communications", "IEEE ICC"),
+    (r"WCNC", "IEEE WCNC"),
+    (r"VTC", "IEEE VTC"),
+    (r"Asilomar", "Asilomar"),
+    (r"ICASSP", "IEEE ICASSP"),
+    (r"SPAWC", "IEEE SPAWC"),
+    (r"INFOCOM", "IEEE INFOCOM"),
+    (r"MobiCom|Mobile Computing and Networking", "ACM MobiCom"),
+    (r"SenSys|Embedded Network Sensor", "ACM SenSys"),
+    (r"MobiHoc|Mobile Networks and Mobile Computing", "ACM MobiHoc"),
+    (r"CICC", "IEEE CICC"),
+    (r"RFIC|Radio Frequency Integrated Circuits", "IEEE RFIC"),
+    (r"ISSCC|Solid- State Circuits Conference", "IEEE ISSCC"),
+    (r"ESSCIRC", "IEEE ESSCIRC"),
+    (r"RFTT|Radio Frequency Technology", "IEEE IMS-RFTT"),
+    (r"EuCAP", "EuCAP"),
+    (r"COMCAS", "IEEE COMCAS"),
+    (r"ICNC|Computing, Networking and Communications", "IEEE ICNC"),
+    (r"ICCC", "IEEE/CIC ICCC"),
+    (r"JC&S|Joint Communications & Sensing", "IEEE JC&S"),
+    (r"ICOIN", "IEEE ICOIN"),
+    (r"iWEM", "IEEE iWEM"),
+    (r"CAMA|Antenna Measurements", "IEEE CAMA"),
+    (r"AUTEEE", "IEEE AUTEEE"),
+    (r"ICVADV", "IEEE ICVADV"),
+    (r"ACP/POEM|Asia Communications and Photonics", "ACP/POEM"),
+    (r"IWCMC", "IEEE IWCMC"),
+    (r"Metamaterials", "Metamaterials Congr."),
+    (r"VLSI", "IEEE Symp. VLSI Circuits"),
+]
+
+SUP = {"1": "\u00b9", "2": "\u00b2", "3": "\u00b3"}
+
+
+def load_taxonomy():
+    with open(os.path.join(ROOT, "data", "taxonomy.yml"), encoding="utf-8") as fh:
+        return yaml.safe_load(fh)
+
+
+def load_overrides():
+    p = os.path.join(ROOT, "data", "overrides.yml")
+    if not os.path.exists(p):
+        return {}
+    with open(p, encoding="utf-8") as fh:
+        return yaml.safe_load(fh) or {}
+
+
+def clean_text(s):
+    if not s:
+        return ""
+    s = s.replace("&amp;", "&").replace("&lt;", "<").replace("&gt;", ">")
+    s = re.sub(r"<sup>\s*([123])\s*</sup>", lambda m: SUP[m.group(1)], s)
+    s = re.sub(r"<sub>\s*([0-9])\s*</sub>", lambda m: m.group(1), s)
+    s = re.sub(r"<[^>]+>", "", s)
+    s = s.replace("\u2009", " ").replace("\xa0", " ")
+    s = re.sub(r"\s+([\u00b2\u00b3])", r"\1", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def norm_title(s):
+    s = clean_text(s).lower()
+    s = s.replace("\u2013", "-").replace("\u2014", "-").replace("\u2212", "-")
+    return re.sub(r"[^a-z0-9]", "", s)
+
+
+def parse_date(meta, data):
+    cands = [meta.get("parsedDate"), data.get("date"), data.get("dateAdded")]
+    for raw in cands:
+        if not raw:
+            continue
+        m = re.search(r"(19|20)\d{2}", str(raw))
+        if not m:
+            continue
+        year = int(m.group(0))
+        mm = re.search(r"(19|20)\d{2}[-/\.](\d{1,2})", str(raw))
+        month = int(mm.group(2)) if mm else None
+        if month and not 1 <= month <= 12:
+            month = None
+        return year, month
+    return None, None
+
+
+def venue_of(data):
+    t = data.get("itemType")
+    if t == "journalArticle":
+        return clean_text(data.get("publicationTitle") or data.get("bookTitle") or "")
+    if t == "conferencePaper":
+        return clean_text(data.get("proceedingsTitle") or data.get("conferenceName") or "")
+    if t == "preprint":
+        return clean_text(data.get("repository") or data.get("publicationTitle") or "arXiv")
+    return clean_text(data.get("publicationTitle") or data.get("proceedingsTitle") or "")
+
+
+def venue_short_of(venue, vtype):
+    if not venue:
+        return "—"
+    for full, short in VENUE_SHORT.items():
+        if venue.strip().lower() == full.lower():
+            return short
+    if vtype == "conference":
+        for pat, short in CONF_PATTERNS:
+            if re.search(pat, venue, re.I):
+                return short
+    if vtype == "preprint":
+        return "arXiv"
+    for full, short in VENUE_SHORT.items():
+        if full.lower() in venue.lower():
+            return short
+    return venue if len(venue) <= 28 else venue[:26] + "…"
+
+
+def creators_of(data):
+    out = []
+    for c in data.get("creators", []) or []:
+        if c.get("creatorType") not in (None, "author"):
+            continue
+        name = c.get("name") or ("%s %s" % (c.get("firstName", ""), c.get("lastName", ""))).strip()
+        if name:
+            out.append(re.sub(r"\s+", " ", name).strip())
+    return out
+
+
+def doi_of(data):
+    d = (data.get("DOI") or "").strip()
+    if d:
+        return d
+    m = re.search(r"arXiv:\s*([0-9]{4}\.[0-9]{4,5})", data.get("extra", "") or "", re.I)
+    if m:
+        return "10.48550/arXiv." + m.group(1)
+    return ""
+
+
+def band_class(v):
+    if v is None:
+        return None
+    if v < 7:
+        return "sub6"
+    if v < 100:
+        return "mmwave"
+    if v < 300:
+        return "subthz"
+    return "thz"
+
+
+FREQ_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*(?:[-\u2013~]|\bto\b)?\s*(\d+(?:\.\d+)?)?\s*[-\u2013]?\s*(GHz|THz)",
+    re.I)
+DELAY_RE = re.compile(
+    r"(\d+(?:\.\d+)?)\s*(?:[-\u2013~]|\bto\b)?\s*(\d+(?:\.\d+)?)?\s*[-\s]?(ps|ns|\u00b5s|us)\b",
+    re.I)
+AREA_RE = re.compile(r"(\d+(?:\.\d+)?)\s*[-\s]?mm\s*(\u00b2|2|\^2)")
+POWER_RE = re.compile(r"(\d+(?:\.\d+)?)\s*mW\b", re.I)
+BIT_RE = re.compile(r"(\d+)\s*[-\s]?[Bb]it\b")
+
+
+def extract_title_metrics(title):
+    """只从题名逐字摘录数值，不做任何换算推断。返回 (metrics, 字段名列表)。"""
+    m, auto = {}, []
+    t = (title or "").replace("\u2009", " ")
+
+    dm = DELAY_RE.search(t)
+    if dm and "/mm" not in t[dm.end():dm.end() + 4]:
+        unit = dm.group(3).lower()
+        scale = {"ps": 1.0, "ns": 1e3, "\u00b5s": 1e6, "us": 1e6}[unit]
+        lo = float(dm.group(1)) * scale
+        hi = float(dm.group(2)) * scale if dm.group(2) else lo
+        m["delay_min_ps"] = round(min(lo, hi), 1)
+        m["delay_max_ps"] = round(max(lo, hi), 1)
+        auto += ["delay_min_ps", "delay_max_ps"]
+
+    fr = FREQ_RE.search(t)
+    if fr:
+        unit = fr.group(3).lower()
+        mult = 1000.0 if unit == "thz" else 1.0
+        lo = float(fr.group(1)) * mult
+        hi = float(fr.group(2)) * mult if fr.group(2) else lo
+        m["freq_lo_ghz"] = round(min(lo, hi), 2)
+        m["freq_hi_ghz"] = round(max(lo, hi), 2)
+        auto += ["freq_lo_ghz", "freq_hi_ghz"]
+
+    am = AREA_RE.search(t)
+    if am:
+        m["area_mm2"] = float(am.group(1))
+        auto.append("area_mm2")
+
+    pm = POWER_RE.search(t)
+    if pm:
+        m["power_mw"] = float(pm.group(1))
+        auto.append("power_mw")
+
+    bm = BIT_RE.search(t)
+    if bm:
+        m["bits"] = int(bm.group(1))
+        auto.append("bits")
+    return m, auto
+
+
+def _numeric_band(blob):
+    vals = []
+    for lo, hi, unit in FREQ_RE.findall(blob or ""):
+        mult = 1000.0 if unit.lower() == "thz" else 1.0
+        a = float(lo) * mult
+        b = float(hi) * mult if hi else a
+        vals.append((min(a, b), max(a, b)))
+    if not vals:
+        return None
+    lo = min(v[0] for v in vals)
+    hi = max(v[1] for v in vals)
+    ca, cb = band_class(lo), band_class(hi)
+    if ca is None:
+        return None
+    return ca if ca == cb else "multi"
+
+
+def _keyword_band(blob, bkw):
+    low = squeeze(blob)
+    hits = []
+    for cls, words in (bkw or {}).items():
+        for w in words:
+            if squeeze(w) in low:
+                hits.append(cls)
+                break
+    hits = list(dict.fromkeys(hits))
+    if not hits:
+        return None
+    return hits[0] if len(hits) == 1 else "multi"
+
+
+def infer_band(title, abstract, tax=None):
+    for blob in (title, abstract):
+        b = _numeric_band(blob)
+        if b:
+            return b
+    bkw = (tax or {}).get("band_keywords") or {}
+    for blob in (title, abstract):
+        b = _keyword_band(blob, bkw)
+        if b:
+            return b
+    return "na"
+
+
+def squeeze(text):
+    """统一连字符、大小写与空白，便于关键词命中（delay-line == delay line）。"""
+    s = (text or "").lower()
+    s = re.sub(r"[-/\u2010-\u2015\u2212]", " ", s)
+    return re.sub(r"\s+", " ", s).strip()
+
+
+def hit(text, words):
+    low = squeeze(text)
+    return any(squeeze(w) in low for w in words)
+
+
+PHASE_ONLY_KW = ["phase shifter", "phase shifting", "phased array", "phase only",
+                 "analog beamforming", "phase shifter based"]
+
+
+def infer_pt_mode(text, tax):
+    for mode, words in (tax.get("pt_mode_keywords") or {}).items():
+        if hit(text, words):
+            return mode
+    if hit(text, PHASE_ONLY_KW):
+        return "phase_only"
+    return "na"
+
+
+def infer_delay_impl(text, tax):
+    out = []
+    for impl, words in (tax.get("delay_impl_keywords") or {}).items():
+        if hit(text, words):
+            out.append(impl)
+    return out
+
+
+STOPWORDS = set("""a an the for with of in on and or via to using based under over
+from by at as is are be its their this that into toward towards new""".split())
+
+
+def sig_tokens(title):
+    toks = re.findall(r"[a-z0-9]+", clean_text(title).lower())
+    return {t for t in toks if t not in STOPWORDS}
+
+
+def content_differs(a, b):
+    """两标题是否存在实质词元差异（如 3D 与非 3D、radar 与非 radar）。"""
+    ta, tb = sig_tokens(a), sig_tokens(b)
+    diff = (ta - tb) | (tb - ta)
+    return bool(diff)
+
+
+def build(args):
+    tax = load_taxonomy()
+    ovr = load_overrides()
+    with open(RAW, encoding="utf-8") as fh:
+        payload = json.load(fh)
+    raw_items = payload["items"]
+    dropped = []
+
+    records = []
+    for it in raw_items:
+        d = it.get("data", {})
+        t = d.get("itemType", "")
+        if t not in TYPE_RANK:
+            dropped.append({"key": it.get("key"), "why": "非文献条目(%s)" % t,
+                            "title": clean_text(d.get("title"))[:90]})
+            continue
+        year, month = parse_date(it.get("meta", {}), d)
+        title = clean_text(d.get("title"))
+        venue = venue_of(d)
+        rec = {
+            "zotero_key": it["key"],
+            "title": title,
+            "authors": creators_of(d),
+            "venue": venue or ("arXiv" if t == "preprint" else ""),
+            "venue_short": venue_short_of(venue, TYPE_NAME.get(t, "other")),
+            "venue_type": TYPE_NAME.get(t, "other"),
+            "year": year,
+            "month": month,
+            "doi": doi_of(d),
+            "url": (d.get("url") or "").strip(),
+            "abstract": clean_text(d.get("abstractNote")),
+            "zotero_collections": list(d.get("collections") or []),
+            "_rank": TYPE_RANK.get(t, 0),
+        }
+        records.append(rec)
+
+    # ---- 去重：同 DOI 或标题相似度 >= 0.90 ----
+    n = len(records)
+    parent = list(range(n))
+
+    def find(i):
+        while parent[i] != i:
+            parent[i] = parent[parent[i]]
+            i = parent[i]
+        return i
+
+    def union(i, j):
+        ri, rj = find(i), find(j)
+        if ri != rj:
+            parent[rj] = ri
+
+    norms = [norm_title(r["title"]) for r in records]
+    probable = []
+    for i in range(n):
+        for j in range(i + 1, n):
+            if records[i]["doi"] and records[i]["doi"].lower() == records[j]["doi"].lower():
+                union(i, j)
+                continue
+            if not norms[i] or not norms[j]:
+                continue
+            if abs(len(norms[i]) - len(norms[j])) > 40:
+                continue
+            r = difflib.SequenceMatcher(None, norms[i], norms[j]).ratio()
+            # 自动合并仅限可判定的情形，避免把同一作者的两篇不同工作并成一条
+            if r >= 0.99:
+                if content_differs(records[i]["title"], records[j]["title"]):
+                    probable.append((r, records[i], records[j]))
+                else:
+                    union(i, j)
+            elif r >= 0.90 and "preprint" in (records[i]["venue_type"], records[j]["venue_type"]):
+                union(i, j)
+            elif r >= 0.82:
+                probable.append((r, records[i], records[j]))
+
+    clusters = collections.defaultdict(list)
+    for i in range(n):
+        clusters[find(i)].append(records[i])
+
+    merged = []
+    merge_rows = []
+    for root, members in clusters.items():
+        members.sort(key=lambda r: (r["_rank"], r["year"] or 0, r["month"] or 0), reverse=True)
+        keep = dict(members[0])
+        if len(members) > 1:
+            keys = [m["zotero_key"] for m in members[1:]]
+            keep["merged_from"] = keys
+            merge_rows.append([keep["zotero_key"], keep["venue_short"], keep["year"],
+                               ";".join(keys),
+                               " | ".join(m["venue_short"] + " " + str(m["year"]) for m in members[1:])])
+            for m in members[1:]:
+                keep["zotero_collections"] = sorted(set(keep["zotero_collections"]) | set(m["zotero_collections"]))
+                for extra_field in ("doi", "url"):
+                    if not keep.get(extra_field) and m.get(extra_field):
+                        keep[extra_field] = m[extra_field]
+                keep["authors"] = keep["authors"] or m["authors"]
+        merged.append(keep)
+
+    # ---- 人工合并：overrides.yml 中显式声明 merge_into 的条目并入目标条 ----
+    by_key = {r["zotero_key"]: r for r in merged}
+    drop_keys = []
+    for src_key, o in ovr.items():
+        if not isinstance(o, dict) or "merge_into" not in o:
+            continue
+        tgt, src = by_key.get(o["merge_into"]), by_key.get(src_key)
+        if not tgt or not src or tgt is src:
+            print("[warn] merge_into 目标或源不存在: %s -> %s" % (src_key, o["merge_into"]))
+            continue
+        tgt["merged_from"] = list(tgt.get("merged_from") or []) + [src_key] + list(src.get("merged_from") or [])
+        tgt["zotero_collections"] = sorted(set(tgt["zotero_collections"]) | set(src["zotero_collections"]))
+        for f in ("doi", "url"):
+            if not tgt.get(f) and src.get(f):
+                tgt[f] = src[f]
+        if not tgt["authors"]:
+            tgt["authors"] = src["authors"]
+        if not tgt.get("year") and src.get("year"):
+            tgt["year"], tgt["month"] = src["year"], src.get("month")
+        drop_keys.append(src_key)
+        merge_rows.append([tgt["zotero_key"], tgt["venue_short"], tgt["year"], src_key,
+                           "manual: " + str(o.get("merge_note", "同一工作的另一版本"))])
+    if drop_keys:
+        merged = [r for r in merged if r["zotero_key"] not in drop_keys]
+    kept = {r["zotero_key"] for r in merged}
+    probable = [p for p in probable
+                if p[1]["zotero_key"] in kept and p[2]["zotero_key"] in kept]
+
+    # ---- 排序与编号 ----
+    def sort_key(r):
+        y = r["year"] or 9999
+        m = r["month"] or 1
+        return (y, m, r["title"].lower())
+
+    merged.sort(key=sort_key)
+
+    col2name = {}
+    for c in payload.get("collections", []):
+        col2name[c["key"]] = c["name"]
+
+    zmap = tax.get("zotero_map") or {}
+    core_cols = set((tax.get("scope_rules") or {}).get("core_collections") or [])
+    core_kw = (tax.get("scope_rules") or {}).get("core_keywords") or []
+
+    final, review_rows = [], []
+    for idx, r in enumerate(merged, 1):
+        rid = "T%03d" % idx
+        text = " ".join([r["title"], r["abstract"]])
+        layers, funcs = set(), set()
+        for ck in r["zotero_collections"]:
+            m = zmap.get(ck)
+            if not m:
+                continue
+            for v in m.get("layer") or []:
+                layers.add(v)
+            for v in m.get("function") or []:
+                funcs.add(v)
+        scope = "core" if (set(r["zotero_collections"]) & core_cols or hit(text, core_kw)) else "bg"
+        if not layers:
+            layers = {"system"} if scope == "bg" else {"algorithm"}
+        if not funcs:
+            funcs = {"fundamentals"}
+
+        pt_mode = infer_pt_mode(text, tax)
+        delay_impl = infer_delay_impl(text, tax)
+        tmetrics, tauto = extract_title_metrics(r["title"])
+        band = infer_band(r["title"], r["abstract"], tax)
+
+        rec = {
+            "id": rid,
+            "zotero_key": r["zotero_key"],
+            "merged_from": r.get("merged_from", []),
+            "title": r["title"],
+            "authors": r["authors"],
+            "first_author": r["authors"][0] if r["authors"] else "",
+            "first_affiliation": "",
+            "venue": r["venue"],
+            "venue_short": r["venue_short"],
+            "venue_type": r["venue_type"],
+            "year": r["year"],
+            "month": r["month"],
+            "sort_date": "%04d-%02d-01" % (r["year"] or 0, r["month"] or 1),
+            "doi": r["doi"],
+            "url": r["url"],
+            "abstract": r["abstract"],
+            "scope": scope,
+            "verified": "meta",
+            "facets": {
+                "layer": sorted(layers),
+                "function": sorted(funcs),
+                "pt_mode": pt_mode,
+                "delay_impl": delay_impl,
+                "band": band,
+            },
+            "metrics": dict(tmetrics),
+            "metrics_auto": list(tauto),
+            "notes": "",
+            "zotero_collections": [col2name.get(c, c) for c in r["zotero_collections"]],
+        }
+
+        # 人工覆盖层
+        o = dict(ovr.get(r["zotero_key"]) or {})
+        o.update(ovr.get(rid) or {})
+        if o.get("drop"):
+            continue
+        for k in ("scope", "title", "venue", "venue_short", "year", "month", "notes", "first_affiliation"):
+            if k in o:
+                rec[k] = o[k]
+        if "facets" in o:
+            rec["facets"].update(o["facets"])
+        if "metrics" in o:
+            rec["metrics"].update(o["metrics"])
+
+        missing, inferred = [], []
+        if not rec["year"]:
+            missing.append("year")
+        if not rec["doi"]:
+            missing.append("doi")
+        if not rec["venue"]:
+            missing.append("venue")
+        if not rec["first_author"]:
+            missing.append("author")
+        if rec["facets"]["pt_mode"] == "na":
+            inferred.append("pt_mode?")
+        if rec["facets"]["band"] == "na":
+            inferred.append("band?")
+        if not rec["facets"]["delay_impl"]:
+            inferred.append("delay_impl?")
+        if not rec["first_affiliation"]:
+            missing.append("affiliation")
+        review_rows.append([rid, r["zotero_key"], rec["venue_short"], rec["year"] or "",
+                            ";".join(missing), ";".join(inferred), rec["title"][:80]])
+
+        final.append(rec)
+
+    # ---- 统计 ----
+    def tally(keyf):
+        return dict(collections.Counter(keyf(x) for x in final).most_common())
+
+    by_year = collections.Counter()
+    for x in final:
+        if x["year"]:
+            by_year[x["year"]] += 1
+
+    stats = {
+        "count": len(final),
+        "count_core": sum(1 for x in final if x["scope"] == "core"),
+        "count_bg": sum(1 for x in final if x["scope"] == "bg"),
+        "year_min": min([x["year"] for x in final if x["year"]] or [0]),
+        "year_max": max([x["year"] for x in final if x["year"]] or [0]),
+        "years_active": len(by_year),
+        "by_year": dict(sorted(by_year.items())),
+        "by_venue_type": tally(lambda x: x["venue_type"]),
+        "by_layer": {},
+        "by_function": {},
+        "by_pt_mode": tally(lambda x: x["facets"]["pt_mode"]),
+        "by_band": tally(lambda x: x["facets"]["band"]),
+        "by_scope": tally(lambda x: x["scope"]),
+        "top_venues": dict(collections.Counter(x["venue_short"] for x in final).most_common(12)),
+        "top_authors": dict(collections.Counter(x["first_author"] for x in final if x["first_author"]).most_common(12)),
+        "dedup_merged": len(merge_rows),
+        "dropped": len(dropped),
+    }
+    for x in final:
+        for l in x["facets"]["layer"]:
+            stats["by_layer"][l] = stats["by_layer"].get(l, 0) + 1
+        for f in x["facets"]["function"]:
+            stats["by_function"][f] = stats["by_function"].get(f, 0) + 1
+
+    out = {
+        "meta": {
+            "name_zh": tax["meta"]["name_zh"],
+            "name_en": tax["meta"]["name_en"],
+            "version": tax["meta"]["version"],
+            "generated": datetime.date.today().isoformat(),
+            "source": "Zotero collection TTD (QI98LGJR)",
+            "unit_note": "「—」表示原文未披露或尚未核校，不做推算。",
+        },
+        "taxonomy": {k: v for k, v in tax.items()
+                     if k in ("layer", "function", "pt_mode", "delay_impl", "band", "scope")},
+        "stats": stats,
+        "records": final,
+    }
+
+    with open(OUT, "w", encoding="utf-8") as fh:
+        json.dump(out, fh, ensure_ascii=False, indent=1)
+
+    with open(REVIEW, "w", encoding="utf-8-sig", newline="") as fh:
+        w = csv_writer(fh)
+        w.writerow(["id", "zotero_key", "venue_short", "year", "missing", "inferred", "title"])
+        w.writerows(review_rows)
+
+    with open(MERGES, "w", encoding="utf-8-sig", newline="") as fh:
+        w = csv_writer(fh)
+        w.writerow(["kept_key", "kept_venue", "kept_year", "merged_keys", "merged_versions"])
+        w.writerows(merge_rows)
+        for ratio, a, b in probable[:40]:
+            w.writerow(["PROBABLE? %.2f" % ratio, a["venue_short"], a["year"],
+                        a["zotero_key"] + " vs " + b["zotero_key"],
+                        a["title"][:60] + " || " + b["title"][:60]])
+
+    print("[ok] records=%d core=%d bg=%d merged=%d dropped=%d"
+          % (stats["count"], stats["count_core"], stats["count_bg"],
+             stats["dedup_merged"], stats["dropped"]))
+    print("[ok] years %s-%s | pt_mode=%s" % (stats["year_min"], stats["year_max"],
+                                             list(stats["by_pt_mode"].items())))
+    print("[ok] ->", OUT)
+    if dropped:
+        print("[warn] dropped %d non-literature items (see review.csv)" % len(dropped))
+
+
+def csv_writer(fh):
+    import csv
+    return csv.writer(fh)
+
+
+if __name__ == "__main__":
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--raw", default=RAW)
+    build(ap.parse_args())

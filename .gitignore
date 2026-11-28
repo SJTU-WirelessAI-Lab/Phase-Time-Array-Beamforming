@@ -1,0 +1,10 @@
+_scratch/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.venv/
+node_modules/
+data/raw/*.csv
+data/raw/*.json
+!data/raw/.gitkeep

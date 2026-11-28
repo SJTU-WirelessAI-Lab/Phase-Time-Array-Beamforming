@@ -1,0 +1,31 @@
+相时阵波束赋形索引 · Phase Time Array Beamforming: An Index
+Copyright (c) 2026 Jianhua Mo and SJTU Wireless AI Lab
+
+本仓库采用数据与代码分离的双许可（dual licensing）。
+
+一、数据与文档 —— CC BY 4.0
+适用范围：data/pta.json、data/taxonomy.yml、data/schema.json、assets/data.js、
+README.md 及文内各表、assets/fig-*.png。
+
+本部分采用知识共享 署名 4.0 国际许可协议（Creative Commons Attribution 4.0
+International, CC BY 4.0）。许可全文见：
+https://creativecommons.org/licenses/by/4.0/legalcode
+中文摘要见：
+https://creativecommons.org/licenses/by/4.0/deed.zh
+
+在该许可下，您可以复制、再分发、改编本数据，并可用于商业目的，条件是：
+  1. 署名：给出作者、来源链接与许可链接；
+  2. 注明是否作出修改。
+
+建议署名格式：
+  数据来源：Jianhua Mo, SJTU Wireless AI Lab, "Phase Time Array Beamforming:
+  An Index" (2026), https://github.com/SJTU-WirelessAI-Lab/Phase-Time-Array-Beamforming,
+  许可 CC BY 4.0。
+
+二、站点代码 —— MIT
+适用范围：index.html、assets/app.js、assets/style.css、tools/*.py、
+.github/workflows/*。许可全文见 LICENSE-CODE。
+
+三、第三方权利
+条目中的论文题目、作者、出版信息等事实性内容，其权利仍归各原文作者与出版方，
+不在本许可授权范围内。

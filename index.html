@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>相时阵波束赋形索引 · Phase Time Array Beamforming</title>
+<meta name="description" content="相时阵（TTD / JPTA / 时延-相位预编码）波束赋形文献索引：器件、阵列架构、算法与系统。">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <p class="kicker">SJTU Wireless AI Lab · 文献索引</p>
+    <h1>相时阵波束赋形索引</h1>
+    <p class="subtitle">Phase Time Array Beamforming: An Index</p>
+    <p class="lede">统一编号、四个正交维度，覆盖真时延器件与电路、阵列架构、波束训练与彩虹波束、时延-相位预编码、近场宽带赋形与感知定位。</p>
+    <ul class="stats" id="stats"></ul>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="controls" aria-label="筛选">
+    <div class="search-row">
+      <input id="q" type="search" placeholder="搜索题名、作者、出处、编号…" autocomplete="off">
+      <div class="viewtoggle" role="tablist">
+        <button id="view-card" class="on" role="tab" aria-selected="true">卡片</button>
+        <button id="view-table" role="tab" aria-selected="false">表格</button>
+      </div>
+    </div>
+    <div class="facetbar" id="facets"></div>
+  </section>
+
+  <div class="resultline">
+    <span id="count">—</span>
+    <button id="reset" class="linkbtn">清除筛选</button>
+  </div>
+
+  <section id="grid" class="grid" aria-live="polite"></section>
+  <div class="morewrap" id="morewrap" hidden><button id="more" class="chip">显示更多</button></div>
+  <section id="tablewrap" class="tablewrap" hidden></section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p class="cite"><strong>引用</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).</p>
+    <p class="meta">数据 CC BY 4.0 · 站点代码 MIT · 标 † 的指标取自论文题名，待与全文核对；“—” 表示原文未披露或尚未核校。</p>
+  </div>
+</footer>
+
+<script src="assets/data.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
