@@ -8,7 +8,7 @@
   var TAX = DATA.taxonomy || {};
   var S = DATA.stats || {};
 
-  var state = { q: "", layer: null, pt: null, func: null, band: null, scope: null, view: "card", sort: "id", dir: 1, limit: 48 };
+  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, view: "card", sort: "id", dir: 1, limit: 48 };
 
   var $ = function (id) { return document.getElementById(id); };
 
@@ -49,6 +49,12 @@
     return (t && (t.zh || t)) || key;
   }
 
+  function implStr(r) {
+    var v = (r.facets && r.facets.delay_impl) || [];
+    if (!v.length) return "—";
+    return v.map(function (k) { return esc(label("delay_impl", k)); }).join(" + ");
+  }
+
   function authorStr(r) {
     var a = r.authors || [];
     if (!a.length) return "—";
@@ -80,7 +86,7 @@
   function countBy(group, key) {
     return R.filter(function (r) {
       var f = r.facets || {};
-      if (group === "layer" || group === "function") return (f[group] || []).indexOf(key) >= 0;
+      if (group === "layer" || group === "function" || group === "delay_impl") return (f[group] || []).indexOf(key) >= 0;
       if (group === "scope") return r.scope === key;
       return f[group] === key;
     }).length;
@@ -88,7 +94,7 @@
 
   var FACETS = [
     ["layer", "层级"], ["pt_mode", "相时结构"], ["function", "功能"],
-    ["band", "频段"], ["scope", "范围"]
+    ["delay_impl", "实现方式"], ["band", "频段"], ["scope", "范围"]
   ];
 
   function renderFacets() {
@@ -104,7 +110,7 @@
         });
         keys.sort(function (a, b) { return countBy(group, b) - countBy(group, a); });
       }
-      var cur = group === "scope" ? state.scope : state[group === "pt_mode" ? "pt" : (group === "function" ? "func" : group)];
+      var cur = currentOf(group);
       var chips = keys.map(function (k) {
         var nm = group === "scope" ? (k === "core" ? "核心" : "背景") : label(group, k);
         var on = cur === k ? " on" : "";
@@ -119,6 +125,7 @@
   function currentOf(group) {
     if (group === "pt_mode") return state.pt;
     if (group === "function") return state.func;
+    if (group === "delay_impl") return state.impl;
     if (group === "scope") return state.scope;
     return state[group];
   }
@@ -126,6 +133,7 @@
   function setFacet(group, key) {
     if (group === "pt_mode") state.pt = state.pt === key ? null : key;
     else if (group === "function") state.func = state.func === key ? null : key;
+    else if (group === "delay_impl") state.impl = state.impl === key ? null : key;
     else if (group === "scope") state.scope = state.scope === key ? null : key;
     else state[group] = state[group] === key ? null : key;
     state.limit = 48;
@@ -139,6 +147,7 @@
     if (state.pt && r.facets.pt_mode !== state.pt) return false;
     if (state.func && (r.facets.function || []).indexOf(state.func) < 0) return false;
     if (state.band && r.facets.band !== state.band) return false;
+    if (state.impl && (r.facets.delay_impl || []).indexOf(state.impl) < 0) return false;
     if (state.scope && r.scope !== state.scope) return false;
     if (state.q) {
       var hay = [r.id, r.title, r.venue, r.venue_short, (r.authors || []).join(" "),
@@ -201,7 +210,7 @@
   var COLS = [
     ["id", "编号", "mono"], ["year", "年份", "mono"], ["title", "题名", ""],
     ["first_author", "首作者", ""], ["venue_short", "出处", ""],
-    ["pt", "相时结构", ""], ["band", "频段", ""]
+    ["pt", "相时结构", ""], ["impl", "实现方式", ""], ["band", "频段", ""]
   ];
 
   function tableHTML(list) {
@@ -218,6 +227,7 @@
         "<td>" + authorStr(r) + "</td>" +
         "<td>" + esc(r.venue_short || "—") + "</td>" +
         "<td>" + esc(label("pt_mode", r.facets.pt_mode)) + "</td>" +
+        "<td>" + implStr(r) + "</td>" +
         "<td>" + esc(r.facets.band === "na" ? "—" : label("band", r.facets.band)) + "</td>" +
         "</tr>";
     }).join("");
@@ -279,7 +289,7 @@
   $("more").addEventListener("click", function () { state.limit += 48; render(); });
 
   $("reset").addEventListener("click", function () {
-    state.q = ""; state.layer = state.pt = state.func = state.band = state.scope = null;
+    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = null;
     state.limit = 48;
     $("q").value = "";
     renderFacets(); render();

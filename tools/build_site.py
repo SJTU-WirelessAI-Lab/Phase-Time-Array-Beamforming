@@ -20,8 +20,28 @@ PT_ORDER = ["joint_phase_time", "ttd_only", "delay_phase", "quasi_ttd", "phase_o
 PT_LABEL = {"ttd_only": "纯时延阵", "joint_phase_time": "相时联合阵",
             "delay_phase": "时延-相位预编码", "quasi_ttd": "准真时延",
             "phase_only": "纯相移(对照)", "na": "不涉及"}
-BAND_LABEL = {"sub6": "sub-6 GHz", "mmwave": "毫米波", "subthz": "sub-THz",
-              "thz": "THz", "multi": "跨频段", "na": "—"}
+BAND_LABEL = {"sub6": "sub-6 GHz", "cmwave": "厘米波", "mmwave": "毫米波",
+              "subthz": "sub-THz", "thz": "THz", "multi": "跨频段", "na": "—"}
+IMPL_LABEL = {"switched_line": "开关线", "switched_cap": "开关电容",
+              "lc": "LC 交换/全通", "slow_wave_tl": "慢波/人工线",
+              "var_line": "变长线", "photonic": "光子",
+              "leaky_wave": "漏波", "metasurface": "超表面/透射阵",
+              "antenna_level": "天线级", "digital_baseband": "基带数字"}
+
+
+def bandcell(r, m):
+    """B 表频段列：有数值给数值，无数值回退到 facet 频段类。"""
+    s = freq_str(m)
+    if s == "—":
+        return esc(BAND_LABEL.get((r.get("facets") or {}).get("band"), "—"))
+    return esc(s) + dagger(r, "freq_hi_ghz")
+
+
+def impl_str(r):
+    v = (r.get("facets") or {}).get("delay_impl") or []
+    if not v:
+        return "待核" if r.get("scope") == "core" else "—"
+    return " + ".join(IMPL_LABEL.get(x, x) for x in v)
 
 
 def load():
@@ -114,21 +134,49 @@ def build_table_b(recs):
     rows = []
     for r in sorted(recs, key=lambda x: (x["year"] or 0, x["id"])):
         m = r.get("metrics") or {}
-        if not m:
-            continue
         rows.append([
             idcell(r), str(r["year"] or "—"), esc(author_str(r)),
             esc(r["title"]),
-            esc(freq_str(m)) + dagger(r, "freq_hi_ghz"),
+            impl_str(r),
+            bandcell(r, m),
             esc(delay_str(m)) + dagger(r, "delay_max_ps"),
             esc(m.get("tech") or "—"),
             num(m.get("area_mm2"), 3) + dagger(r, "area_mm2"),
-            num(m.get("power_mw"), 1) + dagger(r, "power_mw"),
             num(m.get("bits"), 0) + dagger(r, "bits"),
             esc(r["venue_short"]),
         ])
-    head = ["编号", "年份", "首作者", "工作", "频段", "延时范围", "工艺", "面积(mm²)", "功耗(mW)", "位数", "出处"]
+    head = ["编号", "年份", "首作者", "工作", "实现方式", "频段", "延时范围", "工艺", "面积(mm²)", "位数", "出处"]
     return rows_table(head, rows) if rows else "_暂无已核校的器件指标。_"
+
+
+IMPL_ORDER = ["switched_line", "var_line", "switched_cap", "lc", "slow_wave_tl",
+              "digital_baseband", "photonic", "leaky_wave", "metasurface", "antenna_level"]
+IMPL_NOTE = {
+    "switched_line": "以开关在若干段延时线间选路，延时离散、位数由段数决定",
+    "var_line": "线长连续或准连续可变（伸缩线、反射式可变路径），面积换延时",
+    "switched_cap": "多相时钟对电容充放电取样，延时由时钟相位决定，易做大延时但受时钟约束",
+    "lc": "交换电感-电容或全通网络，LPTV 工作，兼顾大延时与瞬时带宽",
+    "slow_wave_tl": "慢波线、人工传输线（ATL），靠减慢相速在有限长度内换取延时",
+    "digital_baseband": "延时在基带或离散时间域完成，随工艺缩放，需 ADC/DAC 支撑",
+    "photonic": "光域延时（光纤色散、集成光真时延线、频率梳），带宽极大、体积与功耗另计",
+    "leaky_wave": "漏波天线的频扫特性把频率映射到角度，非集总延时线",
+    "metasurface": "透射阵/超表面单元内以带状线长度设定延时，空间馈电",
+    "antenna_level": "延时在阵元内部成型，与辐射结构一体设计",
+}
+
+
+def build_table_impl(recs):
+    rows = []
+    for k in IMPL_ORDER:
+        hit = [r for r in recs if k in ((r.get("facets") or {}).get("delay_impl") or [])]
+        if not hit:
+            continue
+        ids = "、".join(r["id"] for r in hit[:6])
+        if len(hit) > 6:
+            ids += " 等"
+        rows.append([IMPL_LABEL.get(k, k), str(len(hit)), IMPL_NOTE.get(k, ""), ids])
+    head = ["实现方式", "条数", "机理要点", "代表条目"]
+    return rows_table(head, rows) if rows else "_暂无。_"
 
 
 def slim(r):
@@ -165,6 +213,7 @@ def main():
     dev = [r for r in R if "device" in r["facets"]["layer"] or
            set(r["facets"]["function"]) & {"delay_circuit", "photonic_device", "hardware_sys"}]
     table_b = build_table_b(dev)
+    table_impl = build_table_impl(dev)
 
     # ---- 表C：阵列架构 ----
     arr = [r for r in R if "array" in r["facets"]["layer"] or "architecture" in r["facets"]["function"]]
@@ -283,9 +332,13 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 
 ## 延时器件与电路
 
-仅收录可从题名逐字摘录到数值的条目；标 **†** 的字段取自论文题名，尚未与全文逐项核对。延时范围为原文声明的可编程区间，未做任何换算以外的加工。
+器件与电路层的全部条目，含背景条目（标 bg）。实现方式按原文题名与摘要可判读的机理人工核定，一类工作只记其延时真正成型的环节；摘要未披露者记「待核」，不据期刊名或常识推测。标 **†** 的字段取自题名或摘要原文，尚未与全文逐项核对。延时范围为原文声明的可编程区间，未做换算以外的加工。
 
 {table_b}
+
+延时在哪个环节成型，决定了这一族工作的评价口径——器件看延迟带宽积与面积效率，阵列看控制维度，算法看训练开销。下表按实现机理归类，一篇工作可跨多类。
+
+{table_impl}
 
 * * *
 
@@ -406,6 +459,7 @@ python tools/plot_figs.py        # 4.（可选）重绘统计图
         ll=S["by_layer"].get("algorithm", 0), ls=S["by_layer"].get("system", 0),
         topv=top_v, topa=top_a,
         table_a=table_a, table_pt=table_pt, table_b=table_b, table_c=table_c,
+        table_impl=table_impl,
         table_d=table_d, table_e=table_e, table_f=table_f,
         table_z=table_z, nm=S["dedup_merged"], nd=S["dropped"], url=REPO_URL,
     )

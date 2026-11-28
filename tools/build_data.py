@@ -197,10 +197,14 @@ def doi_of(data):
 
 
 def band_class(v):
+    """单值频段归类。边界与 taxonomy.yml 的 band 段一致：
+    sub-6 < 7 GHz、厘米波 7–24、毫米波 24–100、sub-THz 100–300、THz ≥ 300。"""
     if v is None:
         return None
     if v < 7:
         return "sub6"
+    if v < 24:
+        return "cmwave"
     if v < 100:
         return "mmwave"
     if v < 300:
@@ -563,6 +567,10 @@ def build(args):
             rec["facets"].update(o["facets"])
         if "metrics" in o:
             rec["metrics"].update(o["metrics"])
+            # 人工补录的指标同样未经全文逐项核对，一并计入待核清单（README 标 †）
+            rec["metrics_auto"] = sorted(set(rec["metrics_auto"]) | set(o["metrics"]))
+        if o.get("facets") or o.get("metrics"):
+            rec["verified"] = "meta"
 
         missing, inferred = [], []
         if not rec["year"]:
@@ -577,7 +585,8 @@ def build(args):
             inferred.append("pt_mode?")
         if rec["facets"]["band"] == "na":
             inferred.append("band?")
-        if not rec["facets"]["delay_impl"]:
+        if (not rec["facets"]["delay_impl"] and rec["scope"] == "core"
+                and "device" in rec["facets"]["layer"]):
             inferred.append("delay_impl?")
         if not rec["first_affiliation"]:
             missing.append("affiliation")

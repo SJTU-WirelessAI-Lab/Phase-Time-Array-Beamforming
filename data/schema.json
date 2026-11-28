@@ -1,61 +1,252 @@
 {
-  "$schema": "http://json-schema.org/draft-07/schema#",
-  "title": "Phase-Time Array Beamforming index record",
-  "version": "1.0",
-  "type": "object",
-  "required": ["id", "title", "year", "venue_type", "scope", "facets"],
-  "additionalProperties": true,
-  "properties": {
-    "id": {"type": "string", "pattern": "^T[0-9]{3}$", "description": "统一编号，按发表时间从旧到新"},
-    "zotero_key": {"type": "string", "description": "Zotero 条目 key，用于回溯源数据"},
-    "merged_from": {"type": "array", "items": {"type": "string"}, "description": "被合并的重复条目 key"},
-    "title": {"type": "string"},
-    "title_en": {"type": "string"},
-    "authors": {"type": "array", "items": {"type": "string"}},
-    "first_author": {"type": "string"},
-    "first_affiliation": {"type": "string", "description": "第一作者单位；未核校时留空"},
-    "venue": {"type": "string"},
-    "venue_short": {"type": "string"},
-    "venue_type": {"enum": ["journal", "conference", "preprint", "other"]},
-    "year": {"type": ["integer", "null"]},
-    "month": {"type": ["integer", "null"]},
-    "sort_date": {"type": "string", "description": "YYYY-MM-DD，用当月首日补齐"},
-    "doi": {"type": "string"},
-    "url": {"type": "string"},
-    "abstract": {"type": "string"},
-    "scope": {"enum": ["core", "bg"]},
-    "verified": {"enum": ["meta", "full"], "description": "meta=仅题录已核；full=全文逐项核校"},
-    "facets": {
-      "type": "object",
-      "required": ["layer", "function", "pt_mode"],
-      "properties": {
-        "layer": {"type": "array", "items": {"enum": ["device", "array", "algorithm", "system"]}},
-        "function": {"type": "array", "items": {"type": "string"}},
-        "pt_mode": {"enum": ["ttd_only", "joint_phase_time", "delay_phase", "quasi_ttd", "phase_only", "na"]},
-        "delay_impl": {"type": "array", "items": {"type": "string"}},
-        "band": {"enum": ["sub6", "mmwave", "subthz", "thz", "multi", "na"]}
-      }
+ "$schema": "http://json-schema.org/draft-07/schema#",
+ "title": "Phase-Time Array Beamforming index record",
+ "version": "1.0",
+ "type": "object",
+ "required": [
+  "id",
+  "title",
+  "year",
+  "venue_type",
+  "scope",
+  "facets"
+ ],
+ "additionalProperties": true,
+ "properties": {
+  "id": {
+   "type": "string",
+   "pattern": "^T[0-9]{3}$",
+   "description": "统一编号，按发表时间从旧到新"
+  },
+  "zotero_key": {
+   "type": "string",
+   "description": "Zotero 条目 key，用于回溯源数据"
+  },
+  "merged_from": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   },
+   "description": "被合并的重复条目 key"
+  },
+  "title": {
+   "type": "string"
+  },
+  "title_en": {
+   "type": "string"
+  },
+  "authors": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "first_author": {
+   "type": "string"
+  },
+  "first_affiliation": {
+   "type": "string",
+   "description": "第一作者单位；未核校时留空"
+  },
+  "venue": {
+   "type": "string"
+  },
+  "venue_short": {
+   "type": "string"
+  },
+  "venue_type": {
+   "enum": [
+    "journal",
+    "conference",
+    "preprint",
+    "other"
+   ]
+  },
+  "year": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "month": {
+   "type": [
+    "integer",
+    "null"
+   ]
+  },
+  "sort_date": {
+   "type": "string",
+   "description": "YYYY-MM-DD，用当月首日补齐"
+  },
+  "doi": {
+   "type": "string"
+  },
+  "url": {
+   "type": "string"
+  },
+  "abstract": {
+   "type": "string"
+  },
+  "scope": {
+   "enum": [
+    "core",
+    "bg"
+   ]
+  },
+  "verified": {
+   "enum": [
+    "meta",
+    "full"
+   ],
+   "description": "meta=仅题录已核；full=全文逐项核校"
+  },
+  "facets": {
+   "type": "object",
+   "required": [
+    "layer",
+    "function",
+    "pt_mode"
+   ],
+   "properties": {
+    "layer": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "device",
+       "array",
+       "algorithm",
+       "system"
+      ]
+     }
     },
-    "metrics": {
-      "type": "object",
-      "description": "全部留空表示原文未披露或尚未核校；不做推算",
-      "properties": {
-        "tech": {"type": ["string", "null"], "description": "工艺，如 CMOS 65 nm / SiGe / PCB / photonic"},
-        "node_nm": {"type": ["number", "null"]},
-        "freq_lo_ghz": {"type": ["number", "null"]},
-        "freq_hi_ghz": {"type": ["number", "null"]},
-        "delay_min_ps": {"type": ["number", "null"]},
-        "delay_max_ps": {"type": ["number", "null"]},
-        "res_ps": {"type": ["number", "null"]},
-        "bits": {"type": ["number", "null"]},
-        "area_mm2": {"type": ["number", "null"]},
-        "power_mw": {"type": ["number", "null"]},
-        "il_db": {"type": ["number", "null"]},
-        "n_ant": {"type": ["number", "null"]},
-        "n_ttd": {"type": ["number", "null"]},
-        "n_rf": {"type": ["number", "null"]}
-      }
+    "function": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
     },
-    "notes": {"type": "string"}
+    "pt_mode": {
+     "enum": [
+      "ttd_only",
+      "joint_phase_time",
+      "delay_phase",
+      "quasi_ttd",
+      "phase_only",
+      "na"
+     ]
+    },
+    "delay_impl": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "band": {
+     "enum": [
+      "sub6",
+      "cmwave",
+      "mmwave",
+      "subthz",
+      "thz",
+      "multi",
+      "na"
+     ]
+    }
+   }
+  },
+  "metrics": {
+   "type": "object",
+   "description": "全部留空表示原文未披露或尚未核校；不做推算",
+   "properties": {
+    "tech": {
+     "type": [
+      "string",
+      "null"
+     ],
+     "description": "工艺，如 CMOS 65 nm / SiGe / PCB / photonic"
+    },
+    "node_nm": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "freq_lo_ghz": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "freq_hi_ghz": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "delay_min_ps": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "delay_max_ps": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "res_ps": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "bits": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "area_mm2": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "power_mw": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "il_db": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "n_ant": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "n_ttd": {
+     "type": [
+      "number",
+      "null"
+     ]
+    },
+    "n_rf": {
+     "type": [
+      "number",
+      "null"
+     ]
+    }
+   }
+  },
+  "notes": {
+   "type": "string"
   }
+ }
 }

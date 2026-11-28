@@ -3,7 +3,7 @@
   "name_zh": "相时阵波束赋形索引",
   "name_en": "Phase Time Array Beamforming: An Index",
   "version": 1.0,
-  "generated": "2026-11-28",
+  "generated": "2026-11-29",
   "source": "Zotero collection TTD (QI98LGJR)",
   "unit_note": "「—」表示原文未披露或尚未核校，不做推算。"
  },
@@ -120,7 +120,10 @@
     "zh": "LC 谐振/交换"
    },
    "slow_wave_tl": {
-    "zh": "慢波传输线"
+    "zh": "慢波/人工传输线"
+   },
+   "var_line": {
+    "zh": "变长线（伸缩/反射式）"
    },
    "photonic": {
     "zh": "光子延时"
@@ -135,7 +138,7 @@
     "zh": "天线级延时"
    },
    "digital_baseband": {
-    "zh": "基带数字延时"
+    "zh": "基带数字/离散时间延时"
    },
    "na": {
     "zh": "不适用"
@@ -146,6 +149,11 @@
     "zh": "sub-6 GHz",
     "lo": 0,
     "hi": 7
+   },
+   "cmwave": {
+    "zh": "厘米波（C/X/Ku）",
+    "lo": 7,
+    "hi": 24
    },
    "mmwave": {
     "zh": "毫米波",
@@ -181,9 +189,9 @@
   }
  },
  "stats": {
-  "count": 162,
-  "count_core": 150,
-  "count_bg": 12,
+  "count": 161,
+  "count_core": 146,
+  "count_bg": 15,
   "year_min": 2016,
   "year_max": 2026,
   "years_active": 11,
@@ -193,7 +201,7 @@
    "2018": 3,
    "2019": 5,
    "2020": 10,
-   "2021": 15,
+   "2021": 14,
    "2022": 15,
    "2023": 12,
    "2024": 29,
@@ -202,11 +210,11 @@
   },
   "by_venue_type": {
    "journal": 103,
-   "conference": 47,
+   "conference": 46,
    "preprint": 12
   },
   "by_layer": {
-   "device": 33,
+   "device": 32,
    "system": 39,
    "algorithm": 100,
    "array": 12
@@ -215,7 +223,7 @@
    "hardware_sys": 9,
    "photonic_device": 11,
    "fundamentals": 15,
-   "delay_circuit": 21,
+   "delay_circuit": 20,
    "squint_mitigation": 15,
    "beam_training": 11,
    "precoding": 22,
@@ -225,7 +233,7 @@
    "nearfield": 28
   },
   "by_pt_mode": {
-   "ttd_only": 79,
+   "ttd_only": 78,
    "na": 25,
    "delay_phase": 18,
    "joint_phase_time": 17,
@@ -233,16 +241,17 @@
    "phase_only": 9
   },
   "by_band": {
-   "na": 54,
-   "mmwave": 42,
+   "na": 52,
+   "mmwave": 38,
+   "multi": 28,
    "thz": 28,
-   "multi": 25,
-   "sub6": 10,
-   "subthz": 3
+   "sub6": 9,
+   "subthz": 3,
+   "cmwave": 3
   },
   "by_scope": {
-   "core": 150,
-   "bg": 12
+   "core": 146,
+   "bg": 15
   },
   "top_venues": {
    "IEEE TWC": 18,
@@ -252,15 +261,14 @@
    "IEEE TCOM": 8,
    "IEEE WCL": 7,
    "IEEE ICC": 6,
-   "—": 4,
    "IEEE Commun. Mag.": 4,
    "IEEE WCNC": 4,
    "IEEE CL": 4,
-   "IEEE Access": 4
+   "IEEE Access": 4,
+   "IEEE TCAS-I": 3
   },
   "top_authors": {
    "Veljko Boljanovic": 5,
-   "Chung-Ching Lin": 3,
    "Dang Qua Nguyen": 3,
    "Qiuyan Xu": 3,
    "Ish Kumar Jain": 3,
@@ -270,9 +278,10 @@
    "Juha Park": 3,
    "Jingbo Tan": 2,
    "Christoph Jans": 2,
-   "Bangzhao Zhai": 2
+   "Bangzhao Zhai": 2,
+   "Longfei Yan": 2
   },
-  "dedup_merged": 8,
+  "dedup_merged": 9,
   "dropped": 2
  },
  "records": [
@@ -287,8 +296,8 @@
    ],
    "first_author": "Wen Piao Lin",
    "first_affiliation": "",
-   "venue": "",
-   "venue_short": "—",
+   "venue": "EMERGING 2016, The Eighth International Conference on Emerging Networks and Systems Intelligence",
+   "venue_short": "EMERGING 2016",
    "venue_type": "journal",
    "year": 2016,
    "month": null,
@@ -310,11 +319,17 @@
     "delay_impl": [
      "photonic"
     ],
-    "band": "mmwave"
+    "band": "multi"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "freq_lo_ghz": 5.9,
+    "freq_hi_ghz": 17
+   },
+   "metrics_auto": [
+    "freq_hi_ghz",
+    "freq_lo_ghz"
+   ],
+   "notes": "高色散补偿光纤（HDCF，−1020 ps/nm/km）配波长调谐激光器实现光真时延；−22°~+29° 扫描 @5.9/12.7/17 GHz",
    "zotero_collections": [
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
@@ -393,7 +408,7 @@
    "doi": "10.1109/TAP.2017.2735549",
    "url": "http://ieeexplore.ieee.org/document/8000624/",
    "abstract": "The densiﬁcation of cellular networks and their soon-to-increase operational frequency is forcing new topological considerations in 5G networks. In particular, networks that enable extreme spatial discrimination are being considered as a means to signiﬁcantly increase data capacity by realizing spatial-spectral channels that offer frequency reuse without co-channel or adjacent-channel interference. In this paper, we present a new approach to realizing such a capability based on optically upconverted, spatially coherent phased-array feed networks. The details of our approach, presented herein, include the design and initial demonstration of both transmit (Tx) and receive (Rx) array systems that are used in tandem to form a down-/up-link for the purpose of characterizing both array and link performance. Design parameters and initial link characterization results are presented.",
-   "scope": "core",
+   "scope": "bg",
    "verified": "meta",
    "facets": {
     "layer": [
@@ -408,7 +423,7 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "光上变频、空间相干相控阵馈电网络，面向波束域 MIMO；摘要未涉及时延器件，降为背景",
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
@@ -503,13 +518,20 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
+     "switched_line",
      "slow_wave_tl"
     ],
     "band": "multi"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "tech": "SiGe",
+    "delay_max_ps": 508
+   },
+   "metrics_auto": [
+    "delay_max_ps",
+    "tech"
+   ],
+   "notes": "508 ps 延时 + 31.5 dB 幅度控制；延时支路由人工传输线（ATL）与开关选路构成，ATL 用于补偿开关插损随频率的变化",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
@@ -595,18 +617,22 @@
      "delay_circuit"
     ],
     "pt_mode": "ttd_only",
-    "delay_impl": [],
+    "delay_impl": [
+     "digital_baseband"
+    ],
     "band": "sub6"
    },
    "metrics": {
-    "freq_lo_ghz": 1.0,
-    "freq_hi_ghz": 1.0
+    "freq_lo_ghz": 1,
+    "freq_hi_ghz": 1,
+    "n_ant": 16
    },
    "metrics_auto": [
+    "freq_hi_ghz",
     "freq_lo_ghz",
-    "freq_hi_ghz"
+    "n_ant"
    ],
-   "notes": "",
+   "notes": "基带真时延数字波束赋形 IC，1 GHz、16 阵元、四波束；非射频延时线，故记为基带数字延时",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
@@ -715,13 +741,13 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_cap"
+     "digital_baseband"
     ],
     "band": "na"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "基带离散时间延时补偿，用以增强传统相移/混合波束赋形；论文论证其在高动态范围下比全 TTD 数字阵更省能",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
@@ -972,7 +998,7 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "全息漏波天线，30 GHz 中心、22.6% 相对带宽，频率扫描实现等效时延",
    "zotero_collections": [
     "TTD",
     "RIS & Holographic MIMO",
@@ -1216,7 +1242,7 @@
    "first_author": "Yasaman Ghasempour",
    "first_affiliation": "",
    "venue": "Proceedings of the 18th Conference on Embedded Networked Sensor Systems",
-   "venue_short": "Proceedings of the 18th Co…",
+   "venue_short": "ACM SenSys",
    "venue_type": "conference",
    "year": 2020,
    "month": 11,
@@ -1241,7 +1267,7 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "单天线漏波波束随频率偏转，用于节点与环境移动追踪；无摘要，按题名与出处判定",
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
@@ -1288,15 +1314,19 @@
     "delay_min_ps": 68.5,
     "delay_max_ps": 68.5,
     "freq_lo_ghz": 3.0,
-    "freq_hi_ghz": 30.0
+    "freq_hi_ghz": 30.0,
+    "bits": 4,
+    "tech": "CMOS"
    },
    "metrics_auto": [
-    "delay_min_ps",
+    "bits",
     "delay_max_ps",
+    "delay_min_ps",
+    "freq_hi_ghz",
     "freq_lo_ghz",
-    "freq_hi_ghz"
+    "tech"
    ],
-   "notes": "",
+   "notes": "4 位开关线拓扑，延时单元为耦合/非耦合全通网络（CAPN/NCAPN）——开关线负责选路、LC 全通网络提供群延时",
    "zotero_collections": [
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
@@ -1426,14 +1456,13 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_cap",
-     "slow_wave_tl"
+     "switched_cap"
     ],
     "band": "sub6"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "多相时钟开关电容网络实现超越延时-带宽积的片上大延时；原标注的慢波线实为文中对比对象，已删",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
@@ -1614,7 +1643,9 @@
      "fundamentals"
     ],
     "pt_mode": "phase_only",
-    "delay_impl": [],
+    "delay_impl": [
+     "slow_wave_tl"
+    ],
     "band": "thz"
    },
    "metrics": {},
@@ -1713,58 +1744,6 @@
   },
   {
    "id": "T031",
-   "zotero_key": "QXYDV32Z",
-   "merged_from": [],
-   "title": "A 4-Element 800MHz-BW 29mW True-Time-Delay Spatial Signal Processor Enabling Fast Beam-Training with Data Communications",
-   "authors": [
-    "Chung-Ching Lin",
-    "Chase Puglisi",
-    "Erfan Ghaderi",
-    "Soumen Mohapatra",
-    "Deukhyoun Heo",
-    "Subhanshu Gupta",
-    "Han Yan",
-    "Veljko Boljanovic",
-    "Danijela Cabric"
-   ],
-   "first_author": "Chung-Ching Lin",
-   "first_affiliation": "",
-   "venue": "ESSCIRC 2021 - IEEE 47th European Solid State Circuits Conference (ESSCIRC)",
-   "venue_short": "IEEE ESSCIRC",
-   "venue_type": "conference",
-   "year": 2021,
-   "month": 9,
-   "sort_date": "2021-09-01",
-   "doi": "10.1109/ESSCIRC53450.2021.9567822",
-   "url": "https://ieeexplore.ieee.org/document/9567822/",
-   "abstract": "Spatial signal processors (SSP) for emerging millimeter-wave wireless networks are critically dependent on link discovery. To avoid loss in communication, mobile devices need to locate narrow directional beams with millisecond latency. In this work, we demonstrate a true-time-delay (TTD) array with digitally reconﬁgurable delay elements enabling both fast beam-training at the receiver with wideband data communications. In beam-training mode, large delay-bandwidth products are implemented to accelerate beam training using frequencydependent probing beams. In data communications mode, precise beam alignment is achieved to mitigate spatial effects during beam-forming for wideband signals. The 4-element switchedcapacitor based time-interleaved array uses a compact closedloop integrator for signal combining with the delay compensation implemented in the clock domain to achieve high precision and large delay range. Prototyped in TSMC 65nm CMOS, the TTD SSP successfully demonstrates unique frequency-to-angle mapping with 3.8ns maximum delay and 800MHz bandwidth in the beam-training mode. In the data communications mode, a ∼ 12dB uniform beamforming gain is achieved from 80MHz to 800MHz. The TTD SSP consumes 29mW at 1V supply achieving 122MB/s with 16-QAM at 9.8% EVM.",
-   "scope": "core",
-   "verified": "meta",
-   "facets": {
-    "layer": [
-     "device"
-    ],
-    "function": [
-     "delay_circuit"
-    ],
-    "pt_mode": "ttd_only",
-    "delay_impl": [],
-    "band": "mmwave"
-   },
-   "metrics": {
-    "power_mw": 29.0
-   },
-   "metrics_auto": [
-    "power_mw"
-   ],
-   "notes": "",
-   "zotero_collections": [
-    "TTD",
-    "TTD Circuits, Chips & Delay Elements"
-   ]
-  },
-  {
-   "id": "T032",
    "zotero_key": "L5HJJFTA",
    "merged_from": [],
    "title": "Compressive Estimation of Wideband mmW Channel using Analog True-Time-Delay Array",
@@ -1805,7 +1784,7 @@
    ]
   },
   {
-   "id": "T033",
+   "id": "T032",
    "zotero_key": "BTJT9TUI",
    "merged_from": [],
    "title": "Terahertz Wireless Communications for 2030 and Beyond: A Cutting-Edge Frontier",
@@ -1852,7 +1831,7 @@
    ]
   },
   {
-   "id": "T034",
+   "id": "T033",
    "zotero_key": "GL5YCXLI",
    "merged_from": [],
    "title": "Beam Squint in Ultra-wideband mmWave Systems: RF Lens Array vs. Phase-Shifter-Based Array",
@@ -1897,7 +1876,7 @@
    ]
   },
   {
-   "id": "T035",
+   "id": "T034",
    "zotero_key": "RWUNQCV3",
    "merged_from": [],
    "title": "Millimeter Wave and Terahertz Urban Microcell Propagation Measurements and Models",
@@ -1938,7 +1917,7 @@
    ]
   },
   {
-   "id": "T036",
+   "id": "T035",
    "zotero_key": "MG49YZU7",
    "merged_from": [],
    "title": "THz Prism: One-Shot Simultaneous Localization of Multiple Wireless Nodes With Leaky-Wave THz Antennas and Transceivers in CMOS",
@@ -1978,9 +1957,15 @@
     ],
     "band": "thz"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "freq_lo_ghz": 360,
+    "freq_hi_ghz": 400
+   },
+   "metrics_auto": [
+    "freq_hi_ghz",
+    "freq_lo_ghz"
+   ],
+   "notes": "双端口 CIW 漏波天线把频率映射到空间，360–400 GHz 单次定位多节点",
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices",
@@ -1989,7 +1974,7 @@
    ]
   },
   {
-   "id": "T037",
+   "id": "T036",
    "zotero_key": "KHB8XD6Z",
    "merged_from": [],
    "title": "A Fast DVM Algorithm for Wideband Time-Delay Multi-Beam Beamformers",
@@ -2033,7 +2018,7 @@
    ]
   },
   {
-   "id": "T038",
+   "id": "T037",
    "zotero_key": "8XALMZSA",
    "merged_from": [],
    "title": "Extending Uplink Coverage of mmWave and Terahertz Systems Through Joint Phase-Time Arrays",
@@ -2079,7 +2064,7 @@
    ]
   },
   {
-   "id": "T039",
+   "id": "T038",
    "zotero_key": "4HEA7BKL",
    "merged_from": [],
    "title": "Joint Phase-Time Arrays: A Paradigm for Frequency-Dependent Analog Beamforming in 6G",
@@ -2124,7 +2109,7 @@
    ]
   },
   {
-   "id": "T040",
+   "id": "T039",
    "zotero_key": "HY8VF5HF",
    "merged_from": [],
    "title": "Photonic Beamforming for 5G and Beyond: A Review of True Time Delay Devices Enabling Ultra-Wideband Beamforming for mmWave Communications",
@@ -2161,14 +2146,14 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "光子真时延器件的综述（IEEE Access，按维护者口径保留但不作代表性论著引用）",
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
    ]
   },
   {
-   "id": "T041",
+   "id": "T040",
    "zotero_key": "JR4UU2T8",
    "merged_from": [
     "GIG5XYS4"
@@ -2225,7 +2210,7 @@
    ]
   },
   {
-   "id": "T042",
+   "id": "T041",
    "zotero_key": "VHBI3AY8",
    "merged_from": [],
    "title": "Terahertz Communications: Challenges in the Next Decade",
@@ -2269,7 +2254,7 @@
    ]
   },
   {
-   "id": "T043",
+   "id": "T042",
    "zotero_key": "59F26GN2",
    "merged_from": [],
    "title": "Joint Delay and Phase Precoding Under True-Time Delay Constraints for THz Massive MIMO",
@@ -2310,7 +2295,7 @@
    ]
   },
   {
-   "id": "T044",
+   "id": "T043",
    "zotero_key": "4YU4N2W5",
    "merged_from": [],
    "title": "Rainbow-Link: Beam-Alignment-Free and Grant-Free mmW Multiple Access Using True-Time-Delay Array",
@@ -2352,7 +2337,7 @@
    ]
   },
   {
-   "id": "T045",
+   "id": "T044",
    "zotero_key": "TXEVHFF5",
    "merged_from": [],
    "title": "Delay-Phase Precoding for Wideband THz Massive MIMO",
@@ -2394,7 +2379,7 @@
    ]
   },
   {
-   "id": "T046",
+   "id": "T045",
    "zotero_key": "KPKUZWZM",
    "merged_from": [],
    "title": "A Switching-Less True-Time-Delay-Based Beam Probing Approach for Ultra-Low Latency Wireless Communications: System Analysis and Demonstration",
@@ -2440,7 +2425,7 @@
    ]
   },
   {
-   "id": "T047",
+   "id": "T046",
    "zotero_key": "NLX5PGRE",
    "merged_from": [],
    "title": "Energy-Efficient Dynamic-Subarray With Fixed True-Time-Delay Design for Terahertz Wideband Hybrid Beamforming",
@@ -2482,7 +2467,7 @@
    ]
   },
   {
-   "id": "T048",
+   "id": "T047",
    "zotero_key": "9MJDUG5W",
    "merged_from": [],
    "title": "A Commutated-LC RF Broadband Delay Circuit",
@@ -2513,24 +2498,28 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_cap",
-     "switched_line",
      "lc"
     ],
     "band": "sub6"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "tech": "CMOS 65 nm"
+   },
+   "metrics_auto": [
+    "tech"
+   ],
+   "notes": "交换电感-电容（commutated-LC）LPTV 延时电路；作者明确指出其与开关电容方案的区别在于引入电感这一自由度，故不记开关电容",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
    ]
   },
   {
-   "id": "T049",
+   "id": "T048",
    "zotero_key": "3UKE33JC",
-   "merged_from": [],
+   "merged_from": [
+    "QXYDV32Z"
+   ],
    "title": "Multi-Mode Spatial Signal Processor With Rainbow-Like Fast Beam Training and Wideband Communications Using True-Time-Delay Arrays",
    "authors": [
     "Chung-Ching Lin",
@@ -2553,7 +2542,7 @@
    "month": 11,
    "sort_date": "2022-11-01",
    "doi": "10.1109/JSSC.2022.3178798",
-   "url": "",
+   "url": "https://ieeexplore.ieee.org/document/9567822/",
    "abstract": "Initial access in millimeter-wave (mmW) wireless is critical toward successful realization of the fifth-generation (5G) wireless networks and beyond. Limited bandwidth in existing standards and use of phase-shifters in analog/hybrid phased-antenna arrays (PAAs) are not suited for these emerging standards demanding low-latency direction finding. This work proposes a reconfigurable true-time-delay (TTD)-based spatial signal processor (SSP) with frequency-division beam training methodology and wideband beam-squint less data communications. Discrete-time delay compensated clocking technique is used to support 800-MHz bandwidth with a large unity-gain bandwidth ring-amplifier (RAMP)-based signal combiner. To extensively characterize the proposed SSP across different SSP modes and frequency–angle pairs, an automated testbed is developed using computer vision techniques that significantly speeds up the testing progress and minimizes possible human errors. Using seven levels of time-interleaving for each of the four antenna elements, TTD SSP has a delay range of 3.8 ns over 800 MHz and achieves unique frequency-to-angle mapping in the beam training mode with nearly 12-dB frequency-independent gain in the beamforming mode. The SSP is prototyped in 65-nm CMOS with an area of 1.98 mm2 consuming only 29 mW excluding buffers. Furthermore, an error vector magnitude (EVM) of 7.3% is realized for 16-QAM modulation at a speed of 614.4 Mb/s.",
    "scope": "core",
    "verified": "meta",
@@ -2567,20 +2556,28 @@
      "rainbow"
     ],
     "pt_mode": "ttd_only",
-    "delay_impl": [],
+    "delay_impl": [
+     "digital_baseband"
+    ],
     "band": "mmwave"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "n_ant": 4,
+    "n_ttd": 4
+   },
+   "metrics_auto": [
+    "n_ant",
+    "n_ttd"
+   ],
+   "notes": "离散时间延时补偿时钟支撑 800 MHz 带宽；四阵元 TTD 空间信号处理器，兼做彩虹式快速波束训练",
    "zotero_collections": [
-    "TTD",
     "TTD Circuits, Chips & Delay Elements",
-    "Rainbow Beams & Frequency-Direction Mapping"
+    "Rainbow Beams & Frequency-Direction Mapping",
+    "TTD"
    ]
   },
   {
-   "id": "T050",
+   "id": "T049",
    "zotero_key": "WCB58VGD",
    "merged_from": [],
    "title": "A Simple Ultra-Wideband Transmit-Array With True Time Delay Lines",
@@ -2611,14 +2608,18 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_line",
-     "metasurface"
+     "metasurface",
+     "antenna_level"
     ],
     "band": "na"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "n_ant": 400
+   },
+   "metrics_auto": [
+    "n_ant"
+   ],
+   "notes": "透射阵单元用带状线长度设定延时（最长 2.5λ0），20×20 阵面；延时在天线单元内成型，记天线级",
    "zotero_collections": [
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
@@ -2626,7 +2627,7 @@
    ]
   },
   {
-   "id": "T051",
+   "id": "T050",
    "zotero_key": "GX96PRK7",
    "merged_from": [],
    "title": "True-Time Delay-Based Hybrid Precoding Under Time Delay Constraints in Wideband THz Massive MIMO Systems",
@@ -2667,7 +2668,7 @@
    ]
   },
   {
-   "id": "T052",
+   "id": "T051",
    "zotero_key": "P8DDBWPU",
    "merged_from": [],
    "title": "3-D Hybrid Beamforming for Terahertz Broadband Communication System With Beam Squint",
@@ -2711,7 +2712,7 @@
    ]
   },
   {
-   "id": "T053",
+   "id": "T052",
    "zotero_key": "AUNDTCY6",
    "merged_from": [],
    "title": "Deep Learning of Near Field Beam Focusing in Terahertz Wideband Massive MIMO Systems",
@@ -2753,7 +2754,7 @@
    ]
   },
   {
-   "id": "T054",
+   "id": "T053",
    "zotero_key": "GAB4URFT",
    "merged_from": [],
    "title": "Integrated Sensing and Communications With Joint Beam-Squint and Beam-Split for mmWave/THz Massive MIMO",
@@ -2799,7 +2800,7 @@
    ]
   },
   {
-   "id": "T055",
+   "id": "T054",
    "zotero_key": "JSDZETMC",
    "merged_from": [
     "7ZJGZBXN"
@@ -2844,7 +2845,7 @@
    ]
   },
   {
-   "id": "T056",
+   "id": "T055",
    "zotero_key": "CE5Z37LM",
    "merged_from": [],
    "title": "A Quantitative Analysis of the Power Advantage of Hybrid Beamforming for Multi-Beam Phased Array Receivers",
@@ -2884,7 +2885,7 @@
    ]
   },
   {
-   "id": "T057",
+   "id": "T056",
    "zotero_key": "CYCAE3WG",
    "merged_from": [],
    "title": "Joint Millimeter-Wave AoD and AoA Estimation Using one OFDM Symbol and Frequency-Dependent Beams",
@@ -2928,7 +2929,7 @@
    ]
   },
   {
-   "id": "T058",
+   "id": "T057",
    "zotero_key": "NU3UA9XA",
    "merged_from": [],
    "title": "Near-Field Rainbow: Wideband Beam Training for XL-MIMO",
@@ -2975,7 +2976,7 @@
    ]
   },
   {
-   "id": "T059",
+   "id": "T058",
    "zotero_key": "H3B7HD2L",
    "merged_from": [],
    "title": "A Reconfigurable Phase-Time Array Transmitter Achieving Keyless Secured Transmission and Multi-Receiver Localization for Low-Latency Joint Communication and Sensing",
@@ -3023,7 +3024,7 @@
    ]
   },
   {
-   "id": "T060",
+   "id": "T059",
    "zotero_key": "QCXHG6NG",
    "merged_from": [
     "8K28LS4B"
@@ -3075,14 +3076,14 @@
     "freq_lo_ghz",
     "freq_hi_ghz"
    ],
-   "notes": "",
+   "notes": "时间交织多级开关电容（TIMS-SC），0.2–2 GHz、2.55–448.6 ns、330 ns/mm²；RFIC 2022 会议版的期刊扩展版",
    "zotero_collections": [
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
    ]
   },
   {
-   "id": "T061",
+   "id": "T060",
    "zotero_key": "2BSCJE3D",
    "merged_from": [],
    "title": "Optical True Time Delay Compensation Network-Based Beam Tracking for THz Massive MIMO Systems",
@@ -3130,7 +3131,7 @@
    ]
   },
   {
-   "id": "T062",
+   "id": "T061",
    "zotero_key": "898VIVAI",
    "merged_from": [],
    "title": "Delay-Phase Precoding to Alleviate Beam Defocus Effect for Circular Arrays",
@@ -3174,7 +3175,7 @@
    ]
   },
   {
-   "id": "T063",
+   "id": "T062",
    "zotero_key": "UZUPWP7Z",
    "merged_from": [
     "DSLXUFRN"
@@ -3219,7 +3220,7 @@
    ]
   },
   {
-   "id": "T064",
+   "id": "T063",
    "zotero_key": "56NCM8DK",
    "merged_from": [],
    "title": "Deep Learning Based Near-Field User Localization with Beam Squint in Wideband XL-MIMO Systems",
@@ -3253,9 +3254,7 @@
      "sensing"
     ],
     "pt_mode": "ttd_only",
-    "delay_impl": [
-     "switched_line"
-    ],
+    "delay_impl": [],
     "band": "na"
    },
    "metrics": {},
@@ -3270,7 +3269,7 @@
    ]
   },
   {
-   "id": "T065",
+   "id": "T064",
    "zotero_key": "RV5IRWNK",
    "merged_from": [],
    "title": "Design Considerations for Wideband Hybrid Large-Scale Antenna Array and Implementation of a 5–23-GHz CMOS True-Time-Delay Circuit",
@@ -3300,18 +3299,28 @@
      "hardware_sys"
     ],
     "pt_mode": "ttd_only",
-    "delay_impl": [],
+    "delay_impl": [
+     "var_line"
+    ],
     "band": "multi"
    },
    "metrics": {
     "freq_lo_ghz": 5.0,
-    "freq_hi_ghz": 23.0
+    "freq_hi_ghz": 23.0,
+    "delay_max_ps": 125,
+    "bits": 3,
+    "area_mm2": 0.85,
+    "tech": "CMOS 40 nm"
    },
    "metrics_auto": [
+    "area_mm2",
+    "bits",
+    "delay_max_ps",
+    "freq_hi_ghz",
     "freq_lo_ghz",
-    "freq_hi_ghz"
+    "tech"
    ],
-   "notes": "",
+   "notes": "伸缩线（trombone）结构，3 位、125 ps，版图 1.6×0.53 mm²；驱动 1024 阵元相时混合阵",
    "zotero_collections": [
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
@@ -3319,7 +3328,7 @@
    ]
   },
   {
-   "id": "T066",
+   "id": "T065",
    "zotero_key": "L2QMDGD6",
    "merged_from": [],
    "title": "Hybrid Beamforming for Wideband Terahertz Massive MIMO Communications with Low-Resolution Phase Shifters and True-Time-Delay",
@@ -3360,7 +3369,7 @@
    ]
   },
   {
-   "id": "T067",
+   "id": "T066",
    "zotero_key": "P8M2M3KK",
    "merged_from": [],
    "title": "User Sensing in RIS-aided Wideband mmWave System with Beam-Squint and Beam-Split",
@@ -3407,7 +3416,7 @@
    ]
   },
   {
-   "id": "T068",
+   "id": "T067",
    "zotero_key": "HL6WWB3H",
    "merged_from": [],
    "title": "Fast Frequency-Direction Mapping Design for Data Communication With True-Time-Delay Array Architecture",
@@ -3450,7 +3459,7 @@
    ]
   },
   {
-   "id": "T069",
+   "id": "T068",
    "zotero_key": "NHURI9ZY",
    "merged_from": [],
    "title": "Angle-of-Departure Estimation Algorithms for True-Time-Delay Antenna Arrays with Software-Defined Radio",
@@ -3495,7 +3504,7 @@
    ]
   },
   {
-   "id": "T070",
+   "id": "T069",
    "zotero_key": "C3LR3JS7",
    "merged_from": [],
    "title": "Fast and Accurate Terahertz Beam Management via Frequency-Dependent Beamforming",
@@ -3538,7 +3547,7 @@
    ]
   },
   {
-   "id": "T071",
+   "id": "T070",
    "zotero_key": "HR2TR6NY",
    "merged_from": [],
    "title": "Ultra-compact quasi-true time delay for boosting wireless channel capacity",
@@ -3568,19 +3577,21 @@
      "delay_circuit"
     ],
     "pt_mode": "quasi_ttd",
-    "delay_impl": [],
+    "delay_impl": [
+     "var_line"
+    ],
     "band": "na"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "反射式结构，用 3D 可变 TTD 反射器改变波导到地的路径长度，在亚波长尺寸内实现准真时延（Nature 627: 88–94）",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
    ]
   },
   {
-   "id": "T072",
+   "id": "T071",
    "zotero_key": "6UD7LY7I",
    "merged_from": [],
    "title": "A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigation for Wideband Beamforming/Spatial-Nulling",
@@ -3617,14 +3628,14 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "ETH Hua Wang 组相时共口径收发阵；摘要未披露延时单元结构，实现方式待核正文",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
    ]
   },
   {
-   "id": "T073",
+   "id": "T072",
    "zotero_key": "4TEZ5TAM",
    "merged_from": [],
    "title": "Rainbow Beams for Wideband mmWave Radar: Beam Training",
@@ -3670,7 +3681,7 @@
    ]
   },
   {
-   "id": "T074",
+   "id": "T073",
    "zotero_key": "T5D5LSYA",
    "merged_from": [],
    "title": "Beam Squint Assisted User Localization in Near-Field Integrated Sensing and Communications Systems",
@@ -3703,9 +3714,7 @@
      "sensing"
     ],
     "pt_mode": "ttd_only",
-    "delay_impl": [
-     "switched_line"
-    ],
+    "delay_impl": [],
     "band": "na"
    },
    "metrics": {},
@@ -3720,7 +3729,7 @@
    ]
   },
   {
-   "id": "T075",
+   "id": "T074",
    "zotero_key": "JCTAGUVJ",
    "merged_from": [],
    "title": "Multicarrier Waveform Design for mmWave/THz Integrated Sensing and Communication",
@@ -3767,7 +3776,7 @@
    ]
   },
   {
-   "id": "T076",
+   "id": "T075",
    "zotero_key": "UZQUF6BA",
    "merged_from": [],
    "title": "The Manifestation of Spatial Wideband Effect in Circular Array: From Beam Split to Beam Defocus",
@@ -3809,7 +3818,7 @@
    ]
   },
   {
-   "id": "T077",
+   "id": "T076",
    "zotero_key": "LSJDDQJU",
    "merged_from": [],
    "title": "A 10ns Delay Range 1.5GHz BW True-Time-Delay Array-Based Passive-Active Signal Combiner with Negative-Cap Stabilized RAMP for Fast Precise Localization",
@@ -3866,7 +3875,7 @@
    ]
   },
   {
-   "id": "T078",
+   "id": "T077",
    "zotero_key": "USM6H4U5",
    "merged_from": [],
    "title": "Custom Over-the-air Scalable mmWave Testbed for Fast TTD-Based Rainbow Beam Training",
@@ -3912,7 +3921,7 @@
    ]
   },
   {
-   "id": "T079",
+   "id": "T078",
    "zotero_key": "4ITQCQJ7",
    "merged_from": [],
    "title": "TTD Configurations for Near-Field Beamforming: Parallel, Serial, or Hybrid?",
@@ -3955,7 +3964,7 @@
    ]
   },
   {
-   "id": "T080",
+   "id": "T079",
    "zotero_key": "LC2DTSYZ",
    "merged_from": [],
    "title": "A Wideband Transmitarray Antenna Based on True-Time Delay Magneto-Electric Dipole Elements",
@@ -3990,13 +3999,14 @@
     ],
     "pt_mode": "quasi_ttd",
     "delay_impl": [
-     "metasurface"
+     "metasurface",
+     "antenna_level"
     ],
-    "band": "mmwave"
+    "band": "multi"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "磁电偶极子 + 带状线延时的透射阵单元，相位覆盖 1200°；延时在单元内由线长设定",
    "zotero_collections": [
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
@@ -4004,7 +4014,7 @@
    ]
   },
   {
-   "id": "T081",
+   "id": "T080",
    "zotero_key": "NRAM5XA9",
    "merged_from": [],
    "title": "Hybrid Delay-Phase Precoding in Wideband UM-MIMO Systems Under True Time Delay and Phase Shifter Hardware Limitations",
@@ -4046,7 +4056,7 @@
    ]
   },
   {
-   "id": "T082",
+   "id": "T081",
    "zotero_key": "K3NTPBJF",
    "merged_from": [],
    "title": "Investigating the Bistatic Sensing Capability of a Broadcasting 5G-NR BS and a True-Time-Delay Array UE",
@@ -4089,7 +4099,7 @@
    ]
   },
   {
-   "id": "T083",
+   "id": "T082",
    "zotero_key": "8SS7ZCFH",
    "merged_from": [],
    "title": "YOLO: An Efficient Terahertz Band Integrated Sensing and Communications Scheme With Beam Squint",
@@ -4124,7 +4134,7 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_line"
+     "slow_wave_tl"
     ],
     "band": "thz"
    },
@@ -4139,7 +4149,7 @@
    ]
   },
   {
-   "id": "T084",
+   "id": "T083",
    "zotero_key": "ZRB6BIWW",
    "merged_from": [],
    "title": "3D Beamforming Through Joint Phase-Time Arrays",
@@ -4184,7 +4194,7 @@
    ]
   },
   {
-   "id": "T085",
+   "id": "T084",
    "zotero_key": "RZA47XGU",
    "merged_from": [],
    "title": "Beamforming with Joint Phase and Time Array: System Design, Prototyping and Performance",
@@ -4230,7 +4240,7 @@
    ]
   },
   {
-   "id": "T086",
+   "id": "T085",
    "zotero_key": "PUKJLT5I",
    "merged_from": [],
    "title": "Cross Near- and Far-Field Beamforming for Wideband Multi-User Terahertz Communications",
@@ -4272,7 +4282,7 @@
    ]
   },
   {
-   "id": "T087",
+   "id": "T086",
    "zotero_key": "CJKFYV2H",
    "merged_from": [],
    "title": "Joint Delay-Phase Precoding Under True-Time Delay Constraints in Wideband Sub-THz Hybrid Massive MIMO Systems",
@@ -4313,7 +4323,7 @@
    ]
   },
   {
-   "id": "T088",
+   "id": "T087",
    "zotero_key": "GBWQMFBS",
    "merged_from": [],
    "title": "Near-Field Beam Training with Analog Extremely Large True-Time-Delay Arrays: (Invited Paper)",
@@ -4356,7 +4366,7 @@
    ]
   },
   {
-   "id": "T089",
+   "id": "T088",
    "zotero_key": "4ERFV6FB",
    "merged_from": [],
    "title": "Near-Field Wideband Beamforming for Extremely Large Antenna Arrays",
@@ -4398,7 +4408,7 @@
    ]
   },
   {
-   "id": "T090",
+   "id": "T089",
    "zotero_key": "9BLUZMNI",
    "merged_from": [],
    "title": "3-D Hybrid Beamforming Based on Time Delay Compensation Network",
@@ -4439,7 +4449,7 @@
    ]
   },
   {
-   "id": "T091",
+   "id": "T090",
    "zotero_key": "TAT962R2",
    "merged_from": [],
    "title": "FlexLink Demo: Flexible Frequency-Dependent Multi-Beamforming with Delay-Phased Array",
@@ -4482,7 +4492,7 @@
    ]
   },
   {
-   "id": "T092",
+   "id": "T091",
    "zotero_key": "73XDD6KA",
    "merged_from": [],
    "title": "Wideband Beamforming for Near-Field Communications With Circular Arrays",
@@ -4525,7 +4535,7 @@
    ]
   },
   {
-   "id": "T093",
+   "id": "T092",
    "zotero_key": "ZWVIG9G2",
    "merged_from": [],
    "title": "A Single-Channel FMCW Radar Based on 1-bit Time-modulated Array",
@@ -4574,7 +4584,7 @@
    ]
   },
   {
-   "id": "T094",
+   "id": "T093",
    "zotero_key": "VH37GBX5",
    "merged_from": [],
    "title": "A TTD-Based Fast Precise Localization Enabled by Passive–Active Signal Combiner With Negative-Capacitance Stabilized RAMP",
@@ -4621,7 +4631,7 @@
    ]
   },
   {
-   "id": "T095",
+   "id": "T094",
    "zotero_key": "YSXIZ5Q8",
    "merged_from": [],
    "title": "Adaptive TTD Configurations for Near-Field Communications: An Unsupervised Transformer Approach",
@@ -4663,7 +4673,7 @@
    ]
   },
   {
-   "id": "T096",
+   "id": "T095",
    "zotero_key": "WBCY5PKI",
    "merged_from": [],
    "title": "An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With Single RF Chain",
@@ -4704,7 +4714,7 @@
    ]
   },
   {
-   "id": "T097",
+   "id": "T096",
    "zotero_key": "KN38JWSC",
    "merged_from": [],
    "title": "Beam Squint Mitigation in Wideband Hybrid Beamformers: Full-TTD, Sparse-TTD, or Non-TTD?",
@@ -4748,7 +4758,7 @@
    ]
   },
   {
-   "id": "T098",
+   "id": "T097",
    "zotero_key": "47MEIFKP",
    "merged_from": [],
    "title": "Beamfocusing Optimization for Near-Field Wideband Multi-User Communications",
@@ -4790,7 +4800,7 @@
    ]
   },
   {
-   "id": "T099",
+   "id": "T098",
    "zotero_key": "8Y7ZBXEE",
    "merged_from": [],
    "title": "Cramér-Rao Bound Optimization for Near-Field Wideband ISAC: Delay-Phase Precoding for Beam Squint Mitigation",
@@ -4839,7 +4849,7 @@
    ]
   },
   {
-   "id": "T100",
+   "id": "T099",
    "zotero_key": "WUL56X8V",
    "merged_from": [],
    "title": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
@@ -4883,7 +4893,7 @@
    ]
   },
   {
-   "id": "T101",
+   "id": "T100",
    "zotero_key": "FKBLQGJN",
    "merged_from": [],
    "title": "Exploiting Beam Split Effect on Wideband Beam Alignment: A Deep Unfolding based Posterior Matching Approach",
@@ -4928,7 +4938,7 @@
    ]
   },
   {
-   "id": "T102",
+   "id": "T101",
    "zotero_key": "A9T8N2I4",
    "merged_from": [
     "DX6L4SJH"
@@ -4975,7 +4985,7 @@
    ]
   },
   {
-   "id": "T103",
+   "id": "T102",
    "zotero_key": "YBQLD7DZ",
    "merged_from": [],
    "title": "FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Networks",
@@ -5017,7 +5027,7 @@
    ]
   },
   {
-   "id": "T104",
+   "id": "T103",
    "zotero_key": "J89GYVK7",
    "merged_from": [],
    "title": "Near-Field Beamforming for Terahertz Communications With NLG and Massive MIMO",
@@ -5061,7 +5071,7 @@
    ]
   },
   {
-   "id": "T105",
+   "id": "T104",
    "zotero_key": "7BKS7WDP",
    "merged_from": [],
    "title": "Next Generation Advanced Transceiver Technologies for 6G and Beyond",
@@ -5085,7 +5095,7 @@
    "doi": "10.1109/JSAC.2025.3536557",
    "url": "https://ieeexplore.ieee.org/document/10858129/?arnumber=10858129",
    "abstract": "To accommodate new applications such as extended reality, fully autonomous vehicular networks and the metaverse, next generation wireless networks are going to be subject to much more stringent performance requirements than the fifth-generation (5G) in terms of data rates, reliability, latency, and connectivity. It is thus necessary to develop next generation advanced transceiver (NGAT) technologies for efficient signal transmission and reception. In this tutorial, we explore the evolution of NGAT from three different perspectives. Specifically, we first provide an overview of new-field NGAT technology, which shifts from conventional far-field channel models to new near-field channel models. Then, three new-form NGAT technologies and their design challenges are presented, including reconfigurable intelligent surfaces, flexible antennas, and holographic multi-input multi-output (MIMO) systems. Subsequently, we discuss recent advances in semantic-aware NGAT technologies, which can utilize new metrics for advanced transceiver designs. Finally, we point out other promising transceiver technologies for future research.",
-   "scope": "core",
+   "scope": "bg",
    "verified": "meta",
    "facets": {
     "layer": [
@@ -5100,14 +5110,14 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "6G 先进收发机技术教程性综述（近场、超大规模 MIMO、相时阵），非器件本体，降为背景",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
    ]
   },
   {
-   "id": "T106",
+   "id": "T105",
    "zotero_key": "SHTNS2G7",
    "merged_from": [],
    "title": "Optimizing TTD-based Wideband Hybrid Beamforming for Energy-Efficient Wireless Power Transfer",
@@ -5151,7 +5161,7 @@
    ]
   },
   {
-   "id": "T107",
+   "id": "T106",
    "zotero_key": "I9DKGFIM",
    "merged_from": [],
    "title": "Wideband Near-Field Integrated Sensing and Communications: A hybrid precoding perspective",
@@ -5198,7 +5208,7 @@
    ]
   },
   {
-   "id": "T108",
+   "id": "T107",
    "zotero_key": "XNNKLQYN",
    "merged_from": [],
    "title": "一种面向多天线系统的高面积效率2~18 GHz真延迟电路设计",
@@ -5234,13 +5244,23 @@
    },
    "metrics": {
     "freq_lo_ghz": 2.0,
-    "freq_hi_ghz": 18.0
+    "freq_hi_ghz": 18.0,
+    "delay_max_ps": 378,
+    "res_ps": 6,
+    "bits": 6,
+    "area_mm2": 2.7,
+    "tech": "SiGe BiCMOS 0.13 µm"
    },
    "metrics_auto": [
+    "area_mm2",
+    "bits",
+    "delay_max_ps",
+    "freq_hi_ghz",
     "freq_lo_ghz",
-    "freq_hi_ghz"
+    "res_ps",
+    "tech"
    ],
-   "notes": "",
+   "notes": "人工传输线（ATL）延时单元，6 位、6 ps 步进、378 ps 最大延时，芯片 3×0.9 mm²、141.6 ps/mm²",
    "zotero_collections": [
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
@@ -5248,7 +5268,7 @@
    ]
   },
   {
-   "id": "T109",
+   "id": "T108",
    "zotero_key": "7556XNJ2",
    "merged_from": [],
    "title": "Fast Sensing Method Based on Beam Squint and Beam Split of Terahertz Reflective Intelligent Surfaces",
@@ -5294,7 +5314,7 @@
    ]
   },
   {
-   "id": "T110",
+   "id": "T109",
    "zotero_key": "N445RXC5",
    "merged_from": [],
    "title": "Near-Field Wideband Beam Training Based on Distance-Dependent Beam Split",
@@ -5337,7 +5357,7 @@
    ]
   },
   {
-   "id": "T111",
+   "id": "T110",
    "zotero_key": "R88GBBYK",
    "merged_from": [],
    "title": "Delay-Phase Optimization for Hybrid Precoding in WideBand Massive MIMO System*",
@@ -5381,7 +5401,7 @@
    ]
   },
   {
-   "id": "T112",
+   "id": "T111",
    "zotero_key": "KM8889UC",
    "merged_from": [],
    "title": "Frequency-Dependent Beamforming for Hybrid Near-Far Field Communications Through Joint Phase-Time Arrays",
@@ -5427,7 +5447,7 @@
    ]
   },
   {
-   "id": "T113",
+   "id": "T112",
    "zotero_key": "XZKP7ECK",
    "merged_from": [],
    "title": "Optimal Resource Allocation Design for Wideband Integrated Sensing and Communication Systems",
@@ -5471,7 +5491,7 @@
    ]
   },
   {
-   "id": "T114",
+   "id": "T113",
    "zotero_key": "5RRIJ39E",
    "merged_from": [
     "LLMKRKKY"
@@ -5515,7 +5535,7 @@
    ]
   },
   {
-   "id": "T115",
+   "id": "T114",
    "zotero_key": "BHWR4833",
    "merged_from": [],
    "title": "Cross Far- and Near-Field Beam Management Technologies in Millimeter-Wave and Terahertz MIMO Systems",
@@ -5557,7 +5577,7 @@
    ]
   },
   {
-   "id": "T116",
+   "id": "T115",
    "zotero_key": "P28L65UB",
    "merged_from": [],
    "title": "Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with Millimeter Wave Testbed for Applications in Radar Systems",
@@ -5606,7 +5626,7 @@
    ]
   },
   {
-   "id": "T117",
+   "id": "T116",
    "zotero_key": "6P9QS556",
    "merged_from": [
     "L8BP3VJ5"
@@ -5655,7 +5675,7 @@
    ]
   },
   {
-   "id": "T118",
+   "id": "T117",
    "zotero_key": "AC2QRZE7",
    "merged_from": [],
    "title": "Integrated sensing and communication system based on a photonic integrated broadband multi-beamformer",
@@ -5692,11 +5712,11 @@
     "delay_impl": [
      "photonic"
     ],
-    "band": "sub6"
+    "band": "cmwave"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "光子集成光真时延 Blass 矩阵，Ku 段同时合成五个无斜视波束，兼做雷达感知与通信",
    "zotero_collections": [
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
@@ -5706,7 +5726,7 @@
    ]
   },
   {
-   "id": "T119",
+   "id": "T118",
    "zotero_key": "HI48UIUS",
    "merged_from": [],
    "title": "Hybrid True-Time-Delay Array-Based Subband Beam Design for Multi-User Data Communication",
@@ -5747,7 +5767,7 @@
    ]
   },
   {
-   "id": "T120",
+   "id": "T119",
    "zotero_key": "HSWTKDQI",
    "merged_from": [],
    "title": "Deep Learning Based Near-Field Positioning in True-Time-Delay Array Systems",
@@ -5796,7 +5816,7 @@
    ]
   },
   {
-   "id": "T121",
+   "id": "T120",
    "zotero_key": "ZYVQPQ2F",
    "merged_from": [],
    "title": "Calibration for Multibeam Time-Modulated Array Antenna with Low Sidelobe Levels",
@@ -5840,7 +5860,7 @@
    ]
   },
   {
-   "id": "T122",
+   "id": "T121",
    "zotero_key": "TKLDG8U3",
    "merged_from": [],
    "title": "CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam Radar",
@@ -5886,7 +5906,7 @@
    ]
   },
   {
-   "id": "T123",
+   "id": "T122",
    "zotero_key": "XALFVXN7",
    "merged_from": [],
    "title": "Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integrated sensing and communication",
@@ -5922,14 +5942,13 @@
     ],
     "pt_mode": "quasi_ttd",
     "delay_impl": [
-     "switched_line",
      "photonic"
     ],
     "band": "sub6"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "频率梳 + 频率分集阵 + 光子混频，明确取消延时线；原标注的开关线系关键词误命中",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements",
@@ -5937,7 +5956,7 @@
    ]
   },
   {
-   "id": "T124",
+   "id": "T123",
    "zotero_key": "DT7YE2FY",
    "merged_from": [],
    "title": "Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communications",
@@ -5982,7 +6001,7 @@
    ]
   },
   {
-   "id": "T125",
+   "id": "T124",
    "zotero_key": "DWSBNUTD",
    "merged_from": [],
    "title": "Delay Alignment Modulation With Hybrid Analog/Digital Beamforming for Millimeter Wave and Terahertz Communications",
@@ -6028,7 +6047,7 @@
    ]
   },
   {
-   "id": "T126",
+   "id": "T125",
    "zotero_key": "PI5WXD4J",
    "merged_from": [],
    "title": "Fully-Connected Microwave Photonic Multi-Beamformer with Fast Beam-Steering for Broadband Wireless Communication",
@@ -6062,21 +6081,26 @@
     ],
     "pt_mode": "quasi_ttd",
     "delay_impl": [
-     "switched_line",
      "photonic"
     ],
-    "band": "mmwave"
+    "band": "cmwave"
    },
-   "metrics": {},
-   "metrics_auto": [],
-   "notes": "",
+   "metrics": {
+    "delay_max_ps": 310.84,
+    "res_ps": 4.93
+   },
+   "metrics_auto": [
+    "delay_max_ps",
+    "res_ps"
+   ],
+   "notes": "硅基 8 通道集成可调光真时延线（OTTDL），单通道 310.84 ps、4.93 ps 步进、状态切换 60 ns；全连接多波束网络",
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
    ]
   },
   {
-   "id": "T127",
+   "id": "T126",
    "zotero_key": "TU9YAPZW",
    "merged_from": [],
    "title": "Initial Access Design for Millimeter Wave IoT Networks Based on Rainbow Link Protocol",
@@ -6117,7 +6141,7 @@
    ]
   },
   {
-   "id": "T128",
+   "id": "T127",
    "zotero_key": "SLFFSPQW",
    "merged_from": [],
    "title": "Nonreciprocal Magnetless Phased-Array Antenna with Decoupled Beam Scanning",
@@ -6136,7 +6160,7 @@
    "doi": "10.1109/Metamaterials65622.2025.11174193",
    "url": "https://ieeexplore.ieee.org/document/11174193/",
    "abstract": "Time-modulated materials have emerged as a means to realize microwave nonreciprocity and are therefore an enabling technology for future antenna applications. Here, we show how such materials, when implemented as nonreciprocal phase shifters, can realize an element-level in-band full-duplex phased-array antenna with decoupled beam scanning. Specifically, each element of the array can support simultaneous transmit and receive beam signals; therefore transmit and receive beams can scan to independent directions, with independent transmit and receive feed ports. Transmit and receive signal isolation depends on the implementation of a microwave coupler but requires no active cancellation. The phased-array feed itself is modular with respect to the antenna elements.",
-   "scope": "core",
+   "scope": "bg",
    "verified": "meta",
    "facets": {
     "layer": [
@@ -6151,14 +6175,14 @@
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "时间调制非互易移相器实现收发解耦扫描；机制是相位而非时延，降为背景",
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
    ]
   },
   {
-   "id": "T129",
+   "id": "T128",
    "zotero_key": "AYTB59KI",
    "merged_from": [],
    "title": "A Review of True Time Delay-Based Beamforming and Analysis of Some Practical Implications",
@@ -6187,9 +6211,7 @@
      "architecture"
     ],
     "pt_mode": "ttd_only",
-    "delay_impl": [
-     "switched_line"
-    ],
+    "delay_impl": [],
     "band": "na"
    },
    "metrics": {},
@@ -6201,7 +6223,7 @@
    ]
   },
   {
-   "id": "T130",
+   "id": "T129",
    "zotero_key": "GH4NFJSC",
    "merged_from": [],
    "title": "Channel Estimation and Hybrid Precoding for Massive MIMO-OTFS System With Doubly Squint",
@@ -6246,7 +6268,7 @@
    ]
   },
   {
-   "id": "T131",
+   "id": "T130",
    "zotero_key": "2J8CBW42",
    "merged_from": [],
    "title": "Joint Phase Time Array: Opportunities, Challenges, and System Design Considerations",
@@ -6289,7 +6311,7 @@
    ]
   },
   {
-   "id": "T132",
+   "id": "T131",
    "zotero_key": "8EGVM5N6",
    "merged_from": [],
    "title": "Delay-Phase Joint Optimization for Wideband Hybrid Precoding Massive MIMO Systems with Angular Spread",
@@ -6331,7 +6353,7 @@
    ]
   },
   {
-   "id": "T133",
+   "id": "T132",
    "zotero_key": "RXHW8AYM",
    "merged_from": [],
    "title": "Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Rainbow Beamforming Approach",
@@ -6376,7 +6398,7 @@
    ]
   },
   {
-   "id": "T134",
+   "id": "T133",
    "zotero_key": "LECF69JU",
    "merged_from": [],
    "title": "Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility",
@@ -6418,7 +6440,7 @@
    ]
   },
   {
-   "id": "T135",
+   "id": "T134",
    "zotero_key": "76WSXLNI",
    "merged_from": [],
    "title": "A Hardware-Efficient Hybrid Beamforming Architecture for Near-Field Beam Training in 6G Wideband XL-MIMO Systems",
@@ -6461,7 +6483,7 @@
    ]
   },
   {
-   "id": "T136",
+   "id": "T135",
    "zotero_key": "TWPEWILX",
    "merged_from": [],
    "title": "A preliminary evaluation on uplink coverage extension in millimeter wave communication using repeater with TTD array",
@@ -6504,7 +6526,7 @@
    ]
   },
   {
-   "id": "T137",
+   "id": "T136",
    "zotero_key": "RYCZZIEI",
    "merged_from": [],
    "title": "Cramer-Rao Bound for Angle of Arrival Estimates in True-Time-Delay Systems",
@@ -6546,7 +6568,7 @@
    ]
   },
   {
-   "id": "T138",
+   "id": "T137",
    "zotero_key": "RJ65ZC8G",
    "merged_from": [],
    "title": "Deep Learning-Based TTD Hybrid Beamforming for Wideband Near-Field UCA Systems",
@@ -6590,7 +6612,7 @@
    ]
   },
   {
-   "id": "T139",
+   "id": "T138",
    "zotero_key": "2ZAR3LEA",
    "merged_from": [],
    "title": "Frequency-Dependent Beamforming and Beam Training for XL-MIMO With Practical TTDs",
@@ -6635,7 +6657,7 @@
    ]
   },
   {
-   "id": "T140",
+   "id": "T139",
    "zotero_key": "JYMBSBJX",
    "merged_from": [
     "YARFZZV6"
@@ -6684,7 +6706,7 @@
    ]
   },
   {
-   "id": "T141",
+   "id": "T140",
    "zotero_key": "Y5E38UEK",
    "merged_from": [],
    "title": "Low-Overhead Sensing-Aided Communication with Frequency-Compensated Rainbow Beams",
@@ -6730,7 +6752,7 @@
    ]
   },
   {
-   "id": "T142",
+   "id": "T141",
    "zotero_key": "SWUYWHEN",
    "merged_from": [],
    "title": "Mitigating Beam Squint in Wideband Transmission: A Hardware-Aware TTD Precoding for XL Arrays",
@@ -6774,7 +6796,7 @@
    ]
   },
   {
-   "id": "T143",
+   "id": "T142",
    "zotero_key": "F7L6XSSZ",
    "merged_from": [],
    "title": "Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Links",
@@ -6818,7 +6840,7 @@
    ]
   },
   {
-   "id": "T144",
+   "id": "T143",
    "zotero_key": "HS4RSYQL",
    "merged_from": [],
    "title": "Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Applications, and Technical Challenges",
@@ -6864,7 +6886,7 @@
    ]
   },
   {
-   "id": "T145",
+   "id": "T144",
    "zotero_key": "LM32VSTQ",
    "merged_from": [],
    "title": "SPOT: Single-Shot Positioning via Trainable Near-Field Rainbow Beamforming",
@@ -6906,7 +6928,7 @@
    ]
   },
   {
-   "id": "T146",
+   "id": "T145",
    "zotero_key": "8HBG472G",
    "merged_from": [],
    "title": "Subarray-Based Fast Beam Management for Wideband MIMO Systems",
@@ -6948,7 +6970,7 @@
    ]
   },
   {
-   "id": "T147",
+   "id": "T146",
    "zotero_key": "4PBJEP7V",
    "merged_from": [],
    "title": "TTD-assisted Hybrid Beamfocusing for Near-Field Wideband Integrated Sensing and Communication",
@@ -6990,7 +7012,7 @@
    ]
   },
   {
-   "id": "T148",
+   "id": "T147",
    "zotero_key": "LVCBYUK9",
    "merged_from": [],
    "title": "TTD-Based Hybrid Beamforming for Multi-User Near-Field Communications: A Riemannian Optimization Approach",
@@ -7033,7 +7055,7 @@
    ]
   },
   {
-   "id": "T149",
+   "id": "T148",
    "zotero_key": "EX57M3XE",
    "merged_from": [],
    "title": "Two-Stage High-Resolution AoA Estimation with Rainbow Beams",
@@ -7075,7 +7097,7 @@
    ]
   },
   {
-   "id": "T150",
+   "id": "T149",
    "zotero_key": "8GVFMT43",
    "merged_from": [],
    "title": "A 3–5.5 GHz Compact, Power-Efficient, Switched LC Delay-Line With 0.2–1.1 ns Delay Range",
@@ -7105,7 +7127,6 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_line",
      "lc"
     ],
     "band": "sub6"
@@ -7114,22 +7135,24 @@
     "delay_min_ps": 200.0,
     "delay_max_ps": 1100.0,
     "freq_lo_ghz": 3.0,
-    "freq_hi_ghz": 5.5
+    "freq_hi_ghz": 5.5,
+    "tech": "CMOS 65 nm"
    },
    "metrics_auto": [
-    "delay_min_ps",
     "delay_max_ps",
+    "delay_min_ps",
+    "freq_hi_ghz",
     "freq_lo_ghz",
-    "freq_hi_ghz"
+    "tech"
    ],
-   "notes": "",
+   "notes": "LPTV 开关 LC 延时线，把 8 路径滤波器的谐波峰拼接成宽带通带，电感用于扩展带宽而非储能；题名含 delay-line 但并非开关线拓扑",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
    ]
   },
   {
-   "id": "T151",
+   "id": "T150",
    "zotero_key": "ZHS5LC6G",
    "merged_from": [],
    "title": "A 6–33-GHz Half-Nanosecond True-Time Delay Line With Gain Compensation for Wideband Large-Scale Antenna Array",
@@ -7159,27 +7182,28 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
-     "switched_line",
-     "slow_wave_tl"
+     "switched_line"
     ],
     "band": "multi"
    },
    "metrics": {
     "freq_lo_ghz": 6.0,
-    "freq_hi_ghz": 33.0
+    "freq_hi_ghz": 33.0,
+    "delay_max_ps": 500
    },
    "metrics_auto": [
-    "freq_lo_ghz",
-    "freq_hi_ghz"
+    "delay_max_ps",
+    "freq_hi_ghz",
+    "freq_lo_ghz"
    ],
-   "notes": "",
+   "notes": "选路式（path-selecting）TTD，标题 half-nanosecond 即约 500 ps；T 型线圈峰值电感做增益补偿",
    "zotero_collections": [
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
    ]
   },
   {
-   "id": "T152",
+   "id": "T151",
    "zotero_key": "YVK26UHK",
    "merged_from": [],
    "title": "MARBLE-Net: Learning to Localize in Multipath Environment with Adaptive Rainbow Beams",
@@ -7222,7 +7246,7 @@
    ]
   },
   {
-   "id": "T153",
+   "id": "T152",
    "zotero_key": "TMR2RD4L",
    "merged_from": [],
    "title": "The Radon Transform, True Time Delay Beamforming, and Ultra-Wideband Antenna Arrays (Invited Paper)",
@@ -7265,7 +7289,7 @@
    ]
   },
   {
-   "id": "T154",
+   "id": "T153",
    "zotero_key": "8ZSXRKR4",
    "merged_from": [],
    "title": "Volumetric beam focusing: a new paradigm in extreme MIMO",
@@ -7308,7 +7332,7 @@
    ]
   },
   {
-   "id": "T155",
+   "id": "T154",
    "zotero_key": "XSEUTXNT",
    "merged_from": [],
    "title": "Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation",
@@ -7343,11 +7367,11 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [],
-    "band": "na"
+    "band": "cmwave"
    },
    "metrics": {},
    "metrics_auto": [],
-   "notes": "",
+   "notes": "子阵级 TTD 芯片 + 阵元级移相器的 Ku 段 1024 阵元混合阵；TTD 芯片内部延时结构摘要未披露，待核",
    "zotero_collections": [
     "TDD Hardware",
     "Beam Squint & Split Mitigation",
@@ -7355,7 +7379,7 @@
    ]
   },
   {
-   "id": "T156",
+   "id": "T155",
    "zotero_key": "HXZDJDHR",
    "merged_from": [],
    "title": "Homomorphic Directional Beamforming with Analog True Time Delay Arrays",
@@ -7396,7 +7420,7 @@
    ]
   },
   {
-   "id": "T157",
+   "id": "T156",
    "zotero_key": "V6SK78AJ",
    "merged_from": [],
    "title": "Near-Field Wideband Beamforming for ISAC via Algorithm Unrolling",
@@ -7438,7 +7462,7 @@
    ]
   },
   {
-   "id": "T158",
+   "id": "T157",
    "zotero_key": "IXY4YQN5",
    "merged_from": [],
    "title": "A 0.14-mm2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Lines Covering 52.8ps for 5G/B5G Carrier Aggregation",
@@ -7478,21 +7502,31 @@
     ],
     "pt_mode": "ttd_only",
     "delay_impl": [
+     "var_line",
+     "lc",
      "slow_wave_tl"
     ],
-    "band": "na"
+    "band": "multi"
    },
    "metrics": {
     "delay_min_ps": 52.8,
     "delay_max_ps": 52.8,
-    "area_mm2": 0.14
+    "area_mm2": 0.14,
+    "res_ps": 4.8,
+    "tech": "CMOS 65 nm",
+    "freq_lo_ghz": 21,
+    "freq_hi_ghz": 31
    },
    "metrics_auto": [
-    "delay_min_ps",
+    "area_mm2",
     "delay_max_ps",
-    "area_mm2"
+    "delay_min_ps",
+    "freq_hi_ghz",
+    "freq_lo_ghz",
+    "res_ps",
+    "tech"
    ],
-   "notes": "",
+   "notes": "混合型：反射式 TTD + 两级全通网络（APN）TTD + 慢波传输线提面积效率；21–31 GHz、52.8 ps、4.8 ps 步进",
    "zotero_collections": [
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
@@ -7500,7 +7534,7 @@
    ]
   },
   {
-   "id": "T159",
+   "id": "T158",
    "zotero_key": "IDQ885C8",
    "merged_from": [],
    "title": "Beyond Beam Sweeping: One-Shot Satellite Acquisition With Doppler-Aware Rainbow Beamforming",
@@ -7542,7 +7576,7 @@
    ]
   },
   {
-   "id": "T160",
+   "id": "T159",
    "zotero_key": "K9ZEDWF9",
    "merged_from": [],
    "title": "Wireless wavefront shaping for non-coherent few-shot near-field localization",
@@ -7583,7 +7617,7 @@
    ]
   },
   {
-   "id": "T161",
+   "id": "T160",
    "zotero_key": "D8FTSHLY",
    "merged_from": [],
    "title": "Homomorphic Directional Beamforming for Analog True-Time-Delay Arrays with Parameter Learning",
@@ -7623,7 +7657,7 @@
    ]
   },
   {
-   "id": "T162",
+   "id": "T161",
    "zotero_key": "NXEQFDX7",
    "merged_from": [],
    "title": "Phase-Time Array Enabled Multistatic Sensing with Multi-Level Fusion for UAV Localization",
