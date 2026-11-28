@@ -192,6 +192,11 @@ h1 {
 
 .linkbtn:hover { text-decoration: underline; }
 
+/* 作者样式里的 display 会盖掉 [hidden] 的 UA 规则，必须显式声明 */
+.grid[hidden],
+.tablewrap[hidden],
+.morewrap[hidden] { display: none !important; }
+
 .grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
