@@ -9,3 +9,4 @@ data/raw/*.csv
 data/raw/*.json
 !data/raw/.gitkeep
 .workbuddy/
+*.before-*
