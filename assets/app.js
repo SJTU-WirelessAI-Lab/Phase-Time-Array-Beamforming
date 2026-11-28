@@ -12,6 +12,116 @@
 
   var $ = function (id) { return document.getElementById(id); };
 
+  // ---------- 语言 ----------
+  var I18N = {
+    zh: {
+      title: "相时阵波束赋形索引 · Phase Time Array Beamforming",
+      desc: "相时阵（TTD / JPTA / 时延-相位预编码）波束赋形文献索引：器件、阵列架构、算法与系统。",
+      kicker: "SJTU Wireless AI Lab · 文献索引",
+      h1: "相时阵波束赋形索引",
+      subtitle: "Phase Time Array Beamforming: An Index",
+      lede: "统一编号、四个正交维度，覆盖真时延器件与电路、阵列架构、波束训练与彩虹波束、时延-相位预编码、近场宽带赋形与感知定位。",
+      search_ph: "搜索题名、作者、出处、编号…",
+      view_card: "卡片",
+      view_table: "表格",
+      reset: "清除筛选",
+      more: "显示更多",
+      more_left: "显示更多（还剩 {n} 条）",
+      count: "共 {n} 条",
+      count_partial: "共 {n} 条（全库 {m}）",
+      empty: "没有符合当前筛选的条目。",
+      st_total: "条目总数",
+      st_core: "核心",
+      st_years: "年份跨度",
+      st_journal: "期刊",
+      st_conf: "会议",
+      f_layer: "层级",
+      f_pt: "相时结构",
+      f_func: "功能",
+      f_impl: "实现方式",
+      f_band: "频段",
+      f_scope: "范围",
+      scope_core: "核心",
+      scope_bg: "背景",
+      tag_bg: "背景",
+      m_delay: "延时",
+      m_area: "面积",
+      m_power: "功耗",
+      c_id: "编号",
+      c_year: "年份",
+      c_title: "题名",
+      c_author: "首作者",
+      c_venue: "出处",
+      c_pt: "相时结构",
+      c_impl: "实现方式",
+      c_band: "频段",
+      tbd: "待核",
+      cite: "<strong>引用</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).",
+      meta: "数据 CC BY 4.0 · 站点代码 MIT · 标 † 的指标取自论文题名，待与全文核对；“—” 表示原文未披露或尚未核校。"
+    },
+    en: {
+      title: "Phase Time Array Beamforming: An Index · 相时阵波束赋形索引",
+      desc: "An index of phase-time array beamforming (TTD / JPTA / delay-phase precoding): devices, array architectures, algorithms and systems.",
+      kicker: "SJTU Wireless AI Lab · Literature index",
+      h1: "Phase Time Array Beamforming",
+      subtitle: "An Index · 相时阵波束赋形索引",
+      lede: "One identifier per work, four orthogonal facets, covering true-time-delay devices and circuits, array architectures, beam training and rainbow beams, delay-phase precoding, near-field wideband focusing and sensing/localization.",
+      search_ph: "Search title, author, venue, ID…",
+      view_card: "Cards",
+      view_table: "Table",
+      reset: "Clear filters",
+      more: "Show more",
+      more_left: "Show more ({n} left)",
+      count: "{n} entries",
+      count_partial: "{n} entries (of {m} in total)",
+      empty: "No entry matches the current filters.",
+      st_total: "Entries",
+      st_core: "Core",
+      st_years: "Years",
+      st_journal: "Journals",
+      st_conf: "Conferences",
+      f_layer: "Layer",
+      f_pt: "Structure",
+      f_func: "Function",
+      f_impl: "Implementation",
+      f_band: "Band",
+      f_scope: "Scope",
+      scope_core: "Core",
+      scope_bg: "Background",
+      tag_bg: "bg",
+      m_delay: "Delay",
+      m_area: "Area",
+      m_power: "Power",
+      c_id: "ID",
+      c_year: "Year",
+      c_title: "Title",
+      c_author: "First author",
+      c_venue: "Venue",
+      c_pt: "Structure",
+      c_impl: "Implementation",
+      c_band: "Band",
+      tbd: "to verify",
+      cite: "<strong>Cite</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).",
+      meta: "Data CC BY 4.0 · site code MIT · metrics marked † are quoted from titles and await full-text checks; “—” means not disclosed by the source or not yet reviewed."
+    }
+  };
+
+  var LANG = "zh";
+  function T(k) {
+    return (I18N[LANG] && I18N[LANG][k]) || I18N.zh[k] || k;
+  }
+
+  function detectLang() {
+    try {
+      var q = new URLSearchParams(location.search).get("lang");
+      if (q === "zh" || q === "en") return q;
+      var saved = localStorage.getItem("pta-lang");
+      if (saved === "zh" || saved === "en") return saved;
+      var nav = (navigator.language || "zh").toLowerCase();
+      return nav.indexOf("zh") === 0 ? "zh" : "en";
+    } catch (e) { return "zh"; }
+  }
+
   function esc(s) {
     return String(s == null ? "" : s)
       .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
@@ -46,12 +156,13 @@
 
   function label(group, key) {
     var t = TAX[group] && TAX[group][key];
-    return (t && (t.zh || t)) || key;
+    if (!t) return key;
+    return t[LANG] || t.zh || key;
   }
 
   function implStr(r) {
     var v = (r.facets && r.facets.delay_impl) || [];
-    if (!v.length) return "—";
+    if (!v.length) return r.scope === "core" ? esc(T("tbd")) : "—";
     return v.map(function (k) { return esc(label("delay_impl", k)); }).join(" + ");
   }
 
@@ -67,15 +178,47 @@
     return null;
   }
 
+  // ---------- 语言切换 ----------
+  function applyLang() {
+    document.documentElement.lang = LANG === "zh" ? "zh-CN" : "en";
+    document.title = T("title");
+    var md = document.querySelector('meta[name="description"]');
+    if (md) md.setAttribute("content", T("desc"));
+
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n]"), function (el) {
+      var k = el.getAttribute("data-i18n");
+      if (k === "cite") { el.innerHTML = T("cite"); return; }
+      el.textContent = T(k);
+    });
+    Array.prototype.forEach.call(document.querySelectorAll("[data-i18n-ph]"), function (el) {
+      el.setAttribute("placeholder", T(el.getAttribute("data-i18n-ph")));
+    });
+    Array.prototype.forEach.call(document.querySelectorAll(".langtoggle button"), function (b) {
+      var on = b.getAttribute("data-lang") === LANG;
+      b.classList.toggle("on", on);
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+    });
+    renderStats();
+    renderFacets();
+    render();
+  }
+
+  function setLang(l) {
+    if (l !== "zh" && l !== "en") return;
+    LANG = l;
+    try { localStorage.setItem("pta-lang", l); } catch (e) {}
+    applyLang();
+  }
+
   // ---------- 头部统计 ----------
   function renderStats() {
     var years = R.map(function (r) { return r.year; }).filter(Boolean);
     var items = [
-      [S.count || R.length, "条目总数"],
-      [S.count_core || 0, "核心"],
-      [(Math.min.apply(null, years) || "") + "–" + (Math.max.apply(null, years) || ""), "年份跨度"],
-      [(S.by_venue_type && S.by_venue_type.journal) || 0, "期刊"],
-      [(S.by_venue_type && S.by_venue_type.conference) || 0, "会议"]
+      [S.count || R.length, T("st_total")],
+      [S.count_core || 0, T("st_core")],
+      [(Math.min.apply(null, years) || "") + "–" + (Math.max.apply(null, years) || ""), T("st_years")],
+      [(S.by_venue_type && S.by_venue_type.journal) || 0, T("st_journal")],
+      [(S.by_venue_type && S.by_venue_type.conference) || 0, T("st_conf")]
     ];
     $("stats").innerHTML = items.map(function (it) {
       return "<li><b>" + esc(it[0]) + "</b><span>" + esc(it[1]) + "</span></li>";
@@ -93,13 +236,13 @@
   }
 
   var FACETS = [
-    ["layer", "层级"], ["pt_mode", "相时结构"], ["function", "功能"],
-    ["delay_impl", "实现方式"], ["band", "频段"], ["scope", "范围"]
+    ["layer", "f_layer"], ["pt_mode", "f_pt"], ["function", "f_func"],
+    ["delay_impl", "f_impl"], ["band", "f_band"], ["scope", "f_scope"]
   ];
 
   function renderFacets() {
     var html = FACETS.map(function (pair) {
-      var group = pair[0], labelZh = pair[1];
+      var group = pair[0], labelKey = pair[1];
       var dict = TAX[group] || {};
       var keys = [];
       if (group === "scope") {
@@ -112,12 +255,14 @@
       }
       var cur = currentOf(group);
       var chips = keys.map(function (k) {
-        var nm = group === "scope" ? (k === "core" ? "核心" : "背景") : label(group, k);
+        var nm = group === "scope"
+          ? (k === "core" ? T("scope_core") : T("scope_bg"))
+          : label(group, k);
         var on = cur === k ? " on" : "";
         return '<button class="chip' + on + '" data-group="' + group + '" data-key="' + esc(k) + '">' +
           esc(nm) + "<i>" + countBy(group, k) + "</i></button>";
       }).join("");
-      return '<div class="frow"><span class="flabel">' + esc(labelZh) + "</span>" + chips + "</div>";
+      return '<div class="frow"><span class="flabel">' + esc(T(labelKey)) + "</span>" + chips + "</div>";
     }).join("");
     $("facets").innerHTML = html;
   }
@@ -183,13 +328,13 @@
     }).join("");
     var band = r.facets.band && r.facets.band !== "na"
       ? '<span class="tag">' + esc(label("band", r.facets.band)) + "</span>" : "";
-    var bgTag = r.scope === "bg" ? '<span class="tag bg">背景</span>' : "";
+    var bgTag = r.scope === "bg" ? '<span class="tag bg">' + esc(T("tag_bg")) + "</span>" : "";
     var m = r.metrics || {};
     var bits = [];
-    var d = delayStr(m); if (d) bits.push("延时 " + d);
+    var d = delayStr(m); if (d) bits.push(T("m_delay") + " " + d);
     var fq = freqStr(m); if (fq) bits.push(fq);
-    if (m.area_mm2 != null) bits.push("面积 " + num(m.area_mm2, 3) + " mm²");
-    if (m.power_mw != null) bits.push("功耗 " + num(m.power_mw, 1) + " mW");
+    if (m.area_mm2 != null) bits.push(T("m_area") + " " + num(m.area_mm2, 3) + " mm²");
+    if (m.power_mw != null) bits.push(T("m_power") + " " + num(m.power_mw, 1) + " mW");
     if (m.bits != null) bits.push(num(m.bits, 0) + " bit");
     var metricLine = bits.length ? '<p class="metrics">' + esc(bits.join(" · ")) + "</p>" : "";
 
@@ -207,14 +352,16 @@
   }
 
   // ---------- 表格 ----------
-  var COLS = [
-    ["id", "编号", "mono"], ["year", "年份", "mono"], ["title", "题名", ""],
-    ["first_author", "首作者", ""], ["venue_short", "出处", ""],
-    ["pt", "相时结构", ""], ["impl", "实现方式", ""], ["band", "频段", ""]
-  ];
+  function cols() {
+    return [
+      ["id", T("c_id"), "mono"], ["year", T("c_year"), "mono"], ["title", T("c_title"), ""],
+      ["first_author", T("c_author"), ""], ["venue_short", T("c_venue"), ""],
+      ["pt", T("c_pt"), ""], ["impl", T("c_impl"), ""], ["band", T("c_band"), ""]
+    ];
+  }
 
   function tableHTML(list) {
-    var head = COLS.map(function (c) {
+    var head = cols().map(function (c) {
       var cls = (c[2] ? c[2] + " " : "") + (c[0] === "id" || c[0] === "year" || c[0] === "venue" ? "sortable" : "");
       return '<th class="' + cls + '" data-sort="' + c[0] + '">' + esc(c[1]) + "</th>";
     }).join("");
@@ -237,7 +384,9 @@
   // ---------- 主渲染 ----------
   function render() {
     var list = filtered();
-    $("count").textContent = "共 " + list.length + " 条" + (list.length !== R.length ? "（全库 " + R.length + "）" : "");
+    $("count").textContent = (list.length !== R.length
+      ? T("count_partial").replace("{n}", list.length).replace("{m}", R.length)
+      : T("count").replace("{n}", list.length));
     var card = state.view === "card";
     $("grid").hidden = !card;
     $("tablewrap").hidden = card;
@@ -246,7 +395,7 @@
     $("view-card").setAttribute("aria-selected", card);
     $("view-table").setAttribute("aria-selected", !card);
     if (!list.length) {
-      var empty = '<p class="empty">没有符合当前筛选的条目。</p>';
+      var empty = '<p class="empty">' + esc(T("empty")) + "</p>";
       $("grid").innerHTML = empty;
       $("tablewrap").innerHTML = empty;
       $("morewrap").hidden = true;
@@ -257,7 +406,7 @@
       $("grid").innerHTML = shown.map(cardHTML).join("");
       var rest = list.length - shown.length;
       $("morewrap").hidden = rest <= 0;
-      if (rest > 0) $("more").textContent = "显示更多（还剩 " + rest + " 条）";
+      if (rest > 0) $("more").textContent = T("more_left").replace("{n}", rest);
     } else {
       $("tablewrap").innerHTML = tableHTML(list);
       $("morewrap").hidden = true;
@@ -266,7 +415,9 @@
 
   // ---------- 事件 ----------
   document.addEventListener("click", function (e) {
-    var chip = e.target.closest && e.target.closest(".chip");
+    var lb = e.target.closest && e.target.closest("[data-lang]");
+    if (lb) { setLang(lb.getAttribute("data-lang")); return; }
+    var chip = e.target.closest && e.target.closest(".chip[data-group]");
     if (chip) { setFacet(chip.getAttribute("data-group"), chip.getAttribute("data-key")); return; }
     var th = e.target.closest && e.target.closest("th.sortable");
     if (th) {
@@ -295,7 +446,6 @@
     renderFacets(); render();
   });
 
-  renderStats();
-  renderFacets();
-  render();
+  LANG = detectLang();
+  applyLang();
 })();

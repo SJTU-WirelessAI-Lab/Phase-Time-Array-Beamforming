@@ -81,110 +81,141 @@
    "ttd_only": {
     "zh": "纯时延阵",
     "en": "TTD only",
-    "desc": "阵元仅做真时延，无相移器"
+    "desc": "阵元仅做真时延，无相移器",
+    "desc_en": "Elements apply true time delay only, with no phase shifter"
    },
    "joint_phase_time": {
     "zh": "相时联合阵",
     "en": "Joint phase-time (JPTA)",
-    "desc": "每个阵元/子阵同时具备相移器与时延器"
+    "desc": "每个阵元/子阵同时具备相移器与时延器",
+    "desc_en": "Each element or subarray carries both a phase shifter and a delay unit"
    },
    "delay_phase": {
     "zh": "时延-相位联合预编码",
     "en": "Delay-phase precoding",
-    "desc": "基带或射频域联合优化相位与延时码字"
+    "desc": "基带或射频域联合优化相位与延时码字",
+    "desc_en": "Phase and delay codewords jointly optimized in baseband or RF"
    },
    "quasi_ttd": {
     "zh": "准真时延",
     "en": "Quasi-TTD",
-    "desc": "用光子、色散、漏波等器件近似真时延"
+    "desc": "用光子、色散、漏波等器件近似真时延",
+    "desc_en": "True delay approximated with photonic, dispersive or leaky-wave devices"
    },
    "phase_only": {
     "zh": "纯相移（对照）",
     "en": "Phase-only (reference)",
-    "desc": "传统相控阵，作为斜视问题的对照组"
+    "desc": "传统相控阵，作为斜视问题的对照组",
+    "desc_en": "Conventional phased array, used as the beam-squint reference"
    },
    "na": {
     "zh": "不涉及",
     "en": "Not applicable",
-    "desc": "理论、传播或协议类工作，不绑定具体相时结构"
+    "desc": "理论、传播或协议类工作，不绑定具体相时结构",
+    "desc_en": "Theory, propagation or protocol work without a specific phase-time structure"
    }
   },
   "delay_impl": {
    "switched_line": {
-    "zh": "开关线"
+    "zh": "开关线",
+    "en": "Switched line"
    },
    "switched_cap": {
-    "zh": "开关电容"
+    "zh": "开关电容",
+    "en": "Switched capacitor"
    },
    "lc": {
-    "zh": "LC 谐振/交换"
+    "zh": "LC 谐振/交换",
+    "en": "Switched LC / all-pass"
    },
    "slow_wave_tl": {
-    "zh": "慢波/人工传输线"
+    "zh": "慢波/人工传输线",
+    "en": "Slow-wave / artificial line"
    },
    "var_line": {
-    "zh": "变长线（伸缩/反射式）"
+    "zh": "变长线（伸缩/反射式）",
+    "en": "Variable line (trombone / reflective)"
    },
    "photonic": {
-    "zh": "光子延时"
+    "zh": "光子延时",
+    "en": "Photonic delay"
    },
    "leaky_wave": {
-    "zh": "漏波天线"
+    "zh": "漏波天线",
+    "en": "Leaky-wave antenna"
    },
    "metasurface": {
-    "zh": "超表面/TTD 透射阵"
+    "zh": "超表面/TTD 透射阵",
+    "en": "Metasurface / TTD transmitarray"
    },
    "antenna_level": {
-    "zh": "天线级延时"
+    "zh": "天线级延时",
+    "en": "Antenna-level delay"
    },
    "digital_baseband": {
-    "zh": "基带数字/离散时间延时"
+    "zh": "基带数字/离散时间延时",
+    "en": "Digital baseband / discrete-time"
    },
    "na": {
-    "zh": "不适用"
+    "zh": "不适用",
+    "en": "Not applicable"
    }
   },
   "band": {
    "sub6": {
     "zh": "sub-6 GHz",
+    "en": "sub-6 GHz",
     "lo": 0,
     "hi": 7
    },
    "cmwave": {
     "zh": "厘米波（C/X/Ku）",
+    "en": "cm-wave (C/X/Ku)",
     "lo": 7,
     "hi": 24
    },
    "mmwave": {
     "zh": "毫米波",
+    "en": "mmWave",
     "lo": 24,
     "hi": 100
    },
    "subthz": {
     "zh": "sub-THz",
+    "en": "sub-THz",
     "lo": 100,
     "hi": 300
    },
    "thz": {
     "zh": "THz",
+    "en": "THz",
     "lo": 300,
     "hi": 10000
    },
    "multi": {
-    "zh": "跨频段/通用"
+    "zh": "跨频段/通用",
+    "en": "Multi-band / general"
    },
    "na": {
-    "zh": "未限定"
+    "zh": "未限定",
+    "en": "Unspecified"
    }
   },
   "scope": {
    "core": {
     "zh": "核心",
-    "desc": "直接研究相时阵/真时延的器件、架构、算法或系统"
+    "en": "Core",
+    "desc": "直接研究相时阵/真时延的器件、架构、算法或系统",
+    "desc_en": "Work directly on phase-time arrays or true-time delay — device",
+    "architecture": null,
+    "algorithm or system": null
    },
    "bg": {
     "zh": "背景",
-    "desc": "宽带/太赫兹/相控阵的相关文献，提供问题背景，不计入核心统计"
+    "en": "Background",
+    "desc": "宽带/太赫兹/相控阵的相关文献，提供问题背景，不计入核心统计",
+    "desc_en": "Related wideband",
+    "THz or phased-array literature that supplies context; excluded from core counts": null
    }
   }
  },

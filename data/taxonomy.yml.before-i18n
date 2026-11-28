@@ -1,0 +1,148 @@
+# 相时阵波束赋形索引 · 受控词表
+# 说明：本文件是唯一真源的类目字典。build_data.py 依据此表做 facet 推断，
+#       站点与 README 的中英文标签均从此处读取，改这里即可，不要改脚本。
+
+meta:
+  name_zh: 相时阵波束赋形索引
+  name_en: "Phase Time Array Beamforming: An Index"
+  repo: Phase-Time-Array-Beamforming
+  version: 1.0
+
+# 轴一：硬件层级。一篇文献可同时属于多层（器件 + 系统），故为多值。
+layer:
+  device:
+    zh: 器件与电路
+    en: Device & circuit
+    desc: 单个延时单元、延时线、光子/漏波器件的电路实现
+  array:
+    zh: 阵列架构
+    en: Array architecture
+    desc: 全连接/稀疏/子阵/相时联合等射频前端拓扑
+  algorithm:
+    zh: 算法与处理
+    en: Algorithm
+    desc: 码本、预编码、波束训练、近场聚焦等基带与射频联合设计
+  system:
+    zh: 系统与理论
+    en: System & theory
+    desc: 容量、界、协议、接入、传播与系统级评测
+
+# 轴二：研究功能。
+function:
+  delay_circuit:   {zh: 延时单元与芯片, en: Delay element & IC}
+  photonic_device: {zh: 光子与漏波器件, en: Photonic & leaky-wave device}
+  hardware_sys:    {zh: 收发机与样机, en: Transceiver & testbed}
+  architecture:    {zh: 混合波束赋形架构, en: Hybrid beamforming architecture}
+  squint_mitigation: {zh: 波束斜视与分裂抑制, en: Beam squint & split mitigation}
+  beam_training:   {zh: 波束训练与码本, en: Beam training & codebook}
+  precoding:       {zh: 预编码, en: Precoding}
+  nearfield:       {zh: 近场宽带赋形, en: Near-field wideband}
+  rainbow:         {zh: 彩虹波束与频向映射, en: Rainbow beam & frequency-direction mapping}
+  sensing:         {zh: 感知定位与通信一体化, en: Sensing, localization & ISAC}
+  fundamentals:    {zh: 宽带系统与基础理论, en: Wideband fundamentals}
+
+# 轴三：相时结构。本轴是索引的主线——决定一篇工作属于"纯时延""相时联合"还是"仅相移对照"。
+pt_mode:
+  ttd_only:
+    zh: 纯时延阵
+    en: TTD only
+    desc: 阵元仅做真时延，无相移器
+  joint_phase_time:
+    zh: 相时联合阵
+    en: Joint phase-time (JPTA)
+    desc: 每个阵元/子阵同时具备相移器与时延器
+  delay_phase:
+    zh: 时延-相位联合预编码
+    en: Delay-phase precoding
+    desc: 基带或射频域联合优化相位与延时码字
+  quasi_ttd:
+    zh: 准真时延
+    en: Quasi-TTD
+    desc: 用光子、色散、漏波等器件近似真时延
+  phase_only:
+    zh: 纯相移（对照）
+    en: Phase-only (reference)
+    desc: 传统相控阵，作为斜视问题的对照组
+  na:
+    zh: 不涉及
+    en: Not applicable
+    desc: 理论、传播或协议类工作，不绑定具体相时结构
+
+# 轴四：延时实现方式（可多值）。
+delay_impl:
+  switched_line: {zh: 开关线}
+  switched_cap:  {zh: 开关电容}
+  lc:            {zh: LC 谐振/交换}
+  slow_wave_tl:  {zh: 慢波/人工传输线}
+  var_line:      {zh: 变长线（伸缩/反射式）}
+  photonic:      {zh: 光子延时}
+  leaky_wave:    {zh: 漏波天线}
+  metasurface:   {zh: 超表面/TTD 透射阵}
+  antenna_level: {zh: 天线级延时}
+  digital_baseband: {zh: 基带数字/离散时间延时}
+  na:            {zh: 不适用}
+
+# 轴五：频段。
+band:
+  sub6:   {zh: sub-6 GHz, lo: 0, hi: 7}
+  cmwave: {zh: 厘米波（C/X/Ku）, lo: 7, hi: 24}
+  mmwave: {zh: 毫米波, lo: 24, hi: 100}
+  subthz: {zh: sub-THz, lo: 100, hi: 300}
+  thz:    {zh: THz, lo: 300, hi: 10000}
+  multi:  {zh: 跨频段/通用}
+  na:     {zh: 未限定}
+
+# 频段文字表述 → 频段类（用于摘要只写“毫米波/太赫兹”而未给数字的情形）
+band_keywords:
+  subthz: ["sub-terahertz", "sub-thz", "sub thz", "0.1-0.3 thz"]
+  thz:    ["terahertz", "thz"]
+  mmwave: ["millimeter-wave", "millimeter wave", "mmwave", "mm-wave", "mm wave"]
+  sub6:   ["sub-6 ghz", "sub-6ghz", "sub6 ghz", "sub-6"]
+
+# 收录范围。
+scope:
+  core: {zh: 核心, desc: 直接研究相时阵/真时延的器件、架构、算法或系统}
+  bg:   {zh: 背景, desc: 宽带/太赫兹/相控阵的相关文献，提供问题背景，不计入核心统计}
+
+# Zotero 子集 → facet 的映射规则。孤儿条目再走关键词回退。
+zotero_map:
+  "4EH2REJL": {layer: [device],  function: [delay_circuit]}
+  "43MPLP8I": {layer: [device],  function: [photonic_device]}
+  "8WKBBRIB": {layer: [device],  function: [hardware_sys]}
+  "DHFFDRKR": {layer: [array],   function: [architecture]}
+  "S7AI9GVS": {layer: [algorithm], function: [squint_mitigation]}
+  "Q5K45XMK": {layer: [algorithm], function: [beam_training]}
+  "S89JWRNJ": {layer: [algorithm], function: [precoding]}
+  "NKGLHSL6": {layer: [algorithm], function: [nearfield]}
+  "QAR789M4": {layer: [algorithm], function: [rainbow]}
+  "5BFGE3L5": {layer: [system],  function: [sensing]}
+  "CJ7PXD74": {layer: [system],  function: [fundamentals]}
+
+# 核心判据：命中以下任一即 core，否则 bg。
+scope_rules:
+  core_collections: ["4EH2REJL","43MPLP8I","8WKBBRIB","DHFFDRKR","S7AI9GVS","Q5K45XMK","S89JWRNJ","NKGLHSL6","QAR789M4","5BFGE3L5"]
+  core_keywords: ["true-time-delay","true time delay","TTD","joint phase-time","phase-time array","delay-phase","rainbow beam","beam squint","beam split","JPTA"]
+
+# 关键词 → facet 的回退规则（孤儿条目与 pt_mode 推断）。匹配前统一去连字符。
+pt_mode_keywords:
+  joint_phase_time: ["joint phase-time","joint phase time","phase-time array","phase time array","JPTA","phase-time","joint delay and phase","phase time co-apertured"]
+  delay_phase:      ["delay-phase precoding","delay phase precoding","delay-phase","delay phase"]
+  quasi_ttd:        ["quasi-true","quasi true","photonic","optical true time","leaky-wave","leaky wave","metasurface","transmitarray","frequency scanning array"]
+  ttd_only:         ["true-time-delay","true time delay","TTD","time delay array","delay line","delay element","delay circuit","delay cell","programmable delay","delay network","time delay unit","timed array"]
+phase_only_keywords: ["phase shifter","phase shifting","phased array","phase-only","analog beamforming"]
+
+# 只收可区分实现机理的词；"delay line"/"transmission line" 一类泛词会同时命中
+# 开关线、变长线与慢波线，故一律不用，改由人工核定。
+delay_impl_keywords:
+  switched_cap:  ["switched-capacitor","switched capacitor"]
+  switched_line: ["switched-line","switched line","path-selecting","switched delay line"]
+  var_line:      ["trombone","reflective delay","variable-length line","variable length line"]
+  lc:            ["commutated-LC","commutated inductor","switched-LC","LC delay","LC network","varactor","all-pass"]
+  slow_wave_tl:  ["slow-wave","slow wave","artificial transmission line","ATL"]
+  photonic:      ["photonic","optical true time","microwave photonic","frequency comb","OTTDL"]
+  leaky_wave:    ["leaky-wave","leaky wave"]
+  metasurface:   ["metasurface","transmitarray","transmit-array","reflectarray"]
+  antenna_level: ["antenna-level","true-time delay antenna","TTD antenna"]
+  digital_baseband: ["digital baseband","baseband delay","digital true-time","discrete-time delay","discrete time delay"]
+
+muted_venues_note: "IEEE Access 等按维护者口径保留收录，但在代表性论著中不引用。"
