@@ -201,6 +201,119 @@
     "en": "Unspecified"
    }
   },
+  "country": {
+   "CN": {
+    "zh": "中国",
+    "en": "China"
+   },
+   "HK": {
+    "zh": "中国香港",
+    "en": "Hong Kong",
+    "China": null
+   },
+   "MO": {
+    "zh": "中国澳门",
+    "en": "Macao",
+    "China": null
+   },
+   "TW": {
+    "zh": "中国台湾",
+    "en": "Taiwan",
+    "China": null
+   },
+   "US": {
+    "zh": "美国",
+    "en": "USA"
+   },
+   "CA": {
+    "zh": "加拿大",
+    "en": "Canada"
+   },
+   "GB": {
+    "zh": "英国",
+    "en": "UK"
+   },
+   "DE": {
+    "zh": "德国",
+    "en": "Germany"
+   },
+   "FR": {
+    "zh": "法国",
+    "en": "France"
+   },
+   "IT": {
+    "zh": "意大利",
+    "en": "Italy"
+   },
+   "NL": {
+    "zh": "荷兰",
+    "en": "Netherlands"
+   },
+   "BE": {
+    "zh": "比利时",
+    "en": "Belgium"
+   },
+   "CH": {
+    "zh": "瑞士",
+    "en": "Switzerland"
+   },
+   "ES": {
+    "zh": "西班牙",
+    "en": "Spain"
+   },
+   "FI": {
+    "zh": "芬兰",
+    "en": "Finland"
+   },
+   "KR": {
+    "zh": "韩国",
+    "en": "Korea"
+   },
+   "JP": {
+    "zh": "日本",
+    "en": "Japan"
+   },
+   "SG": {
+    "zh": "新加坡",
+    "en": "Singapore"
+   },
+   "IN": {
+    "zh": "印度",
+    "en": "India"
+   },
+   "AU": {
+    "zh": "澳大利亚",
+    "en": "Australia"
+   },
+   "RU": {
+    "zh": "俄罗斯",
+    "en": "Russia"
+   },
+   "TR": {
+    "zh": "土耳其",
+    "en": "Türkiye"
+   },
+   "IL": {
+    "zh": "以色列",
+    "en": "Israel"
+   },
+   "IR": {
+    "zh": "伊朗",
+    "en": "Iran"
+   },
+   "SA": {
+    "zh": "沙特阿拉伯",
+    "en": "Saudi Arabia"
+   },
+   "TH": {
+    "zh": "泰国",
+    "en": "Thailand"
+   },
+   "VN": {
+    "zh": "越南",
+    "en": "Vietnam"
+   }
+  },
   "scope": {
    "core": {
     "zh": "核心",
@@ -326,7 +439,7 @@
     "Yu-Fang Hsu"
    ],
    "first_author": "Wen Piao Lin",
-   "first_affiliation": "",
+   "first_affiliation": "Chang Gung University",
    "venue": "EMERGING 2016, The Eighth International Conference on Emerging Networks and Systems Intelligence",
    "venue_short": "EMERGING 2016",
    "venue_type": "journal",
@@ -365,7 +478,22 @@
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Chang Gung University",
+     "zh": "长庚大学",
+     "cc": "TW",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国台湾",
+     "cc_en": "Taiwan",
+     "disp": "Chang Gung University",
+     "disp_zh": "长庚大学"
+    }
+   ],
+   "affil_source": "PDF 首页"
   },
   {
    "id": "T002",
@@ -378,7 +506,7 @@
     "Lior Yaron"
    ],
    "first_author": "Ruth Rotman",
-   "first_affiliation": "",
+   "first_affiliation": "Tel Aviv University",
    "venue": "Proceedings of the IEEE",
    "venue_short": "Proc. IEEE",
    "venue_type": "journal",
@@ -409,7 +537,22 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tel Aviv University",
+     "zh": "特拉维夫大学",
+     "cc": "IL",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "以色列",
+     "cc_en": "Israel",
+     "disp": "Tel Aviv University",
+     "disp_zh": "特拉维夫大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T003",
@@ -429,7 +572,7 @@
     "Dylan D. Ross"
    ],
    "first_author": "Dennis W. Prather",
-   "first_affiliation": "",
+   "first_affiliation": "University of Delaware",
    "venue": "IEEE Transactions on Antennas and Propagation",
    "venue_short": "IEEE TAP",
    "venue_type": "journal",
@@ -458,7 +601,34 @@
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Delaware",
+     "zh": "特拉华大学",
+     "cc": "US",
+     "type": "education",
+     "n": 8,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Delaware",
+     "disp_zh": "特拉华大学"
+    },
+    {
+     "name": "Phase Sensitive Innovations (United States)",
+     "zh": "Phase Sensitive Innovations（美国）",
+     "cc": "US",
+     "type": "company",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Phase Sensitive Innovations",
+     "disp_zh": "Phase Sensitive Innovations"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T004",
@@ -478,7 +648,7 @@
     "Thomas Toifl"
    ],
    "first_author": "Lukas Kull",
-   "first_affiliation": "",
+   "first_affiliation": "IBM Research - Zurich",
    "venue": "2018 IEEE Symposium on VLSI Circuits",
    "venue_short": "IEEE Symp. VLSI Circuits",
    "venue_type": "conference",
@@ -515,7 +685,34 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "IBM Research - Zurich",
+     "zh": "IBM 苏黎世研究院",
+     "cc": "CH",
+     "type": "facility",
+     "n": 9,
+     "first": true,
+     "cc_zh": "瑞士",
+     "cc_en": "Switzerland",
+     "disp": "IBM Research - Zurich",
+     "disp_zh": "IBM 苏黎世研究院"
+    },
+    {
+     "name": "ETH Zurich",
+     "zh": "苏黎世联邦理工学院",
+     "cc": "CH",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "瑞士",
+     "cc_en": "Switzerland",
+     "disp": "ETH Zurich",
+     "disp_zh": "苏黎世联邦理工学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T005",
@@ -528,7 +725,7 @@
     "John D. Cressler"
    ],
    "first_author": "Moon-Kyu Cho",
-   "first_affiliation": "",
+   "first_affiliation": "Georgia Institute of Technology",
    "venue": "2018 IEEE Radio Frequency Integrated Circuits Symposium (RFIC)",
    "venue_short": "IEEE RFIC",
    "venue_type": "conference",
@@ -566,7 +763,22 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Georgia Institute of Technology",
+     "zh": "佐治亚理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Georgia Institute of Technology",
+     "disp_zh": "佐治亚理工学院"
+    }
+   ],
+   "affil_source": "PDF 首页脚注"
   },
   {
    "id": "T006",
@@ -583,7 +795,7 @@
     "Theodore S. Rappaport"
    ],
    "first_author": "Bolei Wang",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Communications Magazine",
    "venue_short": "IEEE Commun. Mag.",
    "venue_type": "journal",
@@ -614,7 +826,70 @@
     "6G",
     "NSFC2025",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "New York University",
+     "zh": "纽约大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "New York University",
+     "disp_zh": "纽约大学"
+    },
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    },
+    {
+     "name": "Osaka Prefecture University",
+     "zh": "大阪府立大学",
+     "cc": "JP",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "日本",
+     "cc_en": "Japan",
+     "disp": "Osaka Prefecture University",
+     "disp_zh": "大阪府立大学"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "zh": "佐治亚理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Georgia Institute of Technology",
+     "disp_zh": "佐治亚理工学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T007",
@@ -628,7 +903,7 @@
     "Michael P. Flynn"
    ],
    "first_author": "Sunmin Jang",
-   "first_affiliation": "",
+   "first_affiliation": "University of Michigan",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -667,7 +942,34 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Michigan",
+     "zh": "密歇根大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Michigan",
+     "disp_zh": "密歇根大学"
+    },
+    {
+     "name": "Broadcom (United States)",
+     "zh": "博通（美国）",
+     "cc": "US",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Broadcom",
+     "disp_zh": "博通"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T008",
@@ -700,7 +1002,7 @@
     "Kenichi Okada"
    ],
    "first_author": "Jian Pang",
-   "first_affiliation": "",
+   "first_affiliation": "Tokyo Institute of Technology",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -735,7 +1037,34 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tokyo Institute of Technology",
+     "zh": "东京工业大学",
+     "cc": "JP",
+     "type": "education",
+     "n": 18,
+     "first": true,
+     "cc_zh": "日本",
+     "cc_en": "Japan",
+     "disp": "Tokyo Institute of Technology",
+     "disp_zh": "东京工业大学"
+    },
+    {
+     "name": "NEC (Japan)",
+     "zh": "NEC（日本）",
+     "cc": "JP",
+     "type": "company",
+     "n": 5,
+     "first": false,
+     "cc_zh": "日本",
+     "cc_en": "Japan",
+     "disp": "NEC",
+     "disp_zh": "NEC"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T009",
@@ -751,7 +1080,7 @@
     "Subhanshu Gupta"
    ],
    "first_author": "Erfan Ghaderi",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
    "venue_short": "IEEE TCAS-I",
    "venue_type": "journal",
@@ -782,7 +1111,34 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of British Columbia",
+     "zh": "不列颠哥伦比亚大学",
+     "cc": "CA",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "University of British Columbia",
+     "disp_zh": "不列颠哥伦比亚大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T010",
@@ -795,7 +1151,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Han Yan",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2019 53rd Asilomar Conference on Signals, Systems, and Computers",
    "venue_short": "Asilomar",
    "venue_type": "conference",
@@ -824,7 +1180,22 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T011",
@@ -836,7 +1207,7 @@
     "Linglong Dai"
    ],
    "first_author": "Jingbo Tan",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "2019 IEEE Global Communications Conference (GLOBECOM)",
    "venue_short": "IEEE GLOBECOM",
    "venue_type": "conference",
@@ -865,7 +1236,34 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T012",
@@ -879,7 +1277,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Christoph Jans",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "",
    "venue_short": "—",
    "venue_type": "journal",
@@ -908,7 +1306,22 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": "PDF 首页"
   },
   {
    "id": "T013",
@@ -952,7 +1365,7 @@
     "S.-G. Yang"
    ],
    "first_author": "H.-C. Park",
-   "first_affiliation": "",
+   "first_affiliation": "Samsung Electronics (South Korea)",
    "venue": "2020 IEEE International Solid- State Circuits Conference - (ISSCC)",
    "venue_short": "IEEE ISSCC",
    "venue_type": "conference",
@@ -988,7 +1401,22 @@
     "TTD",
     "Antenna",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "zh": "三星电子（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 34,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Samsung Electronics",
+     "disp_zh": "三星电子"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T014",
@@ -1002,7 +1430,7 @@
     "Rahim Tafazolli"
    ],
    "first_author": "Ali Araghi",
-   "first_affiliation": "",
+   "first_affiliation": "University of Surrey",
    "venue": "2020 14th European Conference on Antennas and Propagation (EuCAP)",
    "venue_short": "EuCAP",
    "venue_type": "conference",
@@ -1034,7 +1462,22 @@
     "TTD",
     "RIS & Holographic MIMO",
     "Photonic, Leaky-Wave & Metasurface Devices"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Surrey",
+     "zh": "萨里大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "University of Surrey",
+     "disp_zh": "萨里大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T015",
@@ -1050,7 +1493,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Veljko Boljanovic",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2020 IEEE 21st International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)",
    "venue_short": "IEEE SPAWC",
    "venue_type": "conference",
@@ -1079,7 +1522,34 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T016",
@@ -1093,7 +1563,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Christoph Jans",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "2020 IEEE Wireless Communications and Networking Conference (WCNC)",
    "venue_short": "IEEE WCNC",
    "venue_type": "conference",
@@ -1122,7 +1592,22 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T017",
@@ -1136,7 +1621,7 @@
     "Xudong Wang"
    ],
    "first_author": "Bangzhao Zhai",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -1167,7 +1652,22 @@
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T018",
@@ -1184,7 +1684,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Veljko Boljanovic",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -1213,7 +1713,34 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    }
+   ],
+   "affil_source": "PDF 首页脚注"
   },
   {
    "id": "T019",
@@ -1226,7 +1753,7 @@
     "Jinhong Yuan"
    ],
    "first_author": "Longfei Yan",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -1255,7 +1782,34 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    },
+    {
+     "name": "UNSW Sydney",
+     "zh": "新南威尔士大学",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "澳大利亚",
+     "cc_en": "Australia",
+     "disp": "UNSW Sydney",
+     "disp_zh": "新南威尔士大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T020",
@@ -1271,7 +1825,7 @@
     "Edward W. Knightly"
    ],
    "first_author": "Yasaman Ghasempour",
-   "first_affiliation": "",
+   "first_affiliation": "Rice University",
    "venue": "Proceedings of the 18th Conference on Embedded Networked Sensor Systems",
    "venue_short": "ACM SenSys",
    "venue_type": "conference",
@@ -1302,7 +1856,34 @@
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Rice University",
+     "zh": "莱斯大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Rice University",
+     "disp_zh": "莱斯大学"
+    },
+    {
+     "name": "Brown University",
+     "zh": "布朗大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Brown University",
+     "disp_zh": "布朗大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T021",
@@ -1314,7 +1895,7 @@
     "Byung-Wook Min"
    ],
    "first_author": "Minjae Jung",
-   "first_affiliation": "",
+   "first_affiliation": "Yonsei University",
    "venue": "IEEE Transactions on Microwave Theory and Techniques",
    "venue_short": "IEEE TMTT",
    "venue_type": "journal",
@@ -1362,7 +1943,34 @@
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Yonsei University",
+     "zh": "延世大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Yonsei University",
+     "disp_zh": "延世大学"
+    },
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "zh": "三星电子（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Samsung Electronics",
+     "disp_zh": "三星电子"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T022",
@@ -1375,7 +1983,7 @@
     "T. Jiang"
    ],
    "first_author": "Y. Chen",
-   "first_affiliation": "",
+   "first_affiliation": "Huazhong University of Science and Technology",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -1403,7 +2011,46 @@
    "notes": "",
    "zotero_collections": [
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Huazhong University of Science and Technology",
+     "zh": "华中科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Huazhong University of Science and Technology",
+     "disp_zh": "华中科技大学"
+    },
+    {
+     "name": "Wuhan National Laboratory for Optoelectronics",
+     "zh": "武汉光电国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Wuhan National Laboratory for Optoelectronics",
+     "disp_zh": "武汉光电国家研究中心"
+    },
+    {
+     "name": "University of Southampton",
+     "zh": "南安普顿大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "University of Southampton",
+     "disp_zh": "南安普顿大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T023",
@@ -1420,7 +2067,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Veljko Boljanovic",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
    "venue_short": "IEEE TCAS-I",
    "venue_type": "journal",
@@ -1449,7 +2096,34 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T024",
@@ -1466,7 +2140,7 @@
     "Harish Krishnaswamy"
    ],
    "first_author": "Aravind Nagulu",
-   "first_affiliation": "",
+   "first_affiliation": "Columbia University",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -1497,7 +2171,34 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Columbia University",
+     "zh": "哥伦比亚大学",
+     "cc": "US",
+     "type": "education",
+     "n": 7,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Columbia University",
+     "disp_zh": "哥伦比亚大学"
+    },
+    {
+     "name": "Yale University",
+     "zh": "耶鲁大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Yale University",
+     "disp_zh": "耶鲁大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T025",
@@ -1511,7 +2212,7 @@
     "Boris Bellalta"
    ],
    "first_author": "Konstantinos Dovelos",
-   "first_affiliation": "",
+   "first_affiliation": "Universitat Pompeu Fabra",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -1540,7 +2241,34 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Universitat Pompeu Fabra",
+     "zh": "庞培法布拉大学",
+     "cc": "ES",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "西班牙",
+     "cc_en": "Spain",
+     "disp": "Universitat Pompeu Fabra",
+     "disp_zh": "庞培法布拉大学"
+    },
+    {
+     "name": "Queen's University Belfast",
+     "zh": "贝尔法斯特女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen's University Belfast",
+     "disp_zh": "贝尔法斯特女王大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T026",
@@ -1564,7 +2292,7 @@
     "Jianzhong Charlie Zhang"
    ],
    "first_author": "Shadi Abu-Surra",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Santa Barbara",
    "venue": "2021 IEEE International Conference on Communications Workshops (ICC Workshops)",
    "venue_short": "IEEE ICC",
    "venue_type": "conference",
@@ -1599,7 +2327,46 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Santa Barbara",
+     "zh": "加州大学圣芭芭拉分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Santa Barbara",
+     "disp_zh": "加州大学圣芭芭拉分校"
+    },
+    {
+     "name": "Samsung (South Korea)",
+     "zh": "三星（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 3,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Samsung",
+     "disp_zh": "三星"
+    },
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "zh": "三星电子（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 3,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Samsung Electronics",
+     "disp_zh": "三星电子"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T027",
@@ -1611,7 +2378,7 @@
     "Theodore S. Rappaport"
    ],
    "first_author": "Yunchou Xing",
-   "first_affiliation": "",
+   "first_affiliation": "New York University",
    "venue": "ICC 2021 - IEEE International Conference on Communications",
    "venue_short": "IEEE ICC",
    "venue_type": "conference",
@@ -1640,7 +2407,22 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "New York University",
+     "zh": "纽约大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "New York University",
+     "disp_zh": "纽约大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T028",
@@ -1654,7 +2436,7 @@
     "Xudong Wang"
    ],
    "first_author": "Bangzhao Zhai",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -1685,7 +2467,22 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T029",
@@ -1697,7 +2494,7 @@
     "Linglong Dai"
    ],
    "first_author": "Jingbo Tan",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -1726,7 +2523,22 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T030",
@@ -1741,7 +2553,7 @@
     "Geoffrey Ye Li"
    ],
    "first_author": "Feifei Gao",
-   "first_affiliation": "",
+   "first_affiliation": "Beijing Institute of Technology",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -1771,7 +2583,70 @@
     "TTD",
     "NSFC2025",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Beijing Institute of Technology",
+     "zh": "北京理工大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing Institute of Technology",
+     "disp_zh": "北京理工大学"
+    },
+    {
+     "name": "Imperial College London",
+     "zh": "帝国理工学院",
+     "cc": "GB",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Imperial College London",
+     "disp_zh": "帝国理工学院"
+    },
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "State Key Laboratory of Intelligent Technology and Systems",
+     "zh": "智能技术与系统国家重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "State Key Laboratory of Intelligent Technology and Systems",
+     "disp_zh": "智能技术与系统国家重点实验室"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T031",
@@ -1783,7 +2658,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Veljko Boljanovic",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2021 IEEE Workshop on Signal Processing Systems (SiPS)",
    "venue_short": "2021 IEEE Workshop on Sign…",
    "venue_type": "conference",
@@ -1812,7 +2687,22 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T032",
@@ -1830,7 +2720,7 @@
     "Wen Tong"
    ],
    "first_author": "Zhi Chen",
-   "first_affiliation": "",
+   "first_affiliation": "University of Electronic Science and Technology of China",
    "venue": "IEEE Communications Magazine",
    "venue_short": "IEEE Commun. Mag.",
    "venue_type": "journal",
@@ -1859,7 +2749,58 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "zh": "电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "University of Electronic Science and Technology of China",
+     "disp_zh": "电子科技大学"
+    },
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    },
+    {
+     "name": "Zhejiang University",
+     "zh": "浙江大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Zhejiang University",
+     "disp_zh": "浙江大学"
+    },
+    {
+     "name": "Huawei Technologies (China)",
+     "zh": "华为（中国）",
+     "cc": "CN",
+     "type": "company",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Huawei Technologies",
+     "disp_zh": "华为"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T033",
@@ -1875,7 +2816,7 @@
     "Chan-Byoung Chae"
    ],
    "first_author": "Sang-Hyun Park",
-   "first_affiliation": "",
+   "first_affiliation": "Yonsei University",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -1904,7 +2845,46 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Yonsei University",
+     "zh": "延世大学",
+     "cc": "KR",
+     "type": "",
+     "n": 4,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Yonsei University",
+     "disp_zh": "延世大学"
+    },
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "University College London",
+     "zh": "伦敦大学学院",
+     "cc": "GB",
+     "type": "",
+     "n": 1,
+     "first": false,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "University College London",
+     "disp_zh": "伦敦大学学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T034",
@@ -1916,7 +2896,7 @@
     "Theodore S. Rappaport"
    ],
    "first_author": "Yunchou Xing",
-   "first_affiliation": "",
+   "first_affiliation": "New York University",
    "venue": "IEEE Communications Letters",
    "venue_short": "IEEE CL",
    "venue_type": "journal",
@@ -1945,7 +2925,22 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "New York University",
+     "zh": "纽约大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "New York University",
+     "disp_zh": "纽约大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T035",
@@ -1959,7 +2954,7 @@
     "Kaushik Sengupta"
    ],
    "first_author": "Hooman Saeidi",
-   "first_affiliation": "",
+   "first_affiliation": "Princeton University",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -2002,7 +2997,34 @@
     "Photonic, Leaky-Wave & Metasurface Devices",
     "ISAC, Sensing & Localization",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Princeton University",
+     "zh": "普林斯顿大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Princeton University",
+     "disp_zh": "普林斯顿大学"
+    },
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T036",
@@ -2017,7 +3039,7 @@
     "Nicola Mastronardi"
    ],
    "first_author": "Sirani M. Perera",
-   "first_affiliation": "",
+   "first_affiliation": "Embry–Riddle Aeronautical University",
    "venue": "IEEE Transactions on Signal Processing",
    "venue_short": "IEEE TSP",
    "venue_type": "journal",
@@ -2046,7 +3068,70 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Embry–Riddle Aeronautical University",
+     "zh": "安柏瑞德航空大学",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Embry–Riddle Aeronautical University",
+     "disp_zh": "安柏瑞德航空大学"
+    },
+    {
+     "name": "Florida International University",
+     "zh": "佛罗里达国际大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Florida International University",
+     "disp_zh": "佛罗里达国际大学"
+    },
+    {
+     "name": "University of Florida",
+     "zh": "佛罗里达大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Florida",
+     "disp_zh": "佛罗里达大学"
+    },
+    {
+     "name": "Istituto per le Applicazioni del Calcolo Mauro Picone",
+     "zh": "毛罗·皮科内计算应用研究所",
+     "cc": "IT",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "意大利",
+     "cc_en": "Italy",
+     "disp": "Istituto per le Applicazioni del Calcolo Mauro Picone",
+     "disp_zh": "毛罗·皮科内计算应用研究所"
+    },
+    {
+     "name": "National Research Council",
+     "zh": "意大利国家研究委员会",
+     "cc": "IT",
+     "type": "nonprofit",
+     "n": 1,
+     "first": false,
+     "cc_zh": "意大利",
+     "cc_en": "Italy",
+     "disp": "National Research Council",
+     "disp_zh": "意大利国家研究委员会"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T037",
@@ -2063,7 +3148,7 @@
     "Jianzhong Zhang"
    ],
    "first_author": "Ahmad Alammouri",
-   "first_affiliation": "",
+   "first_affiliation": "North Carolina State University",
    "venue": "IEEE Access",
    "venue_short": "IEEE Access",
    "venue_type": "journal",
@@ -2092,7 +3177,46 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "North Carolina State University",
+     "zh": "北卡罗来纳州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "North Carolina State University",
+     "disp_zh": "北卡罗来纳州立大学"
+    },
+    {
+     "name": "Samsung (South Korea)",
+     "zh": "三星（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Samsung",
+     "disp_zh": "三星"
+    },
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "zh": "三星电子（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Samsung Electronics",
+     "disp_zh": "三星电子"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T038",
@@ -2108,7 +3232,7 @@
     "Andreas F. Molisch"
    ],
    "first_author": "Vishnu V. Ratnam",
-   "first_affiliation": "",
+   "first_affiliation": "University of Southern California",
    "venue": "IEEE Access",
    "venue_short": "IEEE Access",
    "venue_type": "journal",
@@ -2137,7 +3261,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Southern California",
+     "zh": "南加州大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Southern California",
+     "disp_zh": "南加州大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T039",
@@ -2150,7 +3289,7 @@
     "Niru K. Nahar"
    ],
    "first_author": "Banaful Paul",
-   "first_affiliation": "",
+   "first_affiliation": "The Ohio State University",
    "venue": "IEEE Access",
    "venue_short": "IEEE Access",
    "venue_type": "journal",
@@ -2181,7 +3320,22 @@
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "The Ohio State University",
+     "zh": "俄亥俄州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "The Ohio State University",
+     "disp_zh": "俄亥俄州立大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T040",
@@ -2207,7 +3361,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Chung-Ching Lin",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "IEEE Circuits and Systems Magazine",
    "venue_short": "IEEE CAS Mag.",
    "venue_type": "journal",
@@ -2238,7 +3392,34 @@
    "zotero_collections": [
     "Rainbow Beams & Frequency-Direction Mapping",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 10,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T041",
@@ -2250,7 +3431,7 @@
     "Namyoon Lee"
    ],
    "first_author": "Ho-Jin Song",
-   "first_affiliation": "",
+   "first_affiliation": "Pohang University of Science and Technology",
    "venue": "IEEE Transactions on Terahertz Science and Technology",
    "venue_short": "IEEE TTHz",
    "venue_type": "journal",
@@ -2282,7 +3463,22 @@
     "TTD",
     "6G",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Pohang University of Science and Technology",
+     "zh": "浦项工科大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Pohang University of Science and Technology",
+     "disp_zh": "浦项工科大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T042",
@@ -2294,7 +3490,7 @@
     "Taejoon Kim"
    ],
    "first_author": "Dang Qua Nguyen",
-   "first_affiliation": "",
+   "first_affiliation": "University of Kansas",
    "venue": "ICC 2022 - IEEE International Conference on Communications",
    "venue_short": "IEEE ICC",
    "venue_type": "conference",
@@ -2323,7 +3519,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Kansas",
+     "zh": "堪萨斯大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Kansas",
+     "disp_zh": "堪萨斯大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T043",
@@ -2336,7 +3547,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Ruifu Li",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -2365,7 +3576,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T044",
@@ -2378,7 +3604,7 @@
     "H. Vincent Poor"
    ],
    "first_author": "Linglong Dai",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -2407,7 +3633,70 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    },
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "zh": "电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "University of Electronic Science and Technology of China",
+     "disp_zh": "电子科技大学"
+    },
+    {
+     "name": "Princeton University",
+     "zh": "普林斯顿大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Princeton University",
+     "disp_zh": "普林斯顿大学"
+    },
+    {
+     "name": "National Key Laboratory of Science and Technology on Communications",
+     "zh": "通信抗干扰全国重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "National Key Laboratory of Science and Technology on Communications",
+     "disp_zh": "通信抗干扰全国重点实验室"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T045",
@@ -2424,7 +3713,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Qiuyan Xu",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "IEEE Transactions on Circuits and Systems II: Express Briefs",
    "venue_short": "IEEE TCAS-II",
    "venue_type": "journal",
@@ -2453,7 +3742,34 @@
    "zotero_collections": [
     "TTD",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T046",
@@ -2466,7 +3782,7 @@
     "Jinhong Yuan"
    ],
    "first_author": "Longfei Yan",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -2495,7 +3811,34 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    },
+    {
+     "name": "UNSW Sydney",
+     "zh": "新南威尔士大学",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "澳大利亚",
+     "cc_en": "Australia",
+     "disp": "UNSW Sydney",
+     "disp_zh": "新南威尔士大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T047",
@@ -2508,7 +3851,7 @@
     "Jin Zhou"
    ],
    "first_author": "Shuxin Ming",
-   "first_affiliation": "",
+   "first_affiliation": "University of Illinois Urbana-Champaign",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -2543,7 +3886,22 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "zh": "伊利诺伊大学厄巴纳-香槟分校",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Illinois Urbana-Champaign",
+     "disp_zh": "伊利诺伊大学厄巴纳-香槟分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T048",
@@ -2565,7 +3923,7 @@
     "Subhanshu Gupta"
    ],
    "first_author": "Chung-Ching Lin",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -2605,7 +3963,34 @@
     "TTD Circuits, Chips & Delay Elements",
     "Rainbow Beams & Frequency-Direction Mapping",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 7,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T049",
@@ -2617,7 +4002,7 @@
     "Lei Ge"
    ],
    "first_author": "Yue Zhao",
-   "first_affiliation": "",
+   "first_affiliation": "Shenzhen University",
    "venue": "2022 IEEE Conference on Antenna Measurements and Applications (CAMA)",
    "venue_short": "IEEE CAMA",
    "venue_type": "conference",
@@ -2655,7 +4040,22 @@
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shenzhen University",
+     "zh": "深圳大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shenzhen University",
+     "disp_zh": "深圳大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T050",
@@ -2667,7 +4067,7 @@
     "Taejoon Kim"
    ],
    "first_author": "Dang Qua Nguyen",
-   "first_affiliation": "",
+   "first_affiliation": "University of Kansas",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -2696,7 +4096,22 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Kansas",
+     "zh": "堪萨斯大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Kansas",
+     "disp_zh": "堪萨斯大学"
+    }
+   ],
+   "affil_source": "PDF 首页"
   },
   {
    "id": "T051",
@@ -2711,7 +4126,7 @@
     "Tao Jiang"
    ],
    "first_author": "Yezeng Wu",
-   "first_affiliation": "",
+   "first_affiliation": "Huazhong University of Science and Technology",
    "venue": "IEEE Transactions on Broadcasting",
    "venue_short": "IEEE TBC",
    "venue_type": "journal",
@@ -2740,7 +4155,46 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Huazhong University of Science and Technology",
+     "zh": "华中科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Huazhong University of Science and Technology",
+     "disp_zh": "华中科技大学"
+    },
+    {
+     "name": "Wuhan National Laboratory for Optoelectronics",
+     "zh": "武汉光电国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Wuhan National Laboratory for Optoelectronics",
+     "disp_zh": "武汉光电国家研究中心"
+    },
+    {
+     "name": "China Academy of Information and Communications Technology",
+     "zh": "中国信息通信研究院",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "China Academy of Information and Communications Technology",
+     "disp_zh": "中国信息通信研究院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T052",
@@ -2752,7 +4206,7 @@
     "Ahmed Alkhateeb"
    ],
    "first_author": "Yu Zhang",
-   "first_affiliation": "",
+   "first_affiliation": "Arizona State University",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -2782,7 +4236,22 @@
     "ML for PHY",
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Arizona State University",
+     "zh": "亚利桑那州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Arizona State University",
+     "disp_zh": "亚利桑那州立大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T053",
@@ -2795,7 +4264,7 @@
     "Shaodan Ma"
    ],
    "first_author": "Feifei Gao",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -2828,7 +4297,46 @@
     "NSFC2025",
     "ISAC, Sensing & Localization",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    },
+    {
+     "name": "University of Macau",
+     "zh": "澳门大学",
+     "cc": "MO",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国澳门",
+     "cc_en": "Macao",
+     "disp": "University of Macau",
+     "disp_zh": "澳门大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T054",
@@ -2844,7 +4352,7 @@
     "Dinesh Bharadia"
    ],
    "first_author": "Ish Kumar Jain",
-   "first_affiliation": "",
+   "first_affiliation": "University of California San Diego",
    "venue": "IEEE INFOCOM 2023 - IEEE Conference on Computer Communications",
    "venue_short": "IEEE INFOCOM",
    "venue_type": "conference",
@@ -2873,7 +4381,22 @@
    "zotero_collections": [
     "Rainbow Beams & Frequency-Direction Mapping",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California San Diego",
+     "zh": "加州大学圣迭戈分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California San Diego",
+     "disp_zh": "加州大学圣迭戈分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T055",
@@ -2884,7 +4407,7 @@
     "Prabir K Saha"
    ],
    "first_author": "Prabir K Saha",
-   "first_affiliation": "",
+   "first_affiliation": "Analog Devices",
    "venue": "",
    "venue_short": "—",
    "venue_type": "journal",
@@ -2913,7 +4436,22 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Analog Devices",
+     "zh": "亚德诺半导体",
+     "cc": "US",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Analog Devices",
+     "disp_zh": "亚德诺半导体"
+    }
+   ],
+   "affil_source": "文章题头"
   },
   {
    "id": "T056",
@@ -2925,7 +4463,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Veljko Boljanovic",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "ICASSP 2023 - 2023 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
    "venue_short": "IEEE ICASSP",
    "venue_type": "conference",
@@ -2957,7 +4495,22 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T057",
@@ -2972,7 +4525,7 @@
     "Ning Ge"
    ],
    "first_author": "Mingyao Cui",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -3004,7 +4557,34 @@
     "NSFC2025",
     "Near-Field Wideband Beamforming",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T058",
@@ -3020,7 +4600,7 @@
     "Hua Wang"
    ],
    "first_author": "Naga Sasikanth Mannem",
-   "first_affiliation": "",
+   "first_affiliation": "Georgia Institute of Technology",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -3052,7 +4632,22 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Georgia Institute of Technology",
+     "zh": "佐治亚理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Georgia Institute of Technology",
+     "disp_zh": "佐治亚理工学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T059",
@@ -3070,7 +4665,7 @@
     "Spencer Nelson"
    ],
    "first_author": "Travis Forbes",
-   "first_affiliation": "",
+   "first_affiliation": "Sandia National Laboratories",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -3111,7 +4706,22 @@
    "zotero_collections": [
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Sandia National Laboratories",
+     "zh": "桑迪亚国家实验室",
+     "cc": "US",
+     "type": "facility",
+     "n": 6,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Sandia National Laboratories",
+     "disp_zh": "桑迪亚国家实验室"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T060",
@@ -3128,7 +4738,7 @@
     "Kun Qiu"
    ],
    "first_author": "Shilong Jia",
-   "first_affiliation": "",
+   "first_affiliation": "University of Electronic Science and Technology of China",
    "venue": "2023 Asia Communications and Photonics Conference/2023 International Photonics and Optoelectronics Meetings (ACP/POEM)",
    "venue_short": "ACP/POEM",
    "venue_type": "conference",
@@ -3159,7 +4769,34 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "zh": "电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "University of Electronic Science and Technology of China",
+     "disp_zh": "电子科技大学"
+    },
+    {
+     "name": "Guangdong University of Technology",
+     "zh": "广东工业大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Guangdong University of Technology",
+     "disp_zh": "广东工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T061",
@@ -3171,7 +4808,7 @@
     "Linglong Dai"
    ],
    "first_author": "Zidong Wu",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "GLOBECOM 2023 - 2023 IEEE Global Communications Conference",
    "venue_short": "IEEE GLOBECOM",
    "venue_type": "conference",
@@ -3203,7 +4840,34 @@
     "UCA",
     "Near-Field Wideband Beamforming",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T062",
@@ -3219,7 +4883,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Aditya Wadaskar",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "GLOBECOM 2023 - 2023 IEEE Global Communications Conference",
    "venue_short": "IEEE GLOBECOM",
    "venue_type": "conference",
@@ -3248,7 +4912,22 @@
    "zotero_collections": [
     "Fast Beam Training, Alignment & Codebook",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T063",
@@ -3263,7 +4942,7 @@
     "Bo Ai"
    ],
    "first_author": "Hao Lei",
-   "first_affiliation": "",
+   "first_affiliation": "Beijing Jiaotong University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -3297,7 +4976,58 @@
     "ISAC, Sensing & Localization",
     "Near-Field Wideband Beamforming",
     "Deep MUSIC & DOA Estimation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Beijing Jiaotong University",
+     "zh": "北京交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing Jiaotong University",
+     "disp_zh": "北京交通大学"
+    },
+    {
+     "name": "UNSW Sydney",
+     "zh": "新南威尔士大学",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "澳大利亚",
+     "cc_en": "Australia",
+     "disp": "UNSW Sydney",
+     "disp_zh": "新南威尔士大学"
+    },
+    {
+     "name": "ZTE (China)",
+     "zh": "中兴通讯（中国）",
+     "cc": "CN",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "ZTE",
+     "disp_zh": "中兴通讯"
+    },
+    {
+     "name": "State Key Laboratory of Mobile Networks and Mobile Multimedia Technology",
+     "zh": "移动网络与移动多媒体技术国家重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "State Key Laboratory of Mobile Networks and Mobile Multimedia Technology",
+     "disp_zh": "移动网络与移动多媒体技术国家重点实验室"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T064",
@@ -3309,7 +5039,7 @@
     "Dixian Zhao"
    ],
    "first_author": "Peigen Yu",
-   "first_affiliation": "",
+   "first_affiliation": "Southeast University",
    "venue": "IEEE Transactions on Circuits and Systems II: Express Briefs",
    "venue_short": "IEEE TCAS-II",
    "venue_type": "journal",
@@ -3356,7 +5086,34 @@
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    },
+    {
+     "name": "Purple Mountain Laboratories",
+     "zh": "紫金山实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Purple Mountain Laboratories",
+     "disp_zh": "紫金山实验室"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T065",
@@ -3368,7 +5125,7 @@
     "Tzi-Dar Chiueh"
    ],
    "first_author": "Ping-Hsiang Chang",
-   "first_affiliation": "",
+   "first_affiliation": "National Taiwan University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -3397,7 +5154,34 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "National Taiwan University",
+     "zh": "台湾大学",
+     "cc": "TW",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国台湾",
+     "cc_en": "Taiwan",
+     "disp": "National Taiwan University",
+     "disp_zh": "台湾大学"
+    },
+    {
+     "name": "MediaTek (Taiwan)",
+     "zh": "联发科（中国台湾）",
+     "cc": "TW",
+     "type": "company",
+     "n": 1,
+     "first": true,
+     "cc_zh": "中国台湾",
+     "cc_en": "Taiwan",
+     "disp": "MediaTek",
+     "disp_zh": "联发科"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T066",
@@ -3412,7 +5196,7 @@
     "Octavia A. Dobre"
    ],
    "first_author": "Jinyang Li",
-   "first_affiliation": "",
+   "first_affiliation": "Xidian University",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -3444,7 +5228,34 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Xidian University",
+     "zh": "西安电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Xidian University",
+     "disp_zh": "西安电子科技大学"
+    },
+    {
+     "name": "Memorial University of Newfoundland",
+     "zh": "纽芬兰纪念大学",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "Memorial University of Newfoundland",
+     "disp_zh": "纽芬兰纪念大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T067",
@@ -3458,7 +5269,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Ding Zhao",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2024 International Conference on Computing, Networking and Communications (ICNC)",
    "venue_short": "IEEE ICNC",
    "venue_type": "conference",
@@ -3487,7 +5298,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T068",
@@ -3501,7 +5327,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Carl Collmann",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "2024 IEEE 4th International Symposium on Joint Communications & Sensing (JC&S)",
    "venue_short": "IEEE JC&S",
    "venue_type": "conference",
@@ -3532,7 +5358,22 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T069",
@@ -3546,7 +5387,7 @@
     "Byonghyo Shim"
    ],
    "first_author": "Seungnyun Kim",
-   "first_affiliation": "",
+   "first_affiliation": "Seoul National University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -3575,7 +5416,34 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Seoul National University",
+     "zh": "首尔国立大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Seoul National University",
+     "disp_zh": "首尔国立大学"
+    },
+    {
+     "name": "LG (South Korea)",
+     "zh": "LG（韩国）",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "LG",
+     "disp_zh": "LG"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T070",
@@ -3588,7 +5456,7 @@
     "Alyssa Apsel"
    ],
    "first_author": "Bala Govind",
-   "first_affiliation": "",
+   "first_affiliation": "Cornell University",
    "venue": "Nature",
    "venue_short": "Nature",
    "venue_type": "journal",
@@ -3619,7 +5487,22 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Cornell University",
+     "zh": "康奈尔大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Cornell University",
+     "disp_zh": "康奈尔大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T071",
@@ -3634,7 +5517,7 @@
     "Hua Wang"
    ],
    "first_author": "Mohamed Eleraky",
-   "first_affiliation": "",
+   "first_affiliation": "ETH Zurich",
    "venue": "2024 IEEE Custom Integrated Circuits Conference (CICC)",
    "venue_short": "IEEE CICC",
    "venue_type": "conference",
@@ -3675,7 +5558,34 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "ETH Zurich",
+     "zh": "苏黎世联邦理工学院",
+     "cc": "CH",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "瑞士",
+     "cc_en": "Switzerland",
+     "disp": "ETH Zurich",
+     "disp_zh": "苏黎世联邦理工学院"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "zh": "佐治亚理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Georgia Institute of Technology",
+     "disp_zh": "佐治亚理工学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T072",
@@ -3689,7 +5599,7 @@
     "Robert Schober"
    ],
    "first_author": "Gui Zhou",
-   "first_affiliation": "",
+   "first_affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
    "venue": "2024 IEEE Wireless Communications and Networking Conference (WCNC)",
    "venue_short": "IEEE WCNC",
    "venue_type": "conference",
@@ -3721,7 +5631,46 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "zh": "埃尔朗根-纽伦堡大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "disp_zh": "埃尔朗根-纽伦堡大学"
+    },
+    {
+     "name": "University of British Columbia",
+     "zh": "不列颠哥伦比亚大学",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "University of British Columbia",
+     "disp_zh": "不列颠哥伦比亚大学"
+    },
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T073",
@@ -3735,7 +5684,7 @@
     "Shun Zhang"
    ],
    "first_author": "Hongliang Luo",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -3769,7 +5718,58 @@
     "ISAC, Sensing & Localization",
     "Near-Field Wideband Beamforming",
     "Deep MUSIC & DOA Estimation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "State Key Laboratory of Intelligent Technology and Systems",
+     "zh": "智能技术与系统国家重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "State Key Laboratory of Intelligent Technology and Systems",
+     "disp_zh": "智能技术与系统国家重点实验室"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    },
+    {
+     "name": "Xidian University",
+     "zh": "西安电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Xidian University",
+     "disp_zh": "西安电子科技大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T074",
@@ -3786,7 +5786,7 @@
     "Zhaocheng Wang"
    ],
    "first_author": "Fan Zhang",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "2024 International Wireless Communications and Mobile Computing (IWCMC)",
    "venue_short": "IEEE IWCMC",
    "venue_type": "conference",
@@ -3816,7 +5816,58 @@
     "TTD",
     "NSFC2025",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    },
+    {
+     "name": "Beijing Institute of Technology",
+     "zh": "北京理工大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing Institute of Technology",
+     "disp_zh": "北京理工大学"
+    },
+    {
+     "name": "ZTE (China)",
+     "zh": "中兴通讯（中国）",
+     "cc": "CN",
+     "type": "company",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "ZTE",
+     "disp_zh": "中兴通讯"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T075",
@@ -3828,7 +5879,7 @@
     "Linglong Dai"
    ],
    "first_author": "Zidong Wu",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -3858,7 +5909,34 @@
     "TTD",
     "UCA",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T076",
@@ -3874,7 +5952,7 @@
     "Subhanshu Gupta"
    ],
    "first_author": "Qiuyan Xu",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "2024 IEEE Radio Frequency Integrated Circuits Symposium (RFIC)",
    "venue_short": "IEEE RFIC",
    "venue_type": "conference",
@@ -3915,7 +5993,34 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T077",
@@ -3932,7 +6037,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Mohammad Ali Mokri",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "ICC 2024 - IEEE International Conference on Communications",
    "venue_short": "IEEE ICC",
    "venue_type": "conference",
@@ -3961,7 +6066,34 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T078",
@@ -3975,7 +6107,7 @@
     "Robert Schober"
    ],
    "first_author": "Zhaolin Wang",
-   "first_affiliation": "",
+   "first_affiliation": "Queen Mary University of London",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -4004,7 +6136,46 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Queen Mary University of London",
+     "zh": "伦敦玛丽女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen Mary University of London",
+     "disp_zh": "伦敦玛丽女王大学"
+    },
+    {
+     "name": "Kyung Hee University",
+     "zh": "庆熙大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Kyung Hee University",
+     "disp_zh": "庆熙大学"
+    },
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "zh": "埃尔朗根-纽伦堡大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "disp_zh": "埃尔朗根-纽伦堡大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T079",
@@ -4020,7 +6191,7 @@
     "Wei Hong"
    ],
    "first_author": "Yunli Li",
-   "first_affiliation": "",
+   "first_affiliation": "Southeast University",
    "venue": "IEEE Transactions on Circuits and Systems II: Express Briefs",
    "venue_short": "IEEE TCAS-II",
    "venue_type": "journal",
@@ -4054,7 +6225,34 @@
     "TDD Hardware",
     "Photonic, Leaky-Wave & Metasurface Devices",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    },
+    {
+     "name": "State Key Laboratory of Millimeter Waves",
+     "zh": "毫米波国家重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 6,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "State Key Laboratory of Millimeter Waves",
+     "disp_zh": "毫米波国家重点实验室"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T080",
@@ -4067,7 +6265,7 @@
     "Thomas Kaiser"
    ],
    "first_author": "Akram Najjar",
-   "first_affiliation": "",
+   "first_affiliation": "University of Duisburg-Essen",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -4096,7 +6294,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Duisburg-Essen",
+     "zh": "杜伊斯堡-埃森大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "University of Duisburg-Essen",
+     "disp_zh": "杜伊斯堡-埃森大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T081",
@@ -4110,7 +6323,7 @@
     "Sofie Pollin"
    ],
    "first_author": "Yang Miao",
-   "first_affiliation": "",
+   "first_affiliation": "University of Twente",
    "venue": "2024 IEEE International Conference on Microwaves, Communications, Antennas, Biomedical Engineering and Electronic Systems (COMCAS)",
    "venue_short": "IEEE COMCAS",
    "venue_type": "conference",
@@ -4139,7 +6352,34 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Twente",
+     "zh": "特文特大学",
+     "cc": "NL",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "荷兰",
+     "cc_en": "Netherlands",
+     "disp": "University of Twente",
+     "disp_zh": "特文特大学"
+    },
+    {
+     "name": "KU Leuven",
+     "zh": "鲁汶大学",
+     "cc": "BE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "比利时",
+     "cc_en": "Belgium",
+     "disp": "KU Leuven",
+     "disp_zh": "鲁汶大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T082",
@@ -4154,7 +6394,7 @@
     "H. Vincent Poor"
    ],
    "first_author": "Hongliang Luo",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -4189,7 +6429,58 @@
     "NSFC2025",
     "ISAC, Sensing & Localization",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Osaka Metropolitan University",
+     "zh": "大阪公立大学",
+     "cc": "JP",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "日本",
+     "cc_en": "Japan",
+     "disp": "Osaka Metropolitan University",
+     "disp_zh": "大阪公立大学"
+    },
+    {
+     "name": "University of Macau",
+     "zh": "澳门大学",
+     "cc": "MO",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国澳门",
+     "cc_en": "Macao",
+     "disp": "University of Macau",
+     "disp_zh": "澳门大学"
+    },
+    {
+     "name": "Princeton University",
+     "zh": "普林斯顿大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Princeton University",
+     "disp_zh": "普林斯顿大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T083",
@@ -4205,7 +6496,7 @@
     "Jianzhong Charlie Zhang"
    ],
    "first_author": "Ozlem Yildiz",
-   "first_affiliation": "",
+   "first_affiliation": "New York University",
    "venue": "2024 IEEE 100th Vehicular Technology Conference (VTC2024-Fall)",
    "venue_short": "IEEE VTC",
    "venue_type": "conference",
@@ -4234,7 +6525,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "New York University",
+     "zh": "纽约大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "New York University",
+     "disp_zh": "纽约大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T084",
@@ -4251,7 +6557,7 @@
     "Jianzhong Charlie Zhang"
    ],
    "first_author": "Jianhua Mo",
-   "first_affiliation": "",
+   "first_affiliation": "Samsung Research America",
    "venue": "2024 58th Asilomar Conference on Signals, Systems, and Computers",
    "venue_short": "Asilomar",
    "venue_type": "conference",
@@ -4280,7 +6586,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Samsung Research America",
+     "zh": "三星美国研究院",
+     "cc": "US",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Samsung Research America",
+     "disp_zh": "三星美国研究院"
+    }
+   ],
+   "affil_source": "OpenAlex 原始串"
   },
   {
    "id": "T085",
@@ -4293,7 +6614,7 @@
     "Yang Luo"
    ],
    "first_author": "Junhan Xie",
-   "first_affiliation": "",
+   "first_affiliation": "University of Electronic Science and Technology of China",
    "venue": "IEEE Communications Letters",
    "venue_short": "IEEE CL",
    "venue_type": "journal",
@@ -4322,7 +6643,22 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "zh": "电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "University of Electronic Science and Technology of China",
+     "disp_zh": "电子科技大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T086",
@@ -4334,7 +6670,7 @@
     "Taejoon Kim"
    ],
    "first_author": "Dang Qua Nguyen",
-   "first_affiliation": "",
+   "first_affiliation": "University of Kansas",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -4363,7 +6699,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Kansas",
+     "zh": "堪萨斯大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Kansas",
+     "disp_zh": "堪萨斯大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T087",
@@ -4377,7 +6728,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Ibrahim Pehlivan",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2024 58th Asilomar Conference on Signals, Systems, and Computers",
    "venue_short": "Asilomar",
    "venue_type": "conference",
@@ -4406,7 +6757,34 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Tampere University",
+     "zh": "坦佩雷大学",
+     "cc": "FI",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "cc_zh": "芬兰",
+     "cc_en": "Finland",
+     "disp": "Tampere University",
+     "disp_zh": "坦佩雷大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T088",
@@ -4418,7 +6796,7 @@
     "Linglong Dai"
    ],
    "first_author": "Mingyao Cui",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -4448,7 +6826,22 @@
     "TTD",
     "NSFC2025",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T089",
@@ -4460,7 +6853,7 @@
     "Weixia Zou"
    ],
    "first_author": "Ming Ren",
-   "first_affiliation": "",
+   "first_affiliation": "Beijing University of Posts and Telecommunications",
    "venue": "2024 IEEE 7th International Conference on Automation, Electronics and Electrical Engineering (AUTEEE)",
    "venue_short": "IEEE AUTEEE",
    "venue_type": "conference",
@@ -4489,7 +6882,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Beijing University of Posts and Telecommunications",
+     "zh": "北京邮电大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing University of Posts and Telecommunications",
+     "disp_zh": "北京邮电大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T090",
@@ -4503,7 +6911,7 @@
     "Dinesh Bharadia"
    ],
    "first_author": "Ish Kumar Jain",
-   "first_affiliation": "",
+   "first_affiliation": "University of California San Diego",
    "venue": "Proceedings of the 30th Annual International Conference on Mobile Computing and Networking",
    "venue_short": "ACM MobiCom",
    "venue_type": "conference",
@@ -4532,7 +6940,34 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California San Diego",
+     "zh": "加州大学圣迭戈分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California San Diego",
+     "disp_zh": "加州大学圣迭戈分校"
+    },
+    {
+     "name": "Rensselaer Polytechnic Institute",
+     "zh": "伦斯勒理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Rensselaer Polytechnic Institute",
+     "disp_zh": "伦斯勒理工学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T091",
@@ -4546,7 +6981,7 @@
     "Yuanwei Liu"
    ],
    "first_author": "Yunhui Guo",
-   "first_affiliation": "",
+   "first_affiliation": "Xidian University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -4575,7 +7010,46 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Xidian University",
+     "zh": "西安电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Xidian University",
+     "disp_zh": "西安电子科技大学"
+    },
+    {
+     "name": "State Key Laboratory of Integrated Service Network Theory and Key Technology",
+     "zh": "综合业务网理论及关键技术国家重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "State Key Laboratory of Integrated Service Network Theory and Key Technology",
+     "disp_zh": "综合业务网理论及关键技术国家重点实验室"
+    },
+    {
+     "name": "Queen Mary University of London",
+     "zh": "伦敦玛丽女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen Mary University of London",
+     "disp_zh": "伦敦玛丽女王大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T092",
@@ -4591,7 +7065,7 @@
     "Ronghong Jin"
    ],
    "first_author": "Tong Wu",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Transactions on Antennas and Propagation",
    "venue_short": "IEEE TAP",
    "venue_type": "journal",
@@ -4624,7 +7098,22 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T093",
@@ -4641,7 +7130,7 @@
     "Subhanshu Gupta"
    ],
    "first_author": "Qiuyan Xu",
-   "first_affiliation": "",
+   "first_affiliation": "Washington State University",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -4671,7 +7160,46 @@
    "notes": "",
    "zotero_collections": [
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Southern University of Science and Technology",
+     "zh": "南方科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southern University of Science and Technology",
+     "disp_zh": "南方科技大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T094",
@@ -4684,7 +7212,7 @@
     "Yuanwei Liu"
    ],
    "first_author": "Hsienchih Ting",
-   "first_affiliation": "",
+   "first_affiliation": "Queen Mary University of London",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -4713,7 +7241,22 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Queen Mary University of London",
+     "zh": "伦敦玛丽女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen Mary University of London",
+     "disp_zh": "伦敦玛丽女王大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T095",
@@ -4725,7 +7268,7 @@
     "Dr Aimin Tang"
    ],
    "first_author": "Mr Chenhao Luo",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Wireless Communications and Networking Conference",
    "venue_short": "IEEE Wireless Communicatio…",
    "venue_type": "journal",
@@ -4754,7 +7297,22 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T096",
@@ -4769,7 +7327,7 @@
     "Matti Latva-aho"
    ],
    "first_author": "Mehdi Monemi",
-   "first_affiliation": "",
+   "first_affiliation": "University of Oulu",
    "venue": "",
    "venue_short": "—",
    "venue_type": "journal",
@@ -4798,7 +7356,46 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Oulu",
+     "zh": "奥卢大学",
+     "cc": "FI",
+     "type": "",
+     "n": 4,
+     "first": true,
+     "cc_zh": "芬兰",
+     "cc_en": "Finland",
+     "disp": "University of Oulu",
+     "disp_zh": "奥卢大学"
+    },
+    {
+     "name": "Payame Noor University",
+     "zh": "帕亚姆努尔大学",
+     "cc": "IR",
+     "type": "",
+     "n": 1,
+     "first": false,
+     "cc_zh": "伊朗",
+     "cc_en": "Iran",
+     "disp": "Payame Noor University",
+     "disp_zh": "帕亚姆努尔大学"
+    },
+    {
+     "name": "Yazd University",
+     "zh": "亚兹德大学",
+     "cc": "IR",
+     "type": "",
+     "n": 1,
+     "first": false,
+     "cc_zh": "伊朗",
+     "cc_en": "Iran",
+     "disp": "Yazd University",
+     "disp_zh": "亚兹德大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T097",
@@ -4811,7 +7408,7 @@
     "Yuanwei Liu"
    ],
    "first_author": "Zhaolin Wang",
-   "first_affiliation": "",
+   "first_affiliation": "Queen Mary University of London",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -4840,7 +7437,46 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Queen Mary University of London",
+     "zh": "伦敦玛丽女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen Mary University of London",
+     "disp_zh": "伦敦玛丽女王大学"
+    },
+    {
+     "name": "Queen's University Belfast",
+     "zh": "贝尔法斯特女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen's University Belfast",
+     "disp_zh": "贝尔法斯特女王大学"
+    },
+    {
+     "name": "University of Hong Kong",
+     "zh": "香港大学",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国香港",
+     "cc_en": "Hong Kong",
+     "disp": "University of Hong Kong",
+     "disp_zh": "香港大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T098",
@@ -4855,7 +7491,7 @@
     "Xu Zhu"
    ],
    "first_author": "Zhide Zhang",
-   "first_affiliation": "",
+   "first_affiliation": "Harbin Institute of Technology",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -4889,7 +7525,46 @@
     "ISAC, Sensing & Localization",
     "Near-Field Wideband Beamforming",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Harbin Institute of Technology",
+     "zh": "哈尔滨工业大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Harbin Institute of Technology",
+     "disp_zh": "哈尔滨工业大学"
+    },
+    {
+     "name": "Tongji University",
+     "zh": "同济大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tongji University",
+     "disp_zh": "同济大学"
+    },
+    {
+     "name": "Guangxi Normal University",
+     "zh": "广西师范大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Guangxi Normal University",
+     "disp_zh": "广西师范大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T099",
@@ -4901,7 +7576,7 @@
     "Koichi Adachi"
    ],
    "first_author": "Kyohei Ueda",
-   "first_affiliation": "",
+   "first_affiliation": "University of Electro-Communications",
    "venue": "2025 International Conference on Information Networking (ICOIN)",
    "venue_short": "IEEE ICOIN",
    "venue_type": "conference",
@@ -4933,7 +7608,22 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Electro-Communications",
+     "zh": "电气通信大学",
+     "cc": "JP",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "日本",
+     "cc_en": "Japan",
+     "disp": "University of Electro-Communications",
+     "disp_zh": "电气通信大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T100",
@@ -4949,7 +7639,7 @@
     "Hao Jiang"
    ],
    "first_author": "Qimei Chen",
-   "first_affiliation": "",
+   "first_affiliation": "Wuhan University",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -4978,7 +7668,34 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Wuhan University",
+     "zh": "武汉大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Wuhan University",
+     "disp_zh": "武汉大学"
+    },
+    {
+     "name": "Shenzhen Research Institute of Big Data",
+     "zh": "深圳大数据研究院",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shenzhen Research Institute of Big Data",
+     "disp_zh": "深圳大数据研究院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T101",
@@ -4994,7 +7711,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Aditya Wadaskar",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -5025,7 +7742,22 @@
     "Fast Beam Training, Alignment & Codebook",
     "Rainbow Beams & Frequency-Direction Mapping",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T102",
@@ -5038,7 +7770,7 @@
     "Dinesh Bharadia"
    ],
    "first_author": "Ish Kumar Jain",
-   "first_affiliation": "",
+   "first_affiliation": "Rensselaer Polytechnic Institute",
    "venue": "Proceedings of the Twenty-sixth International Symposium on Theory, Algorithmic Foundations, and Protocol Design for Mobile Networks and Mobile Computing",
    "venue_short": "ACM MobiHoc",
    "venue_type": "conference",
@@ -5067,7 +7799,34 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Rensselaer Polytechnic Institute",
+     "zh": "伦斯勒理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Rensselaer Polytechnic Institute",
+     "disp_zh": "伦斯勒理工学院"
+    },
+    {
+     "name": "University of California San Diego",
+     "zh": "加州大学圣迭戈分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California San Diego",
+     "disp_zh": "加州大学圣迭戈分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T103",
@@ -5082,7 +7841,7 @@
     "Zijian Lin"
    ],
    "first_author": "Liyuan Zhang",
-   "first_affiliation": "",
+   "first_affiliation": "Guangxi Power Grid Co., Ltd",
    "venue": "Transactions on Emerging Telecommunications Technologies",
    "venue_short": "ETT",
    "venue_type": "journal",
@@ -5111,7 +7870,22 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Guangxi Power Grid Co., Ltd",
+     "zh": "广西电网有限责任公司",
+     "cc": "CN",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Guangxi Power Grid Co., Ltd",
+     "disp_zh": "广西电网有限责任公司"
+    }
+   ],
+   "affil_source": "Crossref"
   },
   {
    "id": "T104",
@@ -5128,7 +7902,7 @@
     "A. Lee Swindlehurst"
    ],
    "first_author": "Changsheng You",
-   "first_affiliation": "",
+   "first_affiliation": "Southern University of Science and Technology",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -5157,7 +7931,142 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Southern University of Science and Technology",
+     "zh": "南方科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southern University of Science and Technology",
+     "disp_zh": "南方科技大学"
+    },
+    {
+     "name": "Zhejiang University",
+     "zh": "浙江大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Zhejiang University",
+     "disp_zh": "浙江大学"
+    },
+    {
+     "name": "Queen Mary University of London",
+     "zh": "伦敦玛丽女王大学",
+     "cc": "GB",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "英国",
+     "cc_en": "UK",
+     "disp": "Queen Mary University of London",
+     "disp_zh": "伦敦玛丽女王大学"
+    },
+    {
+     "name": "University of Hong Kong",
+     "zh": "香港大学",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国香港",
+     "cc_en": "Hong Kong",
+     "disp": "University of Hong Kong",
+     "disp_zh": "香港大学"
+    },
+    {
+     "name": "Université Paris-Saclay",
+     "zh": "巴黎-萨克雷大学",
+     "cc": "FR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "法国",
+     "cc_en": "France",
+     "disp": "Université Paris-Saclay",
+     "disp_zh": "巴黎-萨克雷大学"
+    },
+    {
+     "name": "Bilkent University",
+     "zh": "比尔肯特大学",
+     "cc": "TR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "土耳其",
+     "cc_en": "Türkiye",
+     "disp": "Bilkent University",
+     "disp_zh": "比尔肯特大学"
+    },
+    {
+     "name": "The Ohio State University",
+     "zh": "俄亥俄州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "The Ohio State University",
+     "disp_zh": "俄亥俄州立大学"
+    },
+    {
+     "name": "University of California, Irvine",
+     "zh": "加州大学欧文分校",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Irvine",
+     "disp_zh": "加州大学欧文分校"
+    },
+    {
+     "name": "Centre National de la Recherche Scientifique",
+     "zh": "法国国家科学研究中心",
+     "cc": "FR",
+     "type": "government",
+     "n": 1,
+     "first": false,
+     "cc_zh": "法国",
+     "cc_en": "France",
+     "disp": "Centre National de la Recherche Scientifique",
+     "disp_zh": "法国国家科学研究中心"
+    },
+    {
+     "name": "Laboratoire des signaux et systèmes",
+     "zh": "信号与系统实验室",
+     "cc": "FR",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "法国",
+     "cc_en": "France",
+     "disp": "Laboratoire des signaux et systèmes",
+     "disp_zh": "信号与系统实验室"
+    },
+    {
+     "name": "CentraleSupélec",
+     "zh": "巴黎中央理工-高等电力学院",
+     "cc": "FR",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "法国",
+     "cc_en": "France",
+     "disp": "CentraleSupélec",
+     "disp_zh": "巴黎中央理工-高等电力学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T105",
@@ -5172,7 +8081,7 @@
     "Matti Latva-aho"
    ],
    "first_author": "Abdolrasoul Sakhaei Gharagezlou",
-   "first_affiliation": "",
+   "first_affiliation": "University of Oulu",
    "venue": "IEEE Communications Letters",
    "venue_short": "IEEE CL",
    "venue_type": "journal",
@@ -5201,7 +8110,22 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Oulu",
+     "zh": "奥卢大学",
+     "cc": "FI",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "芬兰",
+     "cc_en": "Finland",
+     "disp": "University of Oulu",
+     "disp_zh": "奥卢大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T106",
@@ -5216,7 +8140,7 @@
     "Abdelhak Zoubir"
    ],
    "first_author": "Xiangrong Wang",
-   "first_affiliation": "",
+   "first_affiliation": "Beihang University",
    "venue": "IEEE Signal Processing Magazine",
    "venue_short": "IEEE SPM",
    "venue_type": "journal",
@@ -5248,7 +8172,58 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Beihang University",
+     "zh": "北京航空航天大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beihang University",
+     "disp_zh": "北京航空航天大学"
+    },
+    {
+     "name": "Beijing University of Posts and Telecommunications",
+     "zh": "北京邮电大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing University of Posts and Telecommunications",
+     "disp_zh": "北京邮电大学"
+    },
+    {
+     "name": "Villanova University",
+     "zh": "维拉诺瓦大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Villanova University",
+     "disp_zh": "维拉诺瓦大学"
+    },
+    {
+     "name": "Technische Universität Darmstadt",
+     "zh": "达姆施塔特工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Darmstadt",
+     "disp_zh": "达姆施塔特工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T107",
@@ -5259,7 +8234,7 @@
     "HUANG Zifan"
    ],
    "first_author": "HUANG Zifan",
-   "first_affiliation": "",
+   "first_affiliation": "Xidian University",
    "venue": "遥测遥控",
    "venue_short": "遥测遥控",
    "venue_type": "journal",
@@ -5308,7 +8283,34 @@
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Xidian University",
+     "zh": "西安电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Xidian University",
+     "disp_zh": "西安电子科技大学"
+    },
+    {
+     "name": "Xi'an Key Laboratory of Reconfigurable Chips and Materials",
+     "zh": "西安市可重构芯片及材料重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Xi'an Key Laboratory of Reconfigurable Chips and Materials",
+     "disp_zh": "西安市可重构芯片及材料重点实验室"
+    }
+   ],
+   "affil_source": "PDF 首页"
   },
   {
    "id": "T108",
@@ -5322,7 +8324,7 @@
     "L. I. Xingwang"
    ],
    "first_author": "H. a. O. Wanming",
-   "first_affiliation": "",
+   "first_affiliation": "Zhengzhou University",
    "venue": "电子与信息学报",
    "venue_short": "电子与信息学报",
    "venue_type": "journal",
@@ -5354,7 +8356,46 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Zhengzhou University",
+     "zh": "郑州大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Zhengzhou University",
+     "disp_zh": "郑州大学"
+    },
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    },
+    {
+     "name": "Henan Polytechnic University",
+     "zh": "河南理工大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Henan Polytechnic University",
+     "disp_zh": "河南理工大学"
+    }
+   ],
+   "affil_source": "期刊页面"
   },
   {
    "id": "T109",
@@ -5368,7 +8409,7 @@
     "Linglong Dai"
    ],
    "first_author": "Tianyue Zheng",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -5397,7 +8438,34 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "University of Hong Kong",
+     "zh": "香港大学",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国香港",
+     "cc_en": "Hong Kong",
+     "disp": "University of Hong Kong",
+     "disp_zh": "香港大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T110",
@@ -5412,7 +8480,7 @@
     "V Mahendran"
    ],
    "first_author": "T Siva Kumar",
-   "first_affiliation": "",
+   "first_affiliation": "M. Kumarasamy College of Engineering",
    "venue": "2025 International Conference on Visual Analytics and Data Visualization (ICVADV)",
    "venue_short": "IEEE ICVADV",
    "venue_type": "conference",
@@ -5441,7 +8509,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "M. Kumarasamy College of Engineering",
+     "zh": "库马拉萨米工程学院",
+     "cc": "IN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "印度",
+     "cc_en": "India",
+     "disp": "M. Kumarasamy College of Engineering",
+     "disp_zh": "库马拉萨米工程学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T111",
@@ -5454,7 +8537,7 @@
     "Shu Sun"
    ],
    "first_author": "Yeyue Cai",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "2025 IEEE Wireless Communications and Networking Conference (WCNC)",
    "venue_short": "IEEE WCNC",
    "venue_type": "conference",
@@ -5487,7 +8570,22 @@
     "Near-Field Wideband Beamforming",
     "Rainbow Beams & Frequency-Direction Mapping",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T112",
@@ -5502,7 +8600,7 @@
     "Derrick Wing Kwan Ng"
    ],
    "first_author": "Wenhao Wang",
-   "first_affiliation": "",
+   "first_affiliation": "East China Normal University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -5531,7 +8629,58 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "East China Normal University",
+     "zh": "华东师范大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "East China Normal University",
+     "disp_zh": "华东师范大学"
+    },
+    {
+     "name": "UNSW Sydney",
+     "zh": "新南威尔士大学",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "澳大利亚",
+     "cc_en": "Australia",
+     "disp": "UNSW Sydney",
+     "disp_zh": "新南威尔士大学"
+    },
+    {
+     "name": "Chinese Academy of Sciences",
+     "zh": "中国科学院",
+     "cc": "CN",
+     "type": "government",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Chinese Academy of Sciences",
+     "disp_zh": "中国科学院"
+    },
+    {
+     "name": "Technology and Engineering Center for Space Utilization",
+     "zh": "空间应用工程与技术中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Technology and Engineering Center for Space Utilization",
+     "disp_zh": "空间应用工程与技术中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T113",
@@ -5546,7 +8695,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Torge Mewes",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -5575,7 +8724,22 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T114",
@@ -5588,7 +8752,7 @@
     "Chong Han"
    ],
    "first_author": "Yuhang Chen",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -5617,7 +8781,22 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T115",
@@ -5634,7 +8813,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Aditya Wadaska",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2025 IEEE Custom Integrated Circuits Conference (CICC)",
    "venue_short": "IEEE CICC",
    "venue_type": "conference",
@@ -5666,7 +8845,34 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Fast Beam Training, Alignment & Codebook"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Washington State University",
+     "zh": "华盛顿州立大学",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Washington State University",
+     "disp_zh": "华盛顿州立大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T116",
@@ -5683,7 +8889,7 @@
     "Robert Schober"
    ],
    "first_author": "Gui Zhou",
-   "first_affiliation": "",
+   "first_affiliation": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
    "venue": "IEEE Journal on Selected Areas in Communications",
    "venue_short": "IEEE JSAC",
    "venue_type": "journal",
@@ -5715,7 +8921,46 @@
     "ISAC, Sensing & Localization",
     "Rainbow Beams & Frequency-Direction Mapping",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "zh": "埃尔朗根-纽伦堡大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "disp_zh": "埃尔朗根-纽伦堡大学"
+    },
+    {
+     "name": "University of British Columbia",
+     "zh": "不列颠哥伦比亚大学",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "University of British Columbia",
+     "disp_zh": "不列颠哥伦比亚大学"
+    },
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T117",
@@ -5731,7 +8976,7 @@
     "Wangzhe Li"
    ],
    "first_author": "Ruixuan Wang",
-   "first_affiliation": "",
+   "first_affiliation": "University of Chinese Academy of Sciences",
    "venue": "Optics Express",
    "venue_short": "Opt. Express",
    "venue_type": "journal",
@@ -5766,7 +9011,34 @@
     "TTD",
     "Bessel Beam",
     "Near-Field & THz Applications"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Chinese Academy of Sciences",
+     "zh": "中国科学院大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "University of Chinese Academy of Sciences",
+     "disp_zh": "中国科学院大学"
+    },
+    {
+     "name": "Chinese Academy of Sciences",
+     "zh": "中国科学院",
+     "cc": "CN",
+     "type": "government",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Chinese Academy of Sciences",
+     "disp_zh": "中国科学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T118",
@@ -5778,7 +9050,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Aditya Wadaskar",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "ICC 2025 - IEEE International Conference on Communications",
    "venue_short": "IEEE ICC",
    "venue_type": "conference",
@@ -5807,7 +9079,22 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T119",
@@ -5824,7 +9111,7 @@
     "Mikko Valkama"
    ],
    "first_author": "Roman Klus",
-   "first_affiliation": "",
+   "first_affiliation": "Tampere University",
    "venue": "2025 IEEE 26th International Workshop on Signal Processing and Artificial Intelligence for Wireless Communications (SPAWC)",
    "venue_short": "IEEE SPAWC",
    "venue_type": "conference",
@@ -5856,7 +9143,34 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tampere University",
+     "zh": "坦佩雷大学",
+     "cc": "FI",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "芬兰",
+     "cc_en": "Finland",
+     "disp": "Tampere University",
+     "disp_zh": "坦佩雷大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T120",
@@ -5871,7 +9185,7 @@
     "Gang Zhang"
    ],
    "first_author": "Qiaoyu Chen",
-   "first_affiliation": "",
+   "first_affiliation": "Nanjing Normal University",
    "venue": "2025 IEEE International Workshop on Electromagnetics: Applications and Student Innovation Competition (iWEM)",
    "venue_short": "IEEE iWEM",
    "venue_type": "conference",
@@ -5900,7 +9214,34 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Nanjing Normal University",
+     "zh": "南京师范大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Nanjing Normal University",
+     "disp_zh": "南京师范大学"
+    },
+    {
+     "name": "Nanjing University of Science and Technology",
+     "zh": "南京理工大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Nanjing University of Science and Technology",
+     "disp_zh": "南京理工大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T121",
@@ -5914,7 +9255,7 @@
     "Meixia Tao"
    ],
    "first_author": "Qiushi Liang",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "2025 IEEE/CIC International Conference on Communications in China (ICCC)",
    "venue_short": "IEEE ICC",
    "venue_type": "conference",
@@ -5946,7 +9287,22 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T122",
@@ -5962,7 +9318,7 @@
     "Xiaoxiao Xue"
    ],
    "first_author": "Mian Wang",
-   "first_affiliation": "",
+   "first_affiliation": "Tsinghua University",
    "venue": "Nature Communications",
    "venue_short": "Nat. Commun.",
    "venue_type": "journal",
@@ -5996,7 +9352,34 @@
     "TTD",
     "TTD Circuits, Chips & Delay Elements",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Tsinghua University",
+     "zh": "清华大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Tsinghua University",
+     "disp_zh": "清华大学"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "zh": "北京信息科学与技术国家研究中心",
+     "cc": "CN",
+     "type": "facility",
+     "n": 6,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing National Research Center for Information Science and Technology",
+     "disp_zh": "北京信息科学与技术国家研究中心"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T123",
@@ -6009,7 +9392,7 @@
     "Chiya Zhang"
    ],
    "first_author": "Aibiao Zhang",
-   "first_affiliation": "",
+   "first_affiliation": "Harbin Institute of Technology",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -6041,7 +9424,22 @@
     "TTD",
     "ISAC, Sensing & Localization",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Harbin Institute of Technology",
+     "zh": "哈尔滨工业大学",
+     "cc": "CN",
+     "type": "",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Harbin Institute of Technology",
+     "disp_zh": "哈尔滨工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T124",
@@ -6058,7 +9456,7 @@
     "Rui Zhang"
    ],
    "first_author": "Jieni Zhang",
-   "first_affiliation": "",
+   "first_affiliation": "Southeast University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -6087,7 +9485,82 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    },
+    {
+     "name": "Nanjing University of Aeronautics and Astronautics",
+     "zh": "南京航空航天大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Nanjing University of Aeronautics and Astronautics",
+     "disp_zh": "南京航空航天大学"
+    },
+    {
+     "name": "UNSW Sydney",
+     "zh": "新南威尔士大学",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "澳大利亚",
+     "cc_en": "Australia",
+     "disp": "UNSW Sydney",
+     "disp_zh": "新南威尔士大学"
+    },
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "zh": "电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "University of Electronic Science and Technology of China",
+     "disp_zh": "电子科技大学"
+    },
+    {
+     "name": "Shenzhen Research Institute of Big Data",
+     "zh": "深圳大数据研究院",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shenzhen Research Institute of Big Data",
+     "disp_zh": "深圳大数据研究院"
+    },
+    {
+     "name": "Chinese University of Hong Kong, Shenzhen",
+     "zh": "香港中文大学（深圳）",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Chinese University of Hong Kong, Shenzhen",
+     "disp_zh": "香港中文大学（深圳）"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T125",
@@ -6103,7 +9576,7 @@
     "Jianping Chen"
    ],
    "first_author": "Linjie Zhou",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "In Review",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -6140,7 +9613,46 @@
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "",
+     "n": 6,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    },
+    {
+     "name": "Huawei Technologies (China)",
+     "zh": "华为（中国）",
+     "cc": "CN",
+     "type": "",
+     "n": 3,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Huawei Technologies",
+     "disp_zh": "华为"
+    },
+    {
+     "name": "Huawei Technologies (Canada)",
+     "zh": "华为（加拿大）",
+     "cc": "CA",
+     "type": "",
+     "n": 1,
+     "first": false,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "Huawei Technologies",
+     "disp_zh": "华为"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T126",
@@ -6152,7 +9664,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Yen-Chin Wang",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "IEEE Internet of Things Journal",
    "venue_short": "IEEE IoT-J",
    "venue_type": "journal",
@@ -6181,7 +9693,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T127",
@@ -6193,7 +9720,7 @@
     "G. V. Eleftheriades"
    ],
    "first_author": "A. J. Mackay",
-   "first_affiliation": "",
+   "first_affiliation": "University of Toronto",
    "venue": "2025 Nineteenth International Congress on Artificial Materials for Novel Wave Phenomena (Metamaterials)",
    "venue_short": "Metamaterials Congr.",
    "venue_type": "conference",
@@ -6222,7 +9749,22 @@
    "zotero_collections": [
     "TTD",
     "Photonic, Leaky-Wave & Metasurface Devices"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of Toronto",
+     "zh": "多伦多大学",
+     "cc": "CA",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "University of Toronto",
+     "disp_zh": "多伦多大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T128",
@@ -6234,7 +9776,7 @@
     "Naveen Kadayinti"
    ],
    "first_author": "Mayur S. Marinaik",
-   "first_affiliation": "",
+   "first_affiliation": "Indian Institute of Technology Dharwad",
    "venue": "IEEE Microwave Magazine",
    "venue_short": "IEEE Microwave Mag.",
    "venue_type": "journal",
@@ -6263,7 +9805,22 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Indian Institute of Technology Dharwad",
+     "zh": "印度理工学院达尔瓦德分校",
+     "cc": "IN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "印度",
+     "cc_en": "India",
+     "disp": "Indian Institute of Technology Dharwad",
+     "disp_zh": "印度理工学院达尔瓦德分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T129",
@@ -6279,7 +9836,7 @@
     "Chau Yuen"
    ],
    "first_author": "Mingming Duan",
-   "first_affiliation": "",
+   "first_affiliation": "Xidian University",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -6308,7 +9865,46 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Xidian University",
+     "zh": "西安电子科技大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Xidian University",
+     "disp_zh": "西安电子科技大学"
+    },
+    {
+     "name": "Nanyang Technological University",
+     "zh": "南洋理工大学",
+     "cc": "SG",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "新加坡",
+     "cc_en": "Singapore",
+     "disp": "Nanyang Technological University",
+     "disp_zh": "南洋理工大学"
+    },
+    {
+     "name": "Memorial University of Newfoundland",
+     "zh": "纽芬兰纪念大学",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "加拿大",
+     "cc_en": "Canada",
+     "disp": "Memorial University of Newfoundland",
+     "disp_zh": "纽芬兰纪念大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T130",
@@ -6322,7 +9918,7 @@
     "Jianzhong Charlie Zhang"
    ],
    "first_author": "Young-Han Nam",
-   "first_affiliation": "",
+   "first_affiliation": "Samsung Research America",
    "venue": "IEEE Communications Magazine",
    "venue_short": "IEEE Commun. Mag.",
    "venue_type": "journal",
@@ -6351,7 +9947,22 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Samsung Research America",
+     "zh": "三星美国研究院",
+     "cc": "US",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Samsung Research America",
+     "disp_zh": "三星美国研究院"
+    }
+   ],
+   "affil_source": "OpenAlex 原始串"
   },
   {
    "id": "T131",
@@ -6364,7 +9975,7 @@
     "P. Jeyakumar"
    ],
    "first_author": "J. Kavitha",
-   "first_affiliation": "",
+   "first_affiliation": "SRM Institute of Science and Technology",
    "venue": "Wireless Personal Communications",
    "venue_short": "Wireless Pers. Commun.",
    "venue_type": "journal",
@@ -6393,7 +10004,34 @@
    "zotero_collections": [
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "SRM Institute of Science and Technology",
+     "zh": "SRM 科学技术学院",
+     "cc": "IN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "印度",
+     "cc_en": "India",
+     "disp": "SRM Institute of Science and Technology",
+     "disp_zh": "SRM 科学技术学院"
+    },
+    {
+     "name": "M. Kumarasamy College of Engineering",
+     "zh": "库马拉萨米工程学院",
+     "cc": "IN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "印度",
+     "cc_en": "India",
+     "disp": "M. Kumarasamy College of Engineering",
+     "disp_zh": "库马拉萨米工程学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T132",
@@ -6407,7 +10045,7 @@
     "H. Vincent Poor"
    ],
    "first_author": "Juha Park",
-   "first_affiliation": "",
+   "first_affiliation": "Korea University",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -6438,7 +10076,34 @@
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Korea University",
+     "zh": "高丽大学",
+     "cc": "KR",
+     "type": "",
+     "n": 3,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Korea University",
+     "disp_zh": "高丽大学"
+    },
+    {
+     "name": "Princeton University",
+     "zh": "普林斯顿大学",
+     "cc": "US",
+     "type": "",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Princeton University",
+     "disp_zh": "普林斯顿大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T133",
@@ -6451,7 +10116,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Benjamin W. Domae",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -6480,7 +10145,22 @@
    "zotero_collections": [
     "TTD",
     "Hybrid Beamforming & Subarray Architecture"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "",
+     "n": 3,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T134",
@@ -6494,7 +10174,7 @@
     "Yuanwei Liu"
    ],
    "first_author": "Fadi F.M. Qaid",
-   "first_affiliation": "",
+   "first_affiliation": "King Fahd University of Petroleum and Minerals",
    "venue": "IEEE Open Journal of the Communications Society",
    "venue_short": "IEEE OJ-COMS",
    "venue_type": "journal",
@@ -6523,7 +10203,34 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "King Fahd University of Petroleum and Minerals",
+     "zh": "法赫德国王石油与矿产大学",
+     "cc": "SA",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "沙特阿拉伯",
+     "cc_en": "Saudi Arabia",
+     "disp": "King Fahd University of Petroleum and Minerals",
+     "disp_zh": "法赫德国王石油与矿产大学"
+    },
+    {
+     "name": "University of Hong Kong",
+     "zh": "香港大学",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国香港",
+     "cc_en": "Hong Kong",
+     "disp": "University of Hong Kong",
+     "disp_zh": "香港大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T135",
@@ -6537,7 +10244,7 @@
     "Takahiro Hayashi"
    ],
    "first_author": "Masahiro Takigawa",
-   "first_affiliation": "",
+   "first_affiliation": "KDDI Research (Japan)",
    "venue": "IEICE Communications Express",
    "venue_short": "IEICE Communications Express",
    "venue_type": "journal",
@@ -6566,7 +10273,22 @@
    "zotero_collections": [
     "TTD",
     "Wideband Systems & Fundamentals"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "KDDI Research (Japan)",
+     "zh": "KDDI 研究所（日本）",
+     "cc": "JP",
+     "type": "company",
+     "n": 4,
+     "first": true,
+     "cc_zh": "日本",
+     "cc_en": "Japan",
+     "disp": "KDDI Research",
+     "disp_zh": "KDDI 研究所"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T136",
@@ -6579,7 +10301,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Carl Collmann",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -6608,7 +10330,22 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T137",
@@ -6621,7 +10358,7 @@
     "Mugen Peng"
    ],
    "first_author": "Dong Ruan",
-   "first_affiliation": "",
+   "first_affiliation": "Beijing University of Posts and Telecommunications",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -6652,7 +10389,34 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Beijing University of Posts and Telecommunications",
+     "zh": "北京邮电大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing University of Posts and Telecommunications",
+     "disp_zh": "北京邮电大学"
+    },
+    {
+     "name": "State Key Laboratory of Networking and Switching Technology",
+     "zh": "网络与交换技术国家重点实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "State Key Laboratory of Networking and Switching Technology",
+     "disp_zh": "网络与交换技术国家重点实验室"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T138",
@@ -6666,7 +10430,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Muhammad Qurratulain Khan",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -6697,7 +10461,22 @@
     "TTD",
     "Near-Field Wideband Beamforming",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T139",
@@ -6713,7 +10492,7 @@
     "Shu Sun"
    ],
    "first_author": "Yeyue Cai",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -6746,7 +10525,22 @@
     "Rainbow Beams & Frequency-Direction Mapping",
     "TTD",
     "Joint Phase-Time & Delay-Phase Precoding"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T140",
@@ -6763,7 +10557,7 @@
     "Yuanwei Liu"
    ],
    "first_author": "Cong Yu",
-   "first_affiliation": "",
+   "first_affiliation": "Beijing Jiaotong University",
    "venue": "IEEE Transactions on Communications",
    "venue_short": "IEEE TCOM",
    "venue_type": "journal",
@@ -6792,7 +10586,58 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Beijing Jiaotong University",
+     "zh": "北京交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Beijing Jiaotong University",
+     "disp_zh": "北京交通大学"
+    },
+    {
+     "name": "University of Hong Kong",
+     "zh": "香港大学",
+     "cc": "HK",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国香港",
+     "cc_en": "Hong Kong",
+     "disp": "University of Hong Kong",
+     "disp_zh": "香港大学"
+    },
+    {
+     "name": "Zhengzhou University",
+     "zh": "郑州大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Zhengzhou University",
+     "disp_zh": "郑州大学"
+    },
+    {
+     "name": "China Academy of Information and Communications Technology",
+     "zh": "中国信息通信研究院",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "China Academy of Information and Communications Technology",
+     "disp_zh": "中国信息通信研究院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T141",
@@ -6807,7 +10652,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Muhammad Qurratulain Khan",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "IEEE Transactions on Wireless Communications",
    "venue_short": "IEEE TWC",
    "venue_type": "journal",
@@ -6836,7 +10681,22 @@
    "zotero_collections": [
     "TTD",
     "Beam Squint & Split Mitigation"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T142",
@@ -6851,7 +10711,7 @@
     "Nguyen Cong Luong"
    ],
    "first_author": "Do Ngoc Tuan",
-   "first_affiliation": "",
+   "first_affiliation": "Phenikaa University",
    "venue": "IEEE Communications Letters",
    "venue_short": "IEEE CL",
    "venue_type": "journal",
@@ -6880,7 +10740,22 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Phenikaa University",
+     "zh": "菲尼卡大学",
+     "cc": "VN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "越南",
+     "cc_en": "Vietnam",
+     "disp": "Phenikaa University",
+     "disp_zh": "菲尼卡大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T143",
@@ -6897,7 +10772,7 @@
     "Wonjae Shin"
    ],
    "first_author": "Juha Park",
-   "first_affiliation": "",
+   "first_affiliation": "Korea University",
    "venue": "IEEE Communications Magazine",
    "venue_short": "IEEE Commun. Mag.",
    "venue_type": "journal",
@@ -6926,7 +10801,58 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Korea University",
+     "zh": "高丽大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Korea University",
+     "disp_zh": "高丽大学"
+    },
+    {
+     "name": "Pohang University of Science and Technology",
+     "zh": "浦项工科大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Pohang University of Science and Technology",
+     "disp_zh": "浦项工科大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "Princeton University",
+     "zh": "普林斯顿大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Princeton University",
+     "disp_zh": "普林斯顿大学"
+    }
+   ],
+   "affil_source": "PDF 首页脚注"
   },
   {
    "id": "T144",
@@ -6939,7 +10865,7 @@
     "Meixia Tao"
    ],
    "first_author": "Yeyue Cai",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "IEEE Wireless Communications Letters",
    "venue_short": "IEEE WCL",
    "venue_type": "journal",
@@ -6968,7 +10894,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T145",
@@ -6982,7 +10923,7 @@
     "Byonghyo Shim"
    ],
    "first_author": "Sangmok Shin",
-   "first_affiliation": "",
+   "first_affiliation": "Seoul National University",
    "venue": "IEEE Transactions on Signal Processing",
    "venue_short": "IEEE TSP",
    "venue_type": "journal",
@@ -7010,7 +10951,46 @@
    "notes": "",
    "zotero_collections": [
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Seoul National University",
+     "zh": "首尔国立大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Seoul National University",
+     "disp_zh": "首尔国立大学"
+    },
+    {
+     "name": "Massachusetts Institute of Technology",
+     "zh": "麻省理工学院",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Massachusetts Institute of Technology",
+     "disp_zh": "麻省理工学院"
+    },
+    {
+     "name": "Singapore University of Technology and Design",
+     "zh": "新加坡科技设计大学",
+     "cc": "SG",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "新加坡",
+     "cc_en": "Singapore",
+     "disp": "Singapore University of Technology and Design",
+     "disp_zh": "新加坡科技设计大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T146",
@@ -7024,7 +11004,7 @@
     "Shoudong Lu"
    ],
    "first_author": "Mingjun Lu",
-   "first_affiliation": "",
+   "first_affiliation": "Asian Institute of Technology",
    "venue": "IEEE Internet of Things Journal",
    "venue_short": "IEEE IoT-J",
    "venue_type": "journal",
@@ -7052,7 +11032,46 @@
    "notes": "",
    "zotero_collections": [
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Asian Institute of Technology",
+     "zh": "亚洲理工学院",
+     "cc": "TH",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "泰国",
+     "cc_en": "Thailand",
+     "disp": "Asian Institute of Technology",
+     "disp_zh": "亚洲理工学院"
+    },
+    {
+     "name": "Guangxi University of Foreign Languages",
+     "zh": "广西外国语学院",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Guangxi University of Foreign Languages",
+     "disp_zh": "广西外国语学院"
+    },
+    {
+     "name": "Guangxi University of Finance and Economics",
+     "zh": "广西财经学院",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Guangxi University of Finance and Economics",
+     "disp_zh": "广西财经学院"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T147",
@@ -7066,7 +11085,7 @@
     "Manjesh Kumar Hanawal"
    ],
    "first_author": "Damir Salakhov",
-   "first_affiliation": "",
+   "first_affiliation": "Innopolis University",
    "venue": "IEEE Open Journal of the Communications Society",
    "venue_short": "IEEE OJ-COMS",
    "venue_type": "journal",
@@ -7095,7 +11114,46 @@
    "zotero_collections": [
     "TTD",
     "Near-Field Wideband Beamforming"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Innopolis University",
+     "zh": "因诺波利斯大学",
+     "cc": "RU",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "俄罗斯",
+     "cc_en": "Russia",
+     "disp": "Innopolis University",
+     "disp_zh": "因诺波利斯大学"
+    },
+    {
+     "name": "Skolkovo Institute of Science and Technology",
+     "zh": "斯科尔科沃科学技术学院",
+     "cc": "RU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "俄罗斯",
+     "cc_en": "Russia",
+     "disp": "Skolkovo Institute of Science and Technology",
+     "disp_zh": "斯科尔科沃科学技术学院"
+    },
+    {
+     "name": "Indian Institute of Technology Bombay",
+     "zh": "印度理工学院孟买分校",
+     "cc": "IN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "印度",
+     "cc_en": "India",
+     "disp": "Indian Institute of Technology Bombay",
+     "disp_zh": "印度理工学院孟买分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T148",
@@ -7108,7 +11166,7 @@
     "Kyoungtae Park"
    ],
    "first_author": "Kitae Kang",
-   "first_affiliation": "",
+   "first_affiliation": "Sejong University",
    "venue": "IEEE Access",
    "venue_short": "IEEE Access",
    "venue_type": "journal",
@@ -7137,7 +11195,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Sejong University",
+     "zh": "世宗大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Sejong University",
+     "disp_zh": "世宗大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T149",
@@ -7149,7 +11222,7 @@
     "Imon Mondal"
    ],
    "first_author": "Mohmad Aasif Bhat",
-   "first_affiliation": "",
+   "first_affiliation": "Indian Institute of Technology Kanpur",
    "venue": "IEEE Journal of Solid-State Circuits",
    "venue_short": "IEEE JSSC",
    "venue_type": "journal",
@@ -7192,7 +11265,22 @@
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Indian Institute of Technology Kanpur",
+     "zh": "印度理工学院坎普尔分校",
+     "cc": "IN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "印度",
+     "cc_en": "India",
+     "disp": "Indian Institute of Technology Kanpur",
+     "disp_zh": "印度理工学院坎普尔分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T150",
@@ -7204,7 +11292,7 @@
     "Dixian Zhao"
    ],
    "first_author": "Peigen Yu",
-   "first_affiliation": "",
+   "first_affiliation": "Southeast University",
    "venue": "IEEE Transactions on Circuits and Systems I: Regular Papers",
    "venue_short": "IEEE TCAS-I",
    "venue_type": "journal",
@@ -7243,7 +11331,22 @@
    "zotero_collections": [
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T151",
@@ -7257,7 +11360,7 @@
     "Meixia Tao"
    ],
    "first_author": "Qiushi Liang",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "2026 IEEE Wireless Communications and Networking Conference (WCNC)",
    "venue_short": "IEEE WCNC",
    "venue_type": "conference",
@@ -7286,7 +11389,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T152",
@@ -7300,7 +11418,7 @@
     "Thomas L. Marzetta"
    ],
    "first_author": "Tyler Ikehara",
-   "first_affiliation": "",
+   "first_affiliation": "New York University",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -7329,7 +11447,46 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "New York University",
+     "zh": "纽约大学",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "New York University",
+     "disp_zh": "纽约大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    },
+    {
+     "name": "University of Maryland, College Park",
+     "zh": "马里兰大学帕克分校",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of Maryland, College Park",
+     "disp_zh": "马里兰大学帕克分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T153",
@@ -7343,7 +11500,7 @@
     "Gerhard Fettweis"
    ],
    "first_author": "Bitan Banerjee",
-   "first_affiliation": "",
+   "first_affiliation": "Technische Universität Dresden",
    "venue": "npj Wireless Technology",
    "venue_short": "npj Wireless Technol.",
    "venue_type": "journal",
@@ -7372,7 +11529,34 @@
    "zotero_collections": [
     "Near-Field Wideband Beamforming",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Technische Universität Dresden",
+     "zh": "德累斯顿工业大学",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Technische Universität Dresden",
+     "disp_zh": "德累斯顿工业大学"
+    },
+    {
+     "name": "Barkhausen Institut",
+     "zh": "巴克豪森研究所",
+     "cc": "DE",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "德国",
+     "cc_en": "Germany",
+     "disp": "Barkhausen Institut",
+     "disp_zh": "巴克豪森研究所"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T154",
@@ -7387,7 +11571,7 @@
     "Dixian Zhao"
    ],
    "first_author": "Shan Jiang",
-   "first_affiliation": "",
+   "first_affiliation": "Purple Mountain Laboratories",
    "venue": "Science China Information Sciences",
    "venue_short": "Sci. China Inf. Sci.",
    "venue_type": "journal",
@@ -7434,7 +11618,34 @@
     "TDD Hardware",
     "Beam Squint & Split Mitigation",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Purple Mountain Laboratories",
+     "zh": "紫金山实验室",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Purple Mountain Laboratories",
+     "disp_zh": "紫金山实验室"
+    },
+    {
+     "name": "Southeast University",
+     "zh": "东南大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Southeast University",
+     "disp_zh": "东南大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T155",
@@ -7446,7 +11657,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Ibrahim Pehlivan",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -7475,7 +11686,22 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": "arXiv 元数据 + 课题组"
   },
   {
    "id": "T156",
@@ -7488,7 +11714,7 @@
     "Esa Ollila"
    ],
    "first_author": "Lei Wang",
-   "first_affiliation": "",
+   "first_affiliation": "Aalto University",
    "venue": "ICASSP 2026 - 2026 IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)",
    "venue_short": "IEEE ICASSP",
    "venue_type": "conference",
@@ -7517,7 +11743,22 @@
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Aalto University",
+     "zh": "阿尔托大学",
+     "cc": "FI",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "芬兰",
+     "cc_en": "Finland",
+     "disp": "Aalto University",
+     "disp_zh": "阿尔托大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T157",
@@ -7538,7 +11779,7 @@
     "Jian Pang"
    ],
    "first_author": "Qingbin Li",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "2026 IEEE MTT-S Radio Frequency Technology and Techniques Symposium (IMS RFTT)",
    "venue_short": "IEEE IMS-RFTT",
    "venue_type": "conference",
@@ -7589,7 +11830,34 @@
     "TDD Hardware",
     "TTD Circuits, Chips & Delay Elements",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 10,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    },
+    {
+     "name": "Hebei Semiconductor Research Institute",
+     "zh": "河北半导体研究所",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Hebei Semiconductor Research Institute",
+     "disp_zh": "河北半导体研究所"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T158",
@@ -7602,7 +11870,7 @@
     "Wonjae Shin"
    ],
    "first_author": "Juha Park",
-   "first_affiliation": "",
+   "first_affiliation": "Korea University",
    "venue": "IEEE Transactions on Vehicular Technology",
    "venue_short": "IEEE TVT",
    "venue_type": "journal",
@@ -7631,7 +11899,34 @@
    "zotero_collections": [
     "TTD",
     "Rainbow Beams & Frequency-Direction Mapping"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Korea University",
+     "zh": "高丽大学",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "韩国",
+     "cc_en": "Korea",
+     "disp": "Korea University",
+     "disp_zh": "高丽大学"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T159",
@@ -7643,7 +11938,7 @@
     "Yasaman Ghasempour"
    ],
    "first_author": "Vahid Yazdnian",
-   "first_affiliation": "",
+   "first_affiliation": "Princeton University",
    "venue": "npj Wireless Technology",
    "venue_short": "npj Wireless Technol.",
    "venue_type": "journal",
@@ -7672,7 +11967,22 @@
    "zotero_collections": [
     "ISAC, Sensing & Localization",
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Princeton University",
+     "zh": "普林斯顿大学",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "Princeton University",
+     "disp_zh": "普林斯顿大学"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T160",
@@ -7684,7 +11994,7 @@
     "Danijela Cabric"
    ],
    "first_author": "Ibrahim Pehlivan",
-   "first_affiliation": "",
+   "first_affiliation": "University of California, Los Angeles",
    "venue": "2026 29th International Workshop on Smart Antennas (WSA)",
    "venue_short": "2026 29th International Wo…",
    "venue_type": "conference",
@@ -7712,7 +12022,22 @@
    "notes": "",
    "zotero_collections": [
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "University of California, Los Angeles",
+     "zh": "加州大学洛杉矶分校",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "cc_zh": "美国",
+     "cc_en": "USA",
+     "disp": "University of California, Los Angeles",
+     "disp_zh": "加州大学洛杉矶分校"
+    }
+   ],
+   "affil_source": ""
   },
   {
    "id": "T161",
@@ -7725,7 +12050,7 @@
     "Meixia Tao"
    ],
    "first_author": "Ming Gao",
-   "first_affiliation": "",
+   "first_affiliation": "Shanghai Jiao Tong University",
    "venue": "arXiv",
    "venue_short": "arXiv",
    "venue_type": "preprint",
@@ -7753,7 +12078,22 @@
    "notes": "",
    "zotero_collections": [
     "TTD"
-   ]
+   ],
+   "affiliations": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "zh": "上海交通大学",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "cc_zh": "中国",
+     "cc_en": "China",
+     "disp": "Shanghai Jiao Tong University",
+     "disp_zh": "上海交通大学"
+    }
+   ],
+   "affil_source": ""
   }
  ]
 }

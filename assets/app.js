@@ -51,10 +51,13 @@
       c_year: "年份",
       c_title: "题名",
       c_author: "首作者",
+      c_affil: "单位",
       c_venue: "出处",
       c_pt: "相时结构",
       c_impl: "实现方式",
       c_band: "频段",
+      lbl_affil: "单位",
+      affil_more: "等 {n} 个单位",
       tbd: "待核",
       cite: "<strong>引用</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).",
       meta: "数据 CC BY 4.0 · 站点代码 MIT · 标 † 的指标取自论文题名，待与全文核对；“—” 表示原文未披露或尚未核校。"
@@ -96,10 +99,13 @@
       c_year: "Year",
       c_title: "Title",
       c_author: "First author",
+      c_affil: "Affiliation",
       c_venue: "Venue",
       c_pt: "Structure",
       c_impl: "Implementation",
       c_band: "Band",
+      lbl_affil: "Affiliation",
+      affil_more: "+{n} more",
       tbd: "to verify",
       cite: "<strong>Cite</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).",
       meta: "Data CC BY 4.0 · site code MIT · metrics marked † are quoted from titles and await full-text checks; “—” means not disclosed by the source or not yet reviewed."
@@ -170,6 +176,47 @@
     var a = r.authors || [];
     if (!a.length) return "—";
     return esc(a[0]) + (a.length > 2 ? " et al." : (a.length === 2 ? " &amp; " + esc(a[1]) : ""));
+  }
+
+  // 单位：中文界面优先用中文校名（data/institutions_zh.yml），缺译名时回退原名。
+  var AFF_LIMIT = 2;
+  function affName(a) {
+    if (LANG === "zh") return a.disp_zh || a.zh || a.disp || a.name;
+    return a.disp || a.name;
+  }
+  // 表格里只放首单位，多单位补计数——列宽有限，全名单交给卡片与 tooltip。
+  function affilCell(r) {
+    var list = r.affiliations || [];
+    if (!list.length) return "—";
+    var a = list[0];
+    var cc = LANG === "zh" ? a.cc_zh : a.cc_en;
+    var s = esc(affName(a)) + (cc ? '<span class="cc">' + esc(cc) + "</span>" : "");
+    if (list.length > 1) {
+      s += '<span class="more">' + esc(T("affil_more").replace("{n}", list.length)) + "</span>";
+    }
+    return s;
+  }
+
+  function affilHTML(r) {
+    var list = r.affiliations || [];
+    if (!list.length) return "";
+    var shown = list.slice(0, AFF_LIMIT).map(function (a) {
+      var cc = LANG === "zh" ? a.cc_zh : a.cc_en;
+      return esc(affName(a)) + (cc ? '<span class="cc">' + esc(cc) + "</span>" : "");
+    }).join('<span class="sep">·</span>');
+    var rest = list.length - AFF_LIMIT;
+    // 中文「等 N 个单位」的 N 是总数，英文的 "+N more" 是未列出的数量
+    var n = LANG === "zh" ? list.length : rest;
+    var sepBefore = LANG === "zh" ? "" : '<span class="sep">·</span>';
+    var more = rest > 0
+      ? sepBefore + '<span class="more">' + esc(T("affil_more").replace("{n}", n)) + "</span>"
+      : "";
+    var full = list.map(function (a) {
+      var cc = LANG === "zh" ? a.cc_zh : a.cc_en;
+      return affName(a) + (cc ? "（" + cc + "）" : "");
+    }).join("；");
+    return '<p class="affil" title="' + esc(full) + '"><span class="lbl">' +
+      esc(T("lbl_affil")) + "</span>" + shown + more + "</p>";
   }
 
   function hrefOf(r) {
@@ -295,8 +342,11 @@
     if (state.impl && (r.facets.delay_impl || []).indexOf(state.impl) < 0) return false;
     if (state.scope && r.scope !== state.scope) return false;
     if (state.q) {
+      var aff = (r.affiliations || []).map(function (a) {
+        return [a.name, a.zh || "", a.cc_zh || "", a.cc_en || ""].join(" ");
+      }).join(" ");
       var hay = [r.id, r.title, r.venue, r.venue_short, (r.authors || []).join(" "),
-        r.abstract_snip || "", r.doi || ""].join(" ").toLowerCase();
+        aff, r.abstract_snip || "", r.doi || ""].join(" ").toLowerCase();
       var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
       for (var i = 0; i < terms.length; i++) {
         if (hay.indexOf(terms[i]) < 0) return false;
@@ -344,6 +394,7 @@
       '</span><span class="year">' + esc(r.year || "—") + "</span></div>" +
       "<h3>" + esc(r.title) + "</h3>" +
       '<p class="by">' + authorStr(r) + "</p>" +
+      affilHTML(r) +
       '<p class="venue">' + esc(r.venue_short || "—") + "</p>" +
       (r.abstract_snip ? '<p class="snip">' + esc(r.abstract_snip) + "</p>" : "") +
       '<div class="tags">' + ptTag + band + tags + bgTag + "</div>" +
@@ -355,7 +406,8 @@
   function cols() {
     return [
       ["id", T("c_id"), "mono"], ["year", T("c_year"), "mono"], ["title", T("c_title"), ""],
-      ["first_author", T("c_author"), ""], ["venue_short", T("c_venue"), ""],
+      ["first_author", T("c_author"), ""], ["affil", T("c_affil"), ""],
+      ["venue_short", T("c_venue"), ""],
       ["pt", T("c_pt"), ""], ["impl", T("c_impl"), ""], ["band", T("c_band"), ""]
     ];
   }
@@ -372,6 +424,7 @@
         '<td class="mono">' + esc(r.year || "—") + "</td>" +
         "<td>" + esc(r.title) + "</td>" +
         "<td>" + authorStr(r) + "</td>" +
+        "<td>" + affilCell(r) + "</td>" +
         "<td>" + esc(r.venue_short || "—") + "</td>" +
         "<td>" + esc(label("pt_mode", r.facets.pt_mode)) + "</td>" +
         "<td>" + implStr(r) + "</td>" +

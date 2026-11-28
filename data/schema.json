@@ -48,6 +48,49 @@
    "type": "string",
    "description": "第一作者单位；未核校时留空"
   },
+  "affiliations": {
+   "type": "array",
+   "description": "作者单位列表，按作者顺序、首作者单位在前；name 为 OpenAlex 原名，zh 为中文名，disp/disp_zh 为去掉国别后缀的展示名",
+   "items": {
+    "type": "object",
+    "properties": {
+     "name": {
+      "type": "string"
+     },
+     "zh": {
+      "type": "string"
+     },
+     "disp": {
+      "type": "string"
+     },
+     "disp_zh": {
+      "type": "string"
+     },
+     "cc": {
+      "type": "string",
+      "description": "ISO 3166-1 alpha-2，取自 OpenAlex institution.country_code"
+     },
+     "cc_zh": {
+      "type": "string"
+     },
+     "cc_en": {
+      "type": "string"
+     },
+     "type": {
+      "type": "string",
+      "description": "OpenAlex institution.type：education / company / facility / government …"
+     },
+     "n": {
+      "type": "integer",
+      "description": "该机构出现的作者数"
+     },
+     "first": {
+      "type": "boolean",
+      "description": "是否出现在首作者名下"
+     }
+    }
+   }
+  },
   "venue": {
    "type": "string"
   },

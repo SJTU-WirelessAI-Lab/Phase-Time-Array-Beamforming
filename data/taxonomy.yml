@@ -98,6 +98,37 @@ band:
   multi:  {zh: 跨频段/通用, en: Multi-band / general}
   na:     {zh: 未限定, en: Unspecified}
 
+# 国家/地区（ISO 3166-1 alpha-2，取 OpenAlex 的 institution.country_code）。
+# 仅用于作者单位后面的括注；港澳台一律按“中国香港/中国澳门/中国台湾”书写。
+country:
+  CN: {zh: 中国, en: China}
+  HK: {zh: 中国香港, en: Hong Kong, China}
+  MO: {zh: 中国澳门, en: Macao, China}
+  TW: {zh: 中国台湾, en: Taiwan, China}
+  US: {zh: 美国, en: USA}
+  CA: {zh: 加拿大, en: Canada}
+  GB: {zh: 英国, en: UK}
+  DE: {zh: 德国, en: Germany}
+  FR: {zh: 法国, en: France}
+  IT: {zh: 意大利, en: Italy}
+  NL: {zh: 荷兰, en: Netherlands}
+  BE: {zh: 比利时, en: Belgium}
+  CH: {zh: 瑞士, en: Switzerland}
+  ES: {zh: 西班牙, en: Spain}
+  FI: {zh: 芬兰, en: Finland}
+  KR: {zh: 韩国, en: Korea}
+  JP: {zh: 日本, en: Japan}
+  SG: {zh: 新加坡, en: Singapore}
+  IN: {zh: 印度, en: India}
+  AU: {zh: 澳大利亚, en: Australia}
+  RU: {zh: 俄罗斯, en: Russia}
+  TR: {zh: 土耳其, en: Türkiye}
+  IL: {zh: 以色列, en: Israel}
+  IR: {zh: 伊朗, en: Iran}
+  SA: {zh: 沙特阿拉伯, en: Saudi Arabia}
+  TH: {zh: 泰国, en: Thailand}
+  VN: {zh: 越南, en: Vietnam}
+
 # 频段文字表述 → 频段类（用于摘要只写“毫米波/太赫兹”而未给数字的情形）
 band_keywords:
   subthz: ["sub-terahertz", "sub-thz", "sub thz", "0.1-0.3 thz"]

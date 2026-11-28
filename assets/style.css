@@ -259,6 +259,9 @@ h1 {
 
 .card:hover { border-color: var(--line-strong); }
 
+/* 卡片内部的段落间距一律交给 .card 的 flex gap，避免默认 margin 把行距撑开 */
+.card p { margin: 0; }
+
 .card .top { display: flex; justify-content: space-between; gap: 12px; }
 
 .id {
@@ -282,6 +285,38 @@ h1 {
 }
 
 .card .by { font-size: 12.5px; color: var(--ink-2); }
+
+/* 单位行：与作者行同层，用编号标签区分；机构多时只列前两个，其余折叠成计数。 */
+.card .affil {
+  font-size: 12.5px;
+  color: var(--ink-2);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.card .affil .lbl {
+  display: inline-block;
+  margin-right: 5px;
+  font-size: 10.5px;
+  letter-spacing: .04em;
+  color: var(--ink-3);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+  padding: 0 4px;
+  white-space: nowrap;
+}
+/* 国别括注：卡片与表格共用同一套写法 */
+.card .affil .cc, td .cc {
+  font-size: 11px;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+.card .affil .cc::before, td .cc::before { content: "（"; }
+.card .affil .cc::after, td .cc::after { content: "）"; }
+html[lang="en"] .card .affil .cc::before, html[lang="en"] td .cc::before { content: ", "; }
+html[lang="en"] .card .affil .cc::after, html[lang="en"] td .cc::after { content: ""; }
+.card .affil .sep { color: var(--ink-3); margin: 0 6px; }
+.card .affil .more, td .more { color: var(--ink-3); font-size: 11.5px; white-space: nowrap; }
+td .more { margin-left: 4px; }
 
 .card .venue {
   font-size: 12px;

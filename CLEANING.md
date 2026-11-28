@@ -120,7 +120,7 @@
 | 题名／作者／年份 | 161 | 0 | 元数据完整，`parsedDate` 覆盖率 99%；MCP 显示层曾有的 29 处 `n.d.` 系显示丢失，实际仅 1 条真实缺日期 |
 | DOI | 157 | 4 | 4 条为早期会议与中文刊，需手工补 |
 | 出处 | 158 | 3 | 同上，Zotero 中 `publicationTitle` 为空 |
-| 第一作者单位 | 0 | **161** | 全部待补，需从论文首页作者块逐条核对 |
+| 第一作者单位 | 161 | 0 | 148 条取自 OpenAlex（按 DOI 精确匹配，题名与条目一致率 100%），13 条无 DOI 或 OpenAlex 无机构者按首页/期刊页人工补录，见第九节 |
 | 延时实现方式（器件层） | 26/26 | 0 | 已逐条读题名与摘要核定；T071、T154 另查正文补录，见第五节 |
 | 器件层指标 | 17/32 | 15 | 其中 9 条有延时数值；标 **†** 者为题名或摘要原文，未与正文逐项核对 |
 | 频段 | 109 | 52 | 摘要仅作“毫米波／太赫兹”定性表述时按键词归一；两处皆无则记 `na` |
@@ -151,7 +151,30 @@
   也支持 `?lang=zh` / `?lang=en` 直接指定，首次访问按浏览器语言判定。切换时保留当前筛选与视图（卡片／表格）。
 - **图**：`plot_figs.py` 出中英两套（`fig-*.png` 与 `fig-*-en.png`），英文版用 DejaVu Sans，不依赖 CJK 字体。
 
-## 九、复核入口
+## 九、作者单位
+
+单位不来自 Zotero（该字段为空），也不来自 Crossref（IEEE 会议论文普遍不登记）。做法如下：
+
+1. **主源 OpenAlex**：`tools/fetch_affiliations.py` 按 DOI 批量查询 `works` 端点，一次 40 条，
+   取出每条作者序列的 `institutions`（含 `display_name`、`country_code`、`type`）与
+   `raw_affiliation_strings`，结果缓存到 `data/affiliations.json`。构建时不联网。
+   - 157 条有 DOI，其中 154 条在 OpenAlex 命中，148 条解析出机构。
+   - 命中率不足时按题名检索兜底（阈值 0.92），5 条由此补齐。
+   - 同一批次内逐条比对 OpenAlex 题名与本库题名，非全等者均人工看过，故不存在张冠李戴。
+2. **人工补录 `data/affiliations_manual.yml`**：13 条。包括 8 条 arXiv 预印本（OpenAlex 常无机构）、
+   2 条中文刊（《遥测遥控》《电子与信息学报》）、1 条 ADI 技术文章、2 条只把单位写进脚注的会议论文
+   （Samsung Research America）。每条注明依据（PDF 首页／Crossref／期刊页面）。
+3. **中文校名 `data/institutions_zh.yml`**：141 家机构全部给出中文名，另设 `alias` 归并同一机构的
+   不同写法（如 Embry-Riddle 两个校区、University of Tampere 与 Tampere University）。中文界面用中文名，
+   英文界面用原名；查不到的机构回退原名，不臆造译名。
+4. **排序与截断**：首作者所在单位在前，同组内教学机构优先于实验室与企业；卡片列前 2 家，
+   余者折叠为「等 N 个单位」，鼠标悬停显示全名单。机构名自带的国别后缀（`Samsung (South Korea)`）
+   在显示时剥掉，国别统一由 `taxonomy.yml` 的 `country` 表给出，避免「（美国）（美国）」。
+5. 港澳台机构一律写「中国香港／中国澳门／中国台湾」。
+
+覆盖率：161/161。`data/review.csv` 的 `affiliation` 待补项已清零。
+
+## 十、复核入口
 
 - `data/review.csv`：逐条列出缺失字段与待确认的推断，按 `missing` / `inferred` 两列筛选即可得到工作队列。
 - `data/merges.csv`：已合并的每一组及其判据；末尾以 `PROBABLE?` 开头的是未合并的候选对。

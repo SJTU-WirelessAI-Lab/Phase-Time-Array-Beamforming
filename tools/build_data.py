@@ -111,6 +111,113 @@ def load_overrides():
         return yaml.safe_load(fh) or {}
 
 
+def load_affiliations():
+    """OpenAlex 缓存 + 人工核定 + 中文校名。
+
+    三者分开存放：缓存（data/affiliations.json）随抓取整体重写，人工补录
+    （data/affiliations_manual.yml）与中文校名（data/institutions_zh.yml）是长期资产，
+    重抓不会覆盖。
+    """
+    cache = {}
+    p = os.path.join(ROOT, "data", "affiliations.json")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as fh:
+            cache = json.load(fh)
+    manual, zhmap, alias = {}, {}, {}
+    p = os.path.join(ROOT, "data", "affiliations_manual.yml")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as fh:
+            manual = yaml.safe_load(fh) or {}
+    p = os.path.join(ROOT, "data", "institutions_zh.yml")
+    if os.path.exists(p):
+        with open(p, encoding="utf-8") as fh:
+            doc = yaml.safe_load(fh) or {}
+        zhmap = doc.get("names") or {}
+        alias = doc.get("alias") or {}
+    return cache, manual, zhmap, alias
+
+
+def norm_doi(v):
+    if not v:
+        return ""
+    v = re.sub(r"^https?://(dx\.)?doi\.org/", "", str(v).strip(), flags=re.I)
+    return re.sub(r"^doi:", "", v, flags=re.I).lower()
+
+
+
+# OpenAlex 的部分机构名自带国别后缀（如 "Samsung (South Korea)"、"Phase Sensitive
+# Innovations (United States)"）。国别另有 cc 字段负责显示，故展示名去掉这层后缀，
+# 免得卡片上出现「（美国）（美国）」；但 name 原样保留，避免把华为(中国)与华为(加拿大)
+# 之类的同名分支合并掉。
+CC_EN = (r"United States|USA|U\.S\.|China|Taiwan|Hong Kong|Macao|Canada|Japan|"
+         "South Korea|Korea|Germany|UK|United Kingdom|France|Italy|Netherlands|"
+         "Belgium|Spain|Finland|India|Australia|Russia|Turkey|Israel|Iran|"
+         "Saudi Arabia|Thailand|Vietnam|Singapore|Switzerland|Sweden")
+RE_CC_EN = re.compile(r"\s*\(\s*(?:%s)\s*\)\s*$" % CC_EN, re.I)
+CC_ZH = ("中国台湾|中国香港|中国澳门|中国|美国|日本|韩国|加拿大|德国|英国|法国|瑞士|"
+         "荷兰|比利时|西班牙|芬兰|印度|澳大利亚|俄罗斯|土耳其|以色列|伊朗|"
+         "沙特阿拉伯|泰国|越南|新加坡|意大利|瑞典")
+RE_CC_ZH = re.compile(r"\s*[（(]\s*(?:%s)\s*[)）]\s*$" % CC_ZH)
+
+
+def strip_country(name, zh=""):
+    en = RE_CC_EN.sub("", name or "").strip()
+    cn = RE_CC_ZH.sub("", zh or "").strip() if zh else ""
+    return en, cn
+
+
+def affiliations_for(rec, cache, manual, zhmap, alias, ccmap):
+    """给一条记录装配单位列表：人工核定优先，其次 OpenAlex，再次原始串。"""
+    rid = rec["id"]
+    m = manual.get(rid) or {}
+    src = "manual"
+    raw_insts = list(m.get("insts") or [])
+    if not raw_insts:
+        src = "openalex"
+        doi = norm_doi(rec.get("doi"))
+        works = (cache.get("works") or {})
+        w = works.get(doi) if doi else None
+        if not (w and w.get("insts")):
+            alt = (cache.get("by_record") or {}).get(rid)
+            if alt and alt.get("insts"):
+                w = alt
+        raw_insts = list((w or {}).get("insts") or [])
+
+    merged, order = {}, []
+    for i in raw_insts:
+        name = (i.get("name") or "").strip()
+        if not name:
+            continue
+        canon = alias.get(name, name)
+        if canon in merged:
+            merged[canon]["n"] += i.get("n") or 1
+            merged[canon]["first"] = merged[canon]["first"] or bool(i.get("first"))
+            continue
+        cc = (i.get("cc") or "").upper()
+        merged[canon] = {
+            "name": canon,
+            "zh": zhmap.get(canon, ""),
+            "cc": cc,
+            "type": i.get("type") or "",
+            "n": i.get("n") or 1,
+            "first": bool(i.get("first")),
+        }
+        order.append(canon)
+
+    out = [merged[c] for c in order]
+    # 排序：首作者所在单位在前；同组内教学机构先于实验室/企业，再按参与作者数。
+    out.sort(key=lambda x: (0 if x["first"] else 1, 0 if x["type"] == "education" else 1, -x["n"]))
+    for x in out:
+        c = ccmap.get(x["cc"]) or {}
+        x["cc_zh"] = c.get("zh", "")
+        x["cc_en"] = c.get("en", "")
+        x["disp"], x["disp_zh"] = strip_country(x["name"], x["zh"])
+        if not x["disp_zh"]:
+            x["disp_zh"] = zhmap.get(x["disp"], "")
+
+    return out, (m.get("source") or "")
+
+
 def clean_text(s):
     if not s:
         return ""
@@ -361,6 +468,7 @@ def content_differs(a, b):
 def build(args):
     tax = load_taxonomy()
     ovr = load_overrides()
+    aff_cache, aff_manual, aff_zh, aff_alias = load_affiliations()
     with open(RAW, encoding="utf-8") as fh:
         payload = json.load(fh)
     raw_items = payload["items"]
@@ -576,6 +684,14 @@ def build(args):
         elif o.get("facets") or o.get("metrics"):
             rec["verified"] = "meta"
 
+        affs, aff_src = affiliations_for(rec, aff_cache, aff_manual, aff_zh, aff_alias,
+                                         tax.get("country") or {})
+        rec["affiliations"] = affs
+        rec["affil_source"] = aff_src if affs else ""
+        if affs and not rec["first_affiliation"]:
+            first = affs[0]
+            rec["first_affiliation"] = first["name"]
+
         missing, inferred = [], []
         if not rec["year"]:
             missing.append("year")
@@ -592,7 +708,7 @@ def build(args):
         if (not rec["facets"]["delay_impl"] and rec["scope"] == "core"
                 and "device" in rec["facets"]["layer"]):
             inferred.append("delay_impl?")
-        if not rec["first_affiliation"]:
+        if not affs:
             missing.append("affiliation")
         review_rows.append([rid, r["zotero_key"], rec["venue_short"], rec["year"] or "",
                             ";".join(missing), ";".join(inferred), rec["title"][:80]])
@@ -643,7 +759,8 @@ def build(args):
             "unit_note": "「—」表示原文未披露或尚未核校，不做推算。",
         },
         "taxonomy": {k: v for k, v in tax.items()
-                     if k in ("layer", "function", "pt_mode", "delay_impl", "band", "scope")},
+                     if k in ("layer", "function", "pt_mode", "delay_impl", "band",
+                              "scope", "country")},
         "stats": stats,
         "records": final,
     }

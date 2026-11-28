@@ -1,162 +1,162 @@
 ﻿id,zotero_key,venue_short,year,missing,inferred,title
-T001,2N6W4TWI,EMERGING 2016,2016,doi;affiliation,,Photonic True Time-Delay Beam Steering for Radars
-T002,2IAFMLPT,Proc. IEEE,2016,affiliation,band?,True Time Delay in Phased Arrays
-T003,62TNZDU2,IEEE TAP,2017,affiliation,band?,"Optically Upconverted, Spatially Coherent Phased-Array-Antenna Feed Networks for"
-T004,W8EWGRP6,IEEE Symp. VLSI Circuits,2018,affiliation,pt_mode?,A 10-Bit 20–40 GS/S ADC with 37 dB SNDR at 40 GHz Input Using First Order Sampli
-T005,RGM993PB,IEEE RFIC,2018,affiliation,,A True Time Delay-based SiGe Bi-directional T/R Chipset for Large-Scale Wideband
-T006,6U2WF2RS,IEEE Commun. Mag.,2018,affiliation,pt_mode?,Spatial-Wideband Effect in Massive MIMO with Application in mmWave Systems
-T007,5ZYWX5M7,IEEE JSSC,2019,affiliation,,A 1-GHz 16-Element Four-Beam True-Time-Delay Digital Beamformer
-T008,3VVXLCI9,IEEE JSSC,2019,affiliation,,A 28-GHz CMOS Phased-Array Transceiver Based on LO Phase-Shifting Architecture W
-T009,CU45R7JS,IEEE TCAS-I,2019,affiliation,band?,An Integrated Discrete-Time Delay-Compensating Technique for Large-Array Beamfor
-T010,I9U5QGPC,Asilomar,2019,affiliation,,Wideband Millimeter-Wave Beam Training with True-Time-Delay Array Architecture
-T011,TR4GDW36,IEEE GLOBECOM,2019,affiliation,,Delay-Phase Precoding for THz Massive MIMO with Beam Split
-T012,NUC3TSLB,—,2020,doi;venue;affiliation,,Fast Beam Alignment through Simultaneous Beam Steering and Power Spectrum Estima
-T013,HL57MZVR,IEEE ISSCC,2020,affiliation,,4.1 A 39GHz-Band CMOS 16-Channel Phased-Array Transceiver IC with a Companion Du
-T014,RA7VMW5G,EuCAP,2020,affiliation,,Holographic-Based mmW-Wideband Bidirectional Frequency Scanning Leaky Wave Anten
-T015,XAB5I6KN,IEEE SPAWC,2020,affiliation,,Design of Millimeter-Wave Single-Shot Beam Training for True-Time-Delay Array
-T016,9DCWE3FB,IEEE WCNC,2020,affiliation,pt_mode?,Frequency-Selective Analog Beam Probing for Millimeter Wave Communication System
-T017,T9TP3J64,IEEE WCL,2020,affiliation,,THzPrism : Frequency-Based Beam Spreading for Terahertz Communication Systems
-T018,7QGYNQVH,arXiv,2020,affiliation,,True-Time-Delay Arrays for Fast Beam Training in Wideband Millimeter-Wave System
-T019,YQR9HN9Z,IEEE JSAC,2020,affiliation,pt_mode?,A Dynamic Array-of-Subarrays Architecture and Hybrid Precoding Algorithms for Te
-T020,6RT94ZXQ,ACM SenSys,2020,affiliation,band?,LeakyTrack: non-coherent single-antenna nodal and environmental mobility trackin
-T021,ZES75U7M,IEEE TMTT,2020,affiliation,,A Compact 3–30-GHz 68.5-ps CMOS True-Time Delay for Wideband Phased Array System
-T022,K6IYXXDZ,IEEE TWC,2021,affiliation,pt_mode?,Hybrid precoding for wideband millimeter wave MIMO systems in the presence of be
-T023,IZ7HJDN2,IEEE TCAS-I,2021,affiliation,,Fast Beam Training With True-Time-Delay Arrays in Wideband Millimeter-Wave Syste
-T024,LRKBZ5SB,IEEE JSSC,2021,affiliation,,A Full-Duplex Receiver With True-Time-Delay Cancelers Based on Switched-Capacito
-T025,XABI8J5C,IEEE JSAC,2021,affiliation,,Channel Estimation and Hybrid Combining for Wideband Terahertz Massive MIMO Syst
-T026,T4DADLYS,IEEE ICC,2021,affiliation,pt_mode?,End-to-end 140 GHz Wireless Link Demonstration with Fully-Digital Beamformed Sys
-T027,R5S9U3XY,IEEE ICC,2021,affiliation,pt_mode?,Propagation Measurements and Path Loss Models for sub-THz in Urban Microcells
-T028,BVEF6KVS,IEEE JSAC,2021,affiliation,,SS-OFDMA: Spatial-Spread Orthogonal Frequency Division Multiple Access for Terah
-T029,X5NF7TW7,IEEE JSAC,2021,affiliation,,Wideband Beam Tracking in THz Massive MIMO Systems
-T030,9UPA2QRW,IEEE JSAC,2021,affiliation,,Wideband Beamforming for Hybrid Massive MIMO Terahertz Communications
-T031,L5HJJFTA,2021 IEEE Workshop on Sign…,2021,affiliation,band?,Compressive Estimation of Wideband mmW Channel using Analog True-Time-Delay Arra
-T032,BTJT9TUI,IEEE Commun. Mag.,2021,affiliation,pt_mode?,Terahertz Wireless Communications for 2030 and Beyond: A Cutting-Edge Frontier
-T033,GL5YCXLI,arXiv,2021,affiliation,,Beam Squint in Ultra-wideband mmWave Systems: RF Lens Array vs. Phase-Shifter-Ba
-T034,RWUNQCV3,IEEE CL,2021,affiliation,pt_mode?,Millimeter Wave and Terahertz Urban Microcell Propagation Measurements and Model
-T035,MG49YZU7,IEEE JSSC,2021,affiliation,,THz Prism: One-Shot Simultaneous Localization of Multiple Wireless Nodes With Le
-T036,KHB8XD6Z,IEEE TSP,2022,affiliation,,A Fast DVM Algorithm for Wideband Time-Delay Multi-Beam Beamformers
-T037,8XALMZSA,IEEE Access,2022,affiliation,,Extending Uplink Coverage of mmWave and Terahertz Systems Through Joint Phase-Ti
-T038,4HEA7BKL,IEEE Access,2022,affiliation,,Joint Phase-Time Arrays: A Paradigm for Frequency-Dependent Analog Beamforming i
-T039,HY8VF5HF,IEEE Access,2022,affiliation,,Photonic Beamforming for 5G and Beyond: A Review of True Time Delay Devices Enab
-T040,JR4UU2T8,IEEE CAS Mag.,2022,affiliation,,Wideband Beamforming With Rainbow Beam Training Using Reconfigurable True-Time-D
-T041,VHBI3AY8,IEEE TTHz,2022,affiliation,,Terahertz Communications: Challenges in the Next Decade
-T042,59F26GN2,IEEE ICC,2022,affiliation,,Joint Delay and Phase Precoding Under True-Time Delay Constraints for THz Massiv
-T043,4YU4N2W5,IEEE JSAC,2022,affiliation,,Rainbow-Link: Beam-Alignment-Free and Grant-Free mmW Multiple Access Using True-
-T044,TXEVHFF5,IEEE TWC,2022,affiliation,,Delay-Phase Precoding for Wideband THz Massive MIMO
-T045,KPKUZWZM,IEEE TCAS-II,2022,affiliation,,A Switching-Less True-Time-Delay-Based Beam Probing Approach for Ultra-Low Laten
-T046,NLX5PGRE,IEEE JSAC,2022,affiliation,,Energy-Efficient Dynamic-Subarray With Fixed True-Time-Delay Design for Terahert
-T047,9MJDUG5W,IEEE JSSC,2022,affiliation,,A Commutated-LC RF Broadband Delay Circuit
-T048,3UKE33JC,IEEE JSSC,2022,affiliation,,Multi-Mode Spatial Signal Processor With Rainbow-Like Fast Beam Training and Wid
-T049,WCB58VGD,IEEE CAMA,2022,affiliation,band?,A Simple Ultra-Wideband Transmit-Array With True Time Delay Lines
-T050,GX96PRK7,arXiv,2022,affiliation,,True-Time Delay-Based Hybrid Precoding Under Time Delay Constraints in Wideband 
-T051,P8DDBWPU,IEEE TBC,2023,affiliation,,3-D Hybrid Beamforming for Terahertz Broadband Communication System With Beam Sq
-T052,AUNDTCY6,IEEE WCL,2023,affiliation,,Deep Learning of Near Field Beam Focusing in Terahertz Wideband Massive MIMO Sys
-T053,GAB4URFT,IEEE TCOM,2023,affiliation,,Integrated Sensing and Communications With Joint Beam-Squint and Beam-Split for 
-T054,JSDZETMC,IEEE INFOCOM,2023,affiliation,,mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Ne
-T055,CE5Z37LM,—,2023,doi;venue;affiliation,,A Quantitative Analysis of the Power Advantage of Hybrid Beamforming for Multi-B
-T056,CYCAE3WG,IEEE ICASSP,2023,affiliation,,Joint Millimeter-Wave AoD and AoA Estimation Using one OFDM Symbol and Frequency
-T057,NU3UA9XA,IEEE TWC,2023,affiliation,pt_mode?;band?,Near-Field Rainbow: Wideband Beam Training for XL-MIMO
-T058,H3B7HD2L,IEEE JSSC,2023,affiliation,,A Reconfigurable Phase-Time Array Transmitter Achieving Keyless Secured Transmis
-T059,QCXHG6NG,IEEE JSSC,2023,affiliation,,A 0.2–2 GHz Time-Interleaved Multistage Switched-Capacitor Delay Element Achievi
-T060,2BSCJE3D,ACP/POEM,2023,affiliation,,Optical True Time Delay Compensation Network-Based Beam Tracking for THz Massive
-T061,898VIVAI,IEEE GLOBECOM,2023,affiliation,,Delay-Phase Precoding to Alleviate Beam Defocus Effect for Circular Arrays
-T062,UZUPWP7Z,IEEE GLOBECOM,2023,affiliation,,Structured Two-Stage True-Time-Delay Array Codebook Design for Multi-User Wideba
-T063,56NCM8DK,IEEE TWC,2024,affiliation,band?,Deep Learning Based Near-Field User Localization with Beam Squint in Wideband XL
-T064,RV5IRWNK,IEEE TCAS-II,2024,affiliation,,Design Considerations for Wideband Hybrid Large-Scale Antenna Array and Implemen
-T065,L2QMDGD6,IEEE TWC,2024,affiliation,,Hybrid Beamforming for Wideband Terahertz Massive MIMO Communications with Low-R
-T066,P8M2M3KK,IEEE TCOM,2024,affiliation,,User Sensing in RIS-aided Wideband mmWave System with Beam-Squint and Beam-Split
-T067,HL6WWB3H,IEEE ICNC,2024,affiliation,band?,Fast Frequency-Direction Mapping Design for Data Communication With True-Time-De
-T068,NHURI9ZY,IEEE JC&S,2024,affiliation,band?,Angle-of-Departure Estimation Algorithms for True-Time-Delay Antenna Arrays with
-T069,C3LR3JS7,IEEE TWC,2024,affiliation,,Fast and Accurate Terahertz Beam Management via Frequency-Dependent Beamforming
-T070,HR2TR6NY,Nature,2024,affiliation,band?,Ultra-compact quasi-true time delay for boosting wireless channel capacity
-T071,6UD7LY7I,IEEE CICC,2024,affiliation,,A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigati
-T072,4TEZ5TAM,IEEE WCNC,2024,affiliation,,Rainbow Beams for Wideband mmWave Radar: Beam Training
-T073,T5D5LSYA,IEEE TWC,2024,affiliation,band?,Beam Squint Assisted User Localization in Near-Field Integrated Sensing and Comm
-T074,JCTAGUVJ,IEEE IWCMC,2024,affiliation,pt_mode?,Multicarrier Waveform Design for mmWave/THz Integrated Sensing and Communication
-T075,UZQUF6BA,IEEE TCOM,2024,affiliation,,The Manifestation of Spatial Wideband Effect in Circular Array: From Beam Split 
-T076,LSJDDQJU,IEEE RFIC,2024,affiliation,,A 10ns Delay Range 1.5GHz BW True-Time-Delay Array-Based Passive-Active Signal C
-T077,USM6H4U5,IEEE ICC,2024,affiliation,,Custom Over-the-air Scalable mmWave Testbed for Fast TTD-Based Rainbow Beam Trai
-T078,4ITQCQJ7,IEEE TCOM,2024,affiliation,band?,"TTD Configurations for Near-Field Beamforming: Parallel, Serial, or Hybrid?"
-T079,LC2DTSYZ,IEEE TCAS-II,2024,affiliation,,A Wideband Transmitarray Antenna Based on True-Time Delay Magneto-Electric Dipol
-T080,NRAM5XA9,IEEE TWC,2024,affiliation,,Hybrid Delay-Phase Precoding in Wideband UM-MIMO Systems Under True Time Delay a
-T081,K3NTPBJF,IEEE COMCAS,2024,affiliation,band?,Investigating the Bistatic Sensing Capability of a Broadcasting 5G-NR BS and a T
-T082,8SS7ZCFH,IEEE TWC,2024,affiliation,,YOLO: An Efficient Terahertz Band Integrated Sensing and Communications Scheme W
-T083,ZRB6BIWW,IEEE VTC,2024,affiliation,,3D Beamforming Through Joint Phase-Time Arrays
-T084,RZA47XGU,Asilomar,2024,affiliation,,"Beamforming with Joint Phase and Time Array: System Design, Prototyping and Perf"
-T085,PUKJLT5I,IEEE CL,2024,affiliation,pt_mode?,Cross Near- and Far-Field Beamforming for Wideband Multi-User Terahertz Communic
-T086,CJKFYV2H,IEEE TCOM,2024,affiliation,,Joint Delay-Phase Precoding Under True-Time Delay Constraints in Wideband Sub-TH
-T087,GBWQMFBS,Asilomar,2024,affiliation,,Near-Field Beam Training with Analog Extremely Large True-Time-Delay Arrays: (In
-T088,4ERFV6FB,IEEE TWC,2024,affiliation,,Near-Field Wideband Beamforming for Extremely Large Antenna Arrays
-T089,9BLUZMNI,IEEE AUTEEE,2024,affiliation,,3-D Hybrid Beamforming Based on Time Delay Compensation Network
-T090,TAT962R2,ACM MobiCom,2024,affiliation,band?,FlexLink Demo: Flexible Frequency-Dependent Multi-Beamforming with Delay-Phased 
-T091,73XDD6KA,IEEE TWC,2024,affiliation,band?,Wideband Beamforming for Near-Field Communications With Circular Arrays
-T092,ZWVIG9G2,IEEE TAP,2025,affiliation,pt_mode?;band?,A Single-Channel FMCW Radar Based on 1-bit Time-modulated Array
-T093,VH37GBX5,IEEE JSSC,2025,affiliation,,A TTD-Based Fast Precise Localization Enabled by Passive–Active Signal Combiner 
-T094,YSXIZ5Q8,IEEE TWC,2025,affiliation,band?,Adaptive TTD Configurations for Near-Field Communications: An Unsupervised Trans
-T095,WBCY5PKI,IEEE Wireless Communicatio…,2025,doi;affiliation,,An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With S
-T096,KN38JWSC,—,2025,venue;affiliation,,"Beam Squint Mitigation in Wideband Hybrid Beamformers: Full-TTD, Sparse-TTD, or "
-T097,47MEIFKP,IEEE TCOM,2025,affiliation,band?,Beamfocusing Optimization for Near-Field Wideband Multi-User Communications
-T098,8Y7ZBXEE,IEEE WCL,2025,affiliation,band?,Cramér-Rao Bound Optimization for Near-Field Wideband ISAC: Delay-Phase Precodin
-T099,WUL56X8V,IEEE ICOIN,2025,affiliation,band?,Direction of Arrival Estimation Through Joint Phase-Time Arrays
-T100,FKBLQGJN,IEEE JSAC,2025,affiliation,,Exploiting Beam Split Effect on Wideband Beam Alignment: A Deep Unfolding based 
-T101,A9T8N2I4,IEEE TWC,2025,affiliation,,Fast 3D Beam Training with True-Time-Delay Arrays in Wideband Millimeter-Wave Sy
-T102,YBQLD7DZ,ACM MobiHoc,2025,affiliation,,FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Network
-T103,J89GYVK7,ETT,2025,affiliation,,Near-Field Beamforming for Terahertz Communications With NLG and Massive MIMO
-T104,7BKS7WDP,IEEE JSAC,2025,affiliation,pt_mode?;band?,Next Generation Advanced Transceiver Technologies for 6G and Beyond
-T105,SHTNS2G7,IEEE CL,2025,affiliation,band?,Optimizing TTD-based Wideband Hybrid Beamforming for Energy-Efficient Wireless P
-T106,I9DKGFIM,IEEE SPM,2025,affiliation,pt_mode?;band?,Wideband Near-Field Integrated Sensing and Communications: A hybrid precoding pe
-T107,XNNKLQYN,遥测遥控,2025,affiliation,,一种面向多天线系统的高面积效率2~18 GHz真延迟电路设计
-T108,7556XNJ2,电子与信息学报,2025,affiliation,,Fast Sensing Method Based on Beam Squint and Beam Split of Terahertz Reflective 
-T109,N445RXC5,IEEE TWC,2025,affiliation,band?,Near-Field Wideband Beam Training Based on Distance-Dependent Beam Split
-T110,R88GBBYK,IEEE ICVADV,2025,affiliation,,Delay-Phase Optimization for Hybrid Precoding in WideBand Massive MIMO System*
-T111,KM8889UC,IEEE WCNC,2025,affiliation,band?,Frequency-Dependent Beamforming for Hybrid Near-Far Field Communications Through
-T112,XZKP7ECK,IEEE TWC,2025,affiliation,band?,Optimal Resource Allocation Design for Wideband Integrated Sensing and Communica
-T113,5RRIJ39E,IEEE WCL,2025,affiliation,band?,Beam Squint Reduction by Combining Phased Subarrays With True Time Delays in Bas
-T114,BHWR4833,arXiv,2025,affiliation,pt_mode?,Cross Far- and Near-Field Beam Management Technologies in Millimeter-Wave and Te
-T115,P28L65UB,IEEE CICC,2025,affiliation,,Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with 
-T116,6P9QS556,IEEE JSAC,2025,affiliation,,Radar Rainbow Beams for Wideband mmWave Communication: Beam Training and Trackin
-T117,AC2QRZE7,Opt. Express,2025,affiliation,,Integrated sensing and communication system based on a photonic integrated broad
-T118,HI48UIUS,IEEE ICC,2025,affiliation,,Hybrid True-Time-Delay Array-Based Subband Beam Design for Multi-User Data Commu
-T119,HSWTKDQI,IEEE SPAWC,2025,affiliation,,Deep Learning Based Near-Field Positioning in True-Time-Delay Array Systems
-T120,ZYVQPQ2F,IEEE iWEM,2025,affiliation,pt_mode?;band?,Calibration for Multibeam Time-Modulated Array Antenna with Low Sidelobe Levels
-T121,TKLDG8U3,IEEE ICC,2025,affiliation,,CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam 
-T122,XALFVXN7,Nat. Commun.,2025,affiliation,,Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integr
-T123,DT7YE2FY,arXiv,2025,affiliation,,Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communicat
-T124,DWSBNUTD,IEEE TWC,2025,affiliation,pt_mode?,Delay Alignment Modulation With Hybrid Analog/Digital Beamforming for Millimeter
-T125,PI5WXD4J,arXiv,2025,affiliation,,Fully-Connected Microwave Photonic Multi-Beamformer with Fast Beam-Steering for 
-T126,TU9YAPZW,IEEE IoT-J,2025,affiliation,,Initial Access Design for Millimeter Wave IoT Networks Based on Rainbow Link Pro
-T127,SLFFSPQW,Metamaterials Congr.,2025,affiliation,band?,Nonreciprocal Magnetless Phased-Array Antenna with Decoupled Beam Scanning
-T128,AYTB59KI,IEEE Microwave Mag.,2025,affiliation,band?,A Review of True Time Delay-Based Beamforming and Analysis of Some Practical Imp
-T129,GH4NFJSC,IEEE TCOM,2025,affiliation,pt_mode?,Channel Estimation and Hybrid Precoding for Massive MIMO-OTFS System With Doubly
-T130,2J8CBW42,IEEE Commun. Mag.,2025,affiliation,,"Joint Phase Time Array: Opportunities, Challenges, and System Design Considerati"
-T131,8EGVM5N6,Wireless Pers. Commun.,2025,affiliation,,Delay-Phase Joint Optimization for Wideband Hybrid Precoding Massive MIMO System
-T132,RXHW8AYM,arXiv,2025,affiliation,band?,Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Ra
-T133,LECF69JU,arXiv,2025,affiliation,,Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility
-T134,76WSXLNI,IEEE OJ-COMS,2026,affiliation,,A Hardware-Efficient Hybrid Beamforming Architecture for Near-Field Beam Trainin
-T135,TWPEWILX,IEICE Communications Express,2026,affiliation,,A preliminary evaluation on uplink coverage extension in millimeter wave communi
-T136,RYCZZIEI,arXiv,2026,affiliation,band?,Cramer-Rao Bound for Angle of Arrival Estimates in True-Time-Delay Systems
-T137,RJ65ZC8G,IEEE WCL,2026,affiliation,band?,Deep Learning-Based TTD Hybrid Beamforming for Wideband Near-Field UCA Systems
-T138,2ZAR3LEA,IEEE WCL,2026,affiliation,band?,Frequency-Dependent Beamforming and Beam Training for XL-MIMO With Practical TTD
-T139,JYMBSBJX,IEEE TWC,2026,affiliation,band?,Hybrid Near/Far-Field Frequency-Dependent Beamforming via Phase-Time Arrays With
-T140,Y5E38UEK,IEEE TCOM,2026,affiliation,band?,Low-Overhead Sensing-Aided Communication with Frequency-Compensated Rainbow Beam
-T141,SWUYWHEN,IEEE TWC,2026,affiliation,band?,Mitigating Beam Squint in Wideband Transmission: A Hardware-Aware TTD Precoding 
-T142,F7L6XSSZ,IEEE CL,2026,affiliation,,Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Link
-T143,HS4RSYQL,IEEE Commun. Mag.,2026,affiliation,pt_mode?;band?,"Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Appli"
-T144,LM32VSTQ,IEEE WCL,2026,affiliation,band?,SPOT: Single-Shot Positioning via Trainable Near-Field Rainbow Beamforming
-T145,8HBG472G,IEEE TSP,2026,affiliation,pt_mode?,Subarray-Based Fast Beam Management for Wideband MIMO Systems
-T146,4PBJEP7V,IEEE IoT-J,2026,affiliation,band?,TTD-assisted Hybrid Beamfocusing for Near-Field Wideband Integrated Sensing and 
-T147,LVCBYUK9,IEEE OJ-COMS,2026,affiliation,band?,TTD-Based Hybrid Beamforming for Multi-User Near-Field Communications: A Riemann
-T148,EX57M3XE,IEEE Access,2026,affiliation,band?,Two-Stage High-Resolution AoA Estimation with Rainbow Beams
-T149,8GVFMT43,IEEE JSSC,2026,affiliation,,"A 3–5.5 GHz Compact, Power-Efficient, Switched LC Delay-Line With 0.2–1.1 ns Del"
-T150,ZHS5LC6G,IEEE TCAS-I,2026,affiliation,,A 6–33-GHz Half-Nanosecond True-Time Delay Line With Gain Compensation for Wideb
-T151,YVK26UHK,IEEE WCNC,2026,affiliation,band?,MARBLE-Net: Learning to Localize in Multipath Environment with Adaptive Rainbow 
-T152,TMR2RD4L,arXiv,2026,affiliation,band?,"The Radon Transform, True Time Delay Beamforming, and Ultra-Wideband Antenna Arr"
-T153,8ZSXRKR4,npj Wireless Technol.,2026,affiliation,pt_mode?;band?,Volumetric beam focusing: a new paradigm in extreme MIMO
-T154,XSEUTXNT,Sci. China Inf. Sci.,2026,affiliation,,Design of a wideband phased array using true-time-delay and phase-shifter (TTD-P
-T155,HXZDJDHR,arXiv,2026,affiliation,band?,Homomorphic Directional Beamforming with Analog True Time Delay Arrays
-T156,V6SK78AJ,IEEE ICASSP,2026,affiliation,pt_mode?;band?,Near-Field Wideband Beamforming for ISAC via Algorithm Unrolling
-T157,IXY4YQN5,IEEE IMS-RFTT,2026,affiliation,,A 0.14-mm2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Li
-T158,IDQ885C8,IEEE TVT,2026,affiliation,pt_mode?;band?,Beyond Beam Sweeping: One-Shot Satellite Acquisition With Doppler-Aware Rainbow 
-T159,K9ZEDWF9,npj Wireless Technol.,2026,affiliation,pt_mode?;band?,Wireless wavefront shaping for non-coherent few-shot near-field localization
-T160,D8FTSHLY,2026 29th International Wo…,2026,affiliation,band?,Homomorphic Directional Beamforming for Analog True-Time-Delay Arrays with Param
-T161,NXEQFDX7,arXiv,2026,affiliation,band?,Phase-Time Array Enabled Multistatic Sensing with Multi-Level Fusion for UAV Loc
+T001,2N6W4TWI,EMERGING 2016,2016,doi,,Photonic True Time-Delay Beam Steering for Radars
+T002,2IAFMLPT,Proc. IEEE,2016,,band?,True Time Delay in Phased Arrays
+T003,62TNZDU2,IEEE TAP,2017,,band?,"Optically Upconverted, Spatially Coherent Phased-Array-Antenna Feed Networks for"
+T004,W8EWGRP6,IEEE Symp. VLSI Circuits,2018,,pt_mode?,A 10-Bit 20–40 GS/S ADC with 37 dB SNDR at 40 GHz Input Using First Order Sampli
+T005,RGM993PB,IEEE RFIC,2018,,,A True Time Delay-based SiGe Bi-directional T/R Chipset for Large-Scale Wideband
+T006,6U2WF2RS,IEEE Commun. Mag.,2018,,pt_mode?,Spatial-Wideband Effect in Massive MIMO with Application in mmWave Systems
+T007,5ZYWX5M7,IEEE JSSC,2019,,,A 1-GHz 16-Element Four-Beam True-Time-Delay Digital Beamformer
+T008,3VVXLCI9,IEEE JSSC,2019,,,A 28-GHz CMOS Phased-Array Transceiver Based on LO Phase-Shifting Architecture W
+T009,CU45R7JS,IEEE TCAS-I,2019,,band?,An Integrated Discrete-Time Delay-Compensating Technique for Large-Array Beamfor
+T010,I9U5QGPC,Asilomar,2019,,,Wideband Millimeter-Wave Beam Training with True-Time-Delay Array Architecture
+T011,TR4GDW36,IEEE GLOBECOM,2019,,,Delay-Phase Precoding for THz Massive MIMO with Beam Split
+T012,NUC3TSLB,—,2020,doi;venue,,Fast Beam Alignment through Simultaneous Beam Steering and Power Spectrum Estima
+T013,HL57MZVR,IEEE ISSCC,2020,,,4.1 A 39GHz-Band CMOS 16-Channel Phased-Array Transceiver IC with a Companion Du
+T014,RA7VMW5G,EuCAP,2020,,,Holographic-Based mmW-Wideband Bidirectional Frequency Scanning Leaky Wave Anten
+T015,XAB5I6KN,IEEE SPAWC,2020,,,Design of Millimeter-Wave Single-Shot Beam Training for True-Time-Delay Array
+T016,9DCWE3FB,IEEE WCNC,2020,,pt_mode?,Frequency-Selective Analog Beam Probing for Millimeter Wave Communication System
+T017,T9TP3J64,IEEE WCL,2020,,,THzPrism : Frequency-Based Beam Spreading for Terahertz Communication Systems
+T018,7QGYNQVH,arXiv,2020,,,True-Time-Delay Arrays for Fast Beam Training in Wideband Millimeter-Wave System
+T019,YQR9HN9Z,IEEE JSAC,2020,,pt_mode?,A Dynamic Array-of-Subarrays Architecture and Hybrid Precoding Algorithms for Te
+T020,6RT94ZXQ,ACM SenSys,2020,,band?,LeakyTrack: non-coherent single-antenna nodal and environmental mobility trackin
+T021,ZES75U7M,IEEE TMTT,2020,,,A Compact 3–30-GHz 68.5-ps CMOS True-Time Delay for Wideband Phased Array System
+T022,K6IYXXDZ,IEEE TWC,2021,,pt_mode?,Hybrid precoding for wideband millimeter wave MIMO systems in the presence of be
+T023,IZ7HJDN2,IEEE TCAS-I,2021,,,Fast Beam Training With True-Time-Delay Arrays in Wideband Millimeter-Wave Syste
+T024,LRKBZ5SB,IEEE JSSC,2021,,,A Full-Duplex Receiver With True-Time-Delay Cancelers Based on Switched-Capacito
+T025,XABI8J5C,IEEE JSAC,2021,,,Channel Estimation and Hybrid Combining for Wideband Terahertz Massive MIMO Syst
+T026,T4DADLYS,IEEE ICC,2021,,pt_mode?,End-to-end 140 GHz Wireless Link Demonstration with Fully-Digital Beamformed Sys
+T027,R5S9U3XY,IEEE ICC,2021,,pt_mode?,Propagation Measurements and Path Loss Models for sub-THz in Urban Microcells
+T028,BVEF6KVS,IEEE JSAC,2021,,,SS-OFDMA: Spatial-Spread Orthogonal Frequency Division Multiple Access for Terah
+T029,X5NF7TW7,IEEE JSAC,2021,,,Wideband Beam Tracking in THz Massive MIMO Systems
+T030,9UPA2QRW,IEEE JSAC,2021,,,Wideband Beamforming for Hybrid Massive MIMO Terahertz Communications
+T031,L5HJJFTA,2021 IEEE Workshop on Sign…,2021,,band?,Compressive Estimation of Wideband mmW Channel using Analog True-Time-Delay Arra
+T032,BTJT9TUI,IEEE Commun. Mag.,2021,,pt_mode?,Terahertz Wireless Communications for 2030 and Beyond: A Cutting-Edge Frontier
+T033,GL5YCXLI,arXiv,2021,,,Beam Squint in Ultra-wideband mmWave Systems: RF Lens Array vs. Phase-Shifter-Ba
+T034,RWUNQCV3,IEEE CL,2021,,pt_mode?,Millimeter Wave and Terahertz Urban Microcell Propagation Measurements and Model
+T035,MG49YZU7,IEEE JSSC,2021,,,THz Prism: One-Shot Simultaneous Localization of Multiple Wireless Nodes With Le
+T036,KHB8XD6Z,IEEE TSP,2022,,,A Fast DVM Algorithm for Wideband Time-Delay Multi-Beam Beamformers
+T037,8XALMZSA,IEEE Access,2022,,,Extending Uplink Coverage of mmWave and Terahertz Systems Through Joint Phase-Ti
+T038,4HEA7BKL,IEEE Access,2022,,,Joint Phase-Time Arrays: A Paradigm for Frequency-Dependent Analog Beamforming i
+T039,HY8VF5HF,IEEE Access,2022,,,Photonic Beamforming for 5G and Beyond: A Review of True Time Delay Devices Enab
+T040,JR4UU2T8,IEEE CAS Mag.,2022,,,Wideband Beamforming With Rainbow Beam Training Using Reconfigurable True-Time-D
+T041,VHBI3AY8,IEEE TTHz,2022,,,Terahertz Communications: Challenges in the Next Decade
+T042,59F26GN2,IEEE ICC,2022,,,Joint Delay and Phase Precoding Under True-Time Delay Constraints for THz Massiv
+T043,4YU4N2W5,IEEE JSAC,2022,,,Rainbow-Link: Beam-Alignment-Free and Grant-Free mmW Multiple Access Using True-
+T044,TXEVHFF5,IEEE TWC,2022,,,Delay-Phase Precoding for Wideband THz Massive MIMO
+T045,KPKUZWZM,IEEE TCAS-II,2022,,,A Switching-Less True-Time-Delay-Based Beam Probing Approach for Ultra-Low Laten
+T046,NLX5PGRE,IEEE JSAC,2022,,,Energy-Efficient Dynamic-Subarray With Fixed True-Time-Delay Design for Terahert
+T047,9MJDUG5W,IEEE JSSC,2022,,,A Commutated-LC RF Broadband Delay Circuit
+T048,3UKE33JC,IEEE JSSC,2022,,,Multi-Mode Spatial Signal Processor With Rainbow-Like Fast Beam Training and Wid
+T049,WCB58VGD,IEEE CAMA,2022,,band?,A Simple Ultra-Wideband Transmit-Array With True Time Delay Lines
+T050,GX96PRK7,arXiv,2022,,,True-Time Delay-Based Hybrid Precoding Under Time Delay Constraints in Wideband 
+T051,P8DDBWPU,IEEE TBC,2023,,,3-D Hybrid Beamforming for Terahertz Broadband Communication System With Beam Sq
+T052,AUNDTCY6,IEEE WCL,2023,,,Deep Learning of Near Field Beam Focusing in Terahertz Wideband Massive MIMO Sys
+T053,GAB4URFT,IEEE TCOM,2023,,,Integrated Sensing and Communications With Joint Beam-Squint and Beam-Split for 
+T054,JSDZETMC,IEEE INFOCOM,2023,,,mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Ne
+T055,CE5Z37LM,—,2023,doi;venue,,A Quantitative Analysis of the Power Advantage of Hybrid Beamforming for Multi-B
+T056,CYCAE3WG,IEEE ICASSP,2023,,,Joint Millimeter-Wave AoD and AoA Estimation Using one OFDM Symbol and Frequency
+T057,NU3UA9XA,IEEE TWC,2023,,pt_mode?;band?,Near-Field Rainbow: Wideband Beam Training for XL-MIMO
+T058,H3B7HD2L,IEEE JSSC,2023,,,A Reconfigurable Phase-Time Array Transmitter Achieving Keyless Secured Transmis
+T059,QCXHG6NG,IEEE JSSC,2023,,,A 0.2–2 GHz Time-Interleaved Multistage Switched-Capacitor Delay Element Achievi
+T060,2BSCJE3D,ACP/POEM,2023,,,Optical True Time Delay Compensation Network-Based Beam Tracking for THz Massive
+T061,898VIVAI,IEEE GLOBECOM,2023,,,Delay-Phase Precoding to Alleviate Beam Defocus Effect for Circular Arrays
+T062,UZUPWP7Z,IEEE GLOBECOM,2023,,,Structured Two-Stage True-Time-Delay Array Codebook Design for Multi-User Wideba
+T063,56NCM8DK,IEEE TWC,2024,,band?,Deep Learning Based Near-Field User Localization with Beam Squint in Wideband XL
+T064,RV5IRWNK,IEEE TCAS-II,2024,,,Design Considerations for Wideband Hybrid Large-Scale Antenna Array and Implemen
+T065,L2QMDGD6,IEEE TWC,2024,,,Hybrid Beamforming for Wideband Terahertz Massive MIMO Communications with Low-R
+T066,P8M2M3KK,IEEE TCOM,2024,,,User Sensing in RIS-aided Wideband mmWave System with Beam-Squint and Beam-Split
+T067,HL6WWB3H,IEEE ICNC,2024,,band?,Fast Frequency-Direction Mapping Design for Data Communication With True-Time-De
+T068,NHURI9ZY,IEEE JC&S,2024,,band?,Angle-of-Departure Estimation Algorithms for True-Time-Delay Antenna Arrays with
+T069,C3LR3JS7,IEEE TWC,2024,,,Fast and Accurate Terahertz Beam Management via Frequency-Dependent Beamforming
+T070,HR2TR6NY,Nature,2024,,band?,Ultra-compact quasi-true time delay for boosting wireless channel capacity
+T071,6UD7LY7I,IEEE CICC,2024,,,A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigati
+T072,4TEZ5TAM,IEEE WCNC,2024,,,Rainbow Beams for Wideband mmWave Radar: Beam Training
+T073,T5D5LSYA,IEEE TWC,2024,,band?,Beam Squint Assisted User Localization in Near-Field Integrated Sensing and Comm
+T074,JCTAGUVJ,IEEE IWCMC,2024,,pt_mode?,Multicarrier Waveform Design for mmWave/THz Integrated Sensing and Communication
+T075,UZQUF6BA,IEEE TCOM,2024,,,The Manifestation of Spatial Wideband Effect in Circular Array: From Beam Split 
+T076,LSJDDQJU,IEEE RFIC,2024,,,A 10ns Delay Range 1.5GHz BW True-Time-Delay Array-Based Passive-Active Signal C
+T077,USM6H4U5,IEEE ICC,2024,,,Custom Over-the-air Scalable mmWave Testbed for Fast TTD-Based Rainbow Beam Trai
+T078,4ITQCQJ7,IEEE TCOM,2024,,band?,"TTD Configurations for Near-Field Beamforming: Parallel, Serial, or Hybrid?"
+T079,LC2DTSYZ,IEEE TCAS-II,2024,,,A Wideband Transmitarray Antenna Based on True-Time Delay Magneto-Electric Dipol
+T080,NRAM5XA9,IEEE TWC,2024,,,Hybrid Delay-Phase Precoding in Wideband UM-MIMO Systems Under True Time Delay a
+T081,K3NTPBJF,IEEE COMCAS,2024,,band?,Investigating the Bistatic Sensing Capability of a Broadcasting 5G-NR BS and a T
+T082,8SS7ZCFH,IEEE TWC,2024,,,YOLO: An Efficient Terahertz Band Integrated Sensing and Communications Scheme W
+T083,ZRB6BIWW,IEEE VTC,2024,,,3D Beamforming Through Joint Phase-Time Arrays
+T084,RZA47XGU,Asilomar,2024,,,"Beamforming with Joint Phase and Time Array: System Design, Prototyping and Perf"
+T085,PUKJLT5I,IEEE CL,2024,,pt_mode?,Cross Near- and Far-Field Beamforming for Wideband Multi-User Terahertz Communic
+T086,CJKFYV2H,IEEE TCOM,2024,,,Joint Delay-Phase Precoding Under True-Time Delay Constraints in Wideband Sub-TH
+T087,GBWQMFBS,Asilomar,2024,,,Near-Field Beam Training with Analog Extremely Large True-Time-Delay Arrays: (In
+T088,4ERFV6FB,IEEE TWC,2024,,,Near-Field Wideband Beamforming for Extremely Large Antenna Arrays
+T089,9BLUZMNI,IEEE AUTEEE,2024,,,3-D Hybrid Beamforming Based on Time Delay Compensation Network
+T090,TAT962R2,ACM MobiCom,2024,,band?,FlexLink Demo: Flexible Frequency-Dependent Multi-Beamforming with Delay-Phased 
+T091,73XDD6KA,IEEE TWC,2024,,band?,Wideband Beamforming for Near-Field Communications With Circular Arrays
+T092,ZWVIG9G2,IEEE TAP,2025,,pt_mode?;band?,A Single-Channel FMCW Radar Based on 1-bit Time-modulated Array
+T093,VH37GBX5,IEEE JSSC,2025,,,A TTD-Based Fast Precise Localization Enabled by Passive–Active Signal Combiner 
+T094,YSXIZ5Q8,IEEE TWC,2025,,band?,Adaptive TTD Configurations for Near-Field Communications: An Unsupervised Trans
+T095,WBCY5PKI,IEEE Wireless Communicatio…,2025,doi,,An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With S
+T096,KN38JWSC,—,2025,venue,,"Beam Squint Mitigation in Wideband Hybrid Beamformers: Full-TTD, Sparse-TTD, or "
+T097,47MEIFKP,IEEE TCOM,2025,,band?,Beamfocusing Optimization for Near-Field Wideband Multi-User Communications
+T098,8Y7ZBXEE,IEEE WCL,2025,,band?,Cramér-Rao Bound Optimization for Near-Field Wideband ISAC: Delay-Phase Precodin
+T099,WUL56X8V,IEEE ICOIN,2025,,band?,Direction of Arrival Estimation Through Joint Phase-Time Arrays
+T100,FKBLQGJN,IEEE JSAC,2025,,,Exploiting Beam Split Effect on Wideband Beam Alignment: A Deep Unfolding based 
+T101,A9T8N2I4,IEEE TWC,2025,,,Fast 3D Beam Training with True-Time-Delay Arrays in Wideband Millimeter-Wave Sy
+T102,YBQLD7DZ,ACM MobiHoc,2025,,,FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Network
+T103,J89GYVK7,ETT,2025,,,Near-Field Beamforming for Terahertz Communications With NLG and Massive MIMO
+T104,7BKS7WDP,IEEE JSAC,2025,,pt_mode?;band?,Next Generation Advanced Transceiver Technologies for 6G and Beyond
+T105,SHTNS2G7,IEEE CL,2025,,band?,Optimizing TTD-based Wideband Hybrid Beamforming for Energy-Efficient Wireless P
+T106,I9DKGFIM,IEEE SPM,2025,,pt_mode?;band?,Wideband Near-Field Integrated Sensing and Communications: A hybrid precoding pe
+T107,XNNKLQYN,遥测遥控,2025,,,一种面向多天线系统的高面积效率2~18 GHz真延迟电路设计
+T108,7556XNJ2,电子与信息学报,2025,,,Fast Sensing Method Based on Beam Squint and Beam Split of Terahertz Reflective 
+T109,N445RXC5,IEEE TWC,2025,,band?,Near-Field Wideband Beam Training Based on Distance-Dependent Beam Split
+T110,R88GBBYK,IEEE ICVADV,2025,,,Delay-Phase Optimization for Hybrid Precoding in WideBand Massive MIMO System*
+T111,KM8889UC,IEEE WCNC,2025,,band?,Frequency-Dependent Beamforming for Hybrid Near-Far Field Communications Through
+T112,XZKP7ECK,IEEE TWC,2025,,band?,Optimal Resource Allocation Design for Wideband Integrated Sensing and Communica
+T113,5RRIJ39E,IEEE WCL,2025,,band?,Beam Squint Reduction by Combining Phased Subarrays With True Time Delays in Bas
+T114,BHWR4833,arXiv,2025,,pt_mode?,Cross Far- and Near-Field Beam Management Technologies in Millimeter-Wave and Te
+T115,P28L65UB,IEEE CICC,2025,,,Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with 
+T116,6P9QS556,IEEE JSAC,2025,,,Radar Rainbow Beams for Wideband mmWave Communication: Beam Training and Trackin
+T117,AC2QRZE7,Opt. Express,2025,,,Integrated sensing and communication system based on a photonic integrated broad
+T118,HI48UIUS,IEEE ICC,2025,,,Hybrid True-Time-Delay Array-Based Subband Beam Design for Multi-User Data Commu
+T119,HSWTKDQI,IEEE SPAWC,2025,,,Deep Learning Based Near-Field Positioning in True-Time-Delay Array Systems
+T120,ZYVQPQ2F,IEEE iWEM,2025,,pt_mode?;band?,Calibration for Multibeam Time-Modulated Array Antenna with Low Sidelobe Levels
+T121,TKLDG8U3,IEEE ICC,2025,,,CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam 
+T122,XALFVXN7,Nat. Commun.,2025,,,Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integr
+T123,DT7YE2FY,arXiv,2025,,,Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communicat
+T124,DWSBNUTD,IEEE TWC,2025,,pt_mode?,Delay Alignment Modulation With Hybrid Analog/Digital Beamforming for Millimeter
+T125,PI5WXD4J,arXiv,2025,,,Fully-Connected Microwave Photonic Multi-Beamformer with Fast Beam-Steering for 
+T126,TU9YAPZW,IEEE IoT-J,2025,,,Initial Access Design for Millimeter Wave IoT Networks Based on Rainbow Link Pro
+T127,SLFFSPQW,Metamaterials Congr.,2025,,band?,Nonreciprocal Magnetless Phased-Array Antenna with Decoupled Beam Scanning
+T128,AYTB59KI,IEEE Microwave Mag.,2025,,band?,A Review of True Time Delay-Based Beamforming and Analysis of Some Practical Imp
+T129,GH4NFJSC,IEEE TCOM,2025,,pt_mode?,Channel Estimation and Hybrid Precoding for Massive MIMO-OTFS System With Doubly
+T130,2J8CBW42,IEEE Commun. Mag.,2025,,,"Joint Phase Time Array: Opportunities, Challenges, and System Design Considerati"
+T131,8EGVM5N6,Wireless Pers. Commun.,2025,,,Delay-Phase Joint Optimization for Wideband Hybrid Precoding Massive MIMO System
+T132,RXHW8AYM,arXiv,2025,,band?,Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Ra
+T133,LECF69JU,arXiv,2025,,,Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility
+T134,76WSXLNI,IEEE OJ-COMS,2026,,,A Hardware-Efficient Hybrid Beamforming Architecture for Near-Field Beam Trainin
+T135,TWPEWILX,IEICE Communications Express,2026,,,A preliminary evaluation on uplink coverage extension in millimeter wave communi
+T136,RYCZZIEI,arXiv,2026,,band?,Cramer-Rao Bound for Angle of Arrival Estimates in True-Time-Delay Systems
+T137,RJ65ZC8G,IEEE WCL,2026,,band?,Deep Learning-Based TTD Hybrid Beamforming for Wideband Near-Field UCA Systems
+T138,2ZAR3LEA,IEEE WCL,2026,,band?,Frequency-Dependent Beamforming and Beam Training for XL-MIMO With Practical TTD
+T139,JYMBSBJX,IEEE TWC,2026,,band?,Hybrid Near/Far-Field Frequency-Dependent Beamforming via Phase-Time Arrays With
+T140,Y5E38UEK,IEEE TCOM,2026,,band?,Low-Overhead Sensing-Aided Communication with Frequency-Compensated Rainbow Beam
+T141,SWUYWHEN,IEEE TWC,2026,,band?,Mitigating Beam Squint in Wideband Transmission: A Hardware-Aware TTD Precoding 
+T142,F7L6XSSZ,IEEE CL,2026,,,Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Link
+T143,HS4RSYQL,IEEE Commun. Mag.,2026,,pt_mode?;band?,"Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Appli"
+T144,LM32VSTQ,IEEE WCL,2026,,band?,SPOT: Single-Shot Positioning via Trainable Near-Field Rainbow Beamforming
+T145,8HBG472G,IEEE TSP,2026,,pt_mode?,Subarray-Based Fast Beam Management for Wideband MIMO Systems
+T146,4PBJEP7V,IEEE IoT-J,2026,,band?,TTD-assisted Hybrid Beamfocusing for Near-Field Wideband Integrated Sensing and 
+T147,LVCBYUK9,IEEE OJ-COMS,2026,,band?,TTD-Based Hybrid Beamforming for Multi-User Near-Field Communications: A Riemann
+T148,EX57M3XE,IEEE Access,2026,,band?,Two-Stage High-Resolution AoA Estimation with Rainbow Beams
+T149,8GVFMT43,IEEE JSSC,2026,,,"A 3–5.5 GHz Compact, Power-Efficient, Switched LC Delay-Line With 0.2–1.1 ns Del"
+T150,ZHS5LC6G,IEEE TCAS-I,2026,,,A 6–33-GHz Half-Nanosecond True-Time Delay Line With Gain Compensation for Wideb
+T151,YVK26UHK,IEEE WCNC,2026,,band?,MARBLE-Net: Learning to Localize in Multipath Environment with Adaptive Rainbow 
+T152,TMR2RD4L,arXiv,2026,,band?,"The Radon Transform, True Time Delay Beamforming, and Ultra-Wideband Antenna Arr"
+T153,8ZSXRKR4,npj Wireless Technol.,2026,,pt_mode?;band?,Volumetric beam focusing: a new paradigm in extreme MIMO
+T154,XSEUTXNT,Sci. China Inf. Sci.,2026,,,Design of a wideband phased array using true-time-delay and phase-shifter (TTD-P
+T155,HXZDJDHR,arXiv,2026,,band?,Homomorphic Directional Beamforming with Analog True Time Delay Arrays
+T156,V6SK78AJ,IEEE ICASSP,2026,,pt_mode?;band?,Near-Field Wideband Beamforming for ISAC via Algorithm Unrolling
+T157,IXY4YQN5,IEEE IMS-RFTT,2026,,,A 0.14-mm2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Li
+T158,IDQ885C8,IEEE TVT,2026,,pt_mode?;band?,Beyond Beam Sweeping: One-Shot Satellite Acquisition With Doppler-Aware Rainbow 
+T159,K9ZEDWF9,npj Wireless Technol.,2026,,pt_mode?;band?,Wireless wavefront shaping for non-coherent few-shot near-field localization
+T160,D8FTSHLY,2026 29th International Wo…,2026,,band?,Homomorphic Directional Beamforming for Analog True-Time-Delay Arrays with Param
+T161,NXEQFDX7,arXiv,2026,,band?,Phase-Time Array Enabled Multistatic Sensing with Multi-Level Fusion for UAV Loc

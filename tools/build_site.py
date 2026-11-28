@@ -54,6 +54,7 @@ UI = {
         "tbd": "待核", "total": "**合计**", "etc": " 等", "sep": "、",
         "empty": "_暂无已核校的器件指标。_", "empty_impl": "_暂无。_",
         "h_id": "编号", "h_year": "年份", "h_first": "首作者", "h_work": "工作",
+        "h_affil": "单位", "aff_etc": "等 {n} 家",
         "h_impl": "实现方式", "h_band": "频段", "h_delay": "延时范围", "h_tech": "工艺",
         "h_area": "面积(mm²)", "h_bits": "位数", "h_venue": "出处",
         "h_pt": "相时结构", "h_nant": "天线数", "h_nttd": "TTD数",
@@ -67,6 +68,7 @@ UI = {
         "tbd": "to verify", "total": "**Total**", "etc": " et al.", "sep": ", ",
         "empty": "_No verified device metrics yet._", "empty_impl": "_None yet._",
         "h_id": "ID", "h_year": "Year", "h_first": "First author", "h_work": "Work",
+        "h_affil": "Affiliation", "aff_etc": "+{n}",
         "h_impl": "Delay implementation", "h_band": "Band", "h_delay": "Delay range",
         "h_tech": "Process", "h_area": "Area (mm²)", "h_bits": "Bits",
         "h_venue": "Venue", "h_pt": "Structure", "h_nant": "Antennas", "h_nttd": "TTDs",
@@ -245,6 +247,28 @@ def build_table_a(R, S, tax, lang, years):
     return rows_table(head, rows)
 
 
+def aff_cell(r, lang):
+    """README 表格里的单位：只列首作者单位，多单位时补计数，避免把表格撑爆。"""
+    u = UI[lang]
+    a = r.get("affiliations") or []
+    if not a:
+        return "—"
+    first = a[0]
+    if lang == "zh":
+        name = (first.get("disp_zh") or first.get("zh") or first.get("disp")
+                or first.get("name") or "")
+        cc = first.get("cc_zh") or ""
+        out = esc(name) + ("（%s）" % esc(cc) if cc else "")
+    else:
+        name = first.get("disp") or first.get("name") or ""
+        cc = first.get("cc_en") or ""
+        out = esc(name) + (", " + esc(cc) if cc else "")
+    if len(a) > 1:
+        # 中文紧贴（不留空格），英文用空格分隔
+        out += ("" if lang == "zh" else " ") + u["aff_etc"].format(n=len(a))
+    return out
+
+
 def build_table_b(recs, tax, lang):
     u = UI[lang]
     rows = []
@@ -252,6 +276,7 @@ def build_table_b(recs, tax, lang):
         m = r.get("metrics") or {}
         rows.append([
             idcell(r), str(r["year"] or "—"), esc(author_str(r)),
+            aff_cell(r, lang),
             esc(r["title"]),
             impl_str(r, tax, lang),
             bandcell(r, m, tax, lang),
@@ -261,8 +286,8 @@ def build_table_b(recs, tax, lang):
             num(m.get("bits"), 0) + dagger(r, "bits"),
             esc(r["venue_short"]),
         ])
-    head = [u["h_id"], u["h_year"], u["h_first"], u["h_work"], u["h_impl"], u["h_band"],
-            u["h_delay"], u["h_tech"], u["h_area"], u["h_bits"], u["h_venue"]]
+    head = [u["h_id"], u["h_year"], u["h_first"], u["h_affil"], u["h_work"], u["h_impl"],
+            u["h_band"], u["h_delay"], u["h_tech"], u["h_area"], u["h_bits"], u["h_venue"]]
     return rows_table(head, rows) if rows else u["empty"]
 
 
@@ -288,20 +313,22 @@ def build_lit_table(recs, tax, lang, with_counts=False):
         m = r.get("metrics") or {}
         if with_counts:
             rows.append([idcell(r), str(r["year"] or "—"), esc(author_str(r)),
+                         aff_cell(r, lang),
                          esc(r["title"]), pt_label(tax, r["facets"]["pt_mode"], lang),
                          band_label(tax, r["facets"]["band"], lang),
                          num(m.get("n_ant"), 0), num(m.get("n_ttd"), 0),
                          esc(r["venue_short"])])
         else:
-            rows.append([idcell(r), str(r["year"] or "—"), esc(author_str(r)), esc(r["title"]),
+            rows.append([idcell(r), str(r["year"] or "—"), esc(author_str(r)),
+                         aff_cell(r, lang), esc(r["title"]),
                          pt_label(tax, r["facets"]["pt_mode"], lang),
                          band_label(tax, r["facets"]["band"], lang), esc(r["venue_short"])])
     if with_counts:
-        head = [u["h_id"], u["h_year"], u["h_first"], u["h_work"], u["h_pt"], u["h_band"],
-                u["h_nant"], u["h_nttd"], u["h_venue"]]
+        head = [u["h_id"], u["h_year"], u["h_first"], u["h_affil"], u["h_work"], u["h_pt"],
+                u["h_band"], u["h_nant"], u["h_nttd"], u["h_venue"]]
     else:
-        head = [u["h_id"], u["h_year"], u["h_first"], u["h_work"], u["h_pt"], u["h_band"],
-                u["h_venue"]]
+        head = [u["h_id"], u["h_year"], u["h_first"], u["h_affil"], u["h_work"], u["h_pt"],
+                u["h_band"], u["h_venue"]]
     return rows_table(head, rows)
 
 
@@ -330,10 +357,18 @@ def build_table_pt(S, tax, lang):
     return rows_table(head, rows)
 
 
+AFF_KEYS = ("name", "disp", "disp_zh", "cc_zh", "cc_en")
+
+
 def slim(r):
     o = {k: v for k, v in r.items() if k != "abstract"}
     ab = (r.get("abstract") or "").strip()
     o["abstract_snip"] = (ab[:260] + "…") if len(ab) > 260 else ab
+    # 单位只带前端要用的字段（排序用的 n/first/type 留在 pta.json 里），
+    # 免得 data.js 为了 161 条记录多背几十 KB。
+    o["affiliations"] = [
+        {k: a.get(k, "") for k in AFF_KEYS} for a in (r.get("affiliations") or [])
+    ]
     return o
 
 
@@ -342,7 +377,7 @@ TEMPLATE_ZH = """# 相时阵波束赋形索引 · Phase Time Array Beamforming: 
 
 **中文** ｜ [English](README.en.md)
 
-面向**相时阵（phase-time array）波束赋形**的文献索引：系统汇编 **{y0}–{y1}** 年间公开发表的 **{n}** 篇工作，统一给出**发表时间、首作者、所在层级（器件／阵列／算法／系统）、相时结构、延时实现方式、工作频段**与**已披露的硬件指标**，并附完整文献出处。
+面向**相时阵（phase-time array）波束赋形**的文献索引：系统汇编 **{y0}–{y1}** 年间公开发表的 **{n}** 篇工作，统一给出**发表时间、首作者、所在单位、所在层级（器件／阵列／算法／系统）、相时结构、延时实现方式、工作频段**与**已披露的硬件指标**，并附完整文献出处。
 
 本索引区分两类条目：**核心（core，{nc} 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，{nb} 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
 
@@ -480,6 +515,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 
 ```bash
 python tools/fetch_zotero.py     # 1. 从 Zotero 抓取最新元数据（或 --csv 指定导出文件）
+python tools/fetch_affiliations.py  # 1.5 抓取作者单位（OpenAlex）；单位有变动时才需重跑
 python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet -> data/pta.json
 python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / README.en.md
 python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
@@ -524,7 +560,7 @@ TEMPLATE_EN = """# Phase Time Array Beamforming: An Index
 
 [中文](README.md) ｜ **English**
 
-A literature index for **phase-time array beamforming**: **{n}** works published between **{y0}** and **{y1}**, each normalized to publication date, first author, hardware layer (device / array / algorithm / system), phase-time structure, delay implementation, operating band and the hardware metrics disclosed in the source, with a full citation.
+A literature index for **phase-time array beamforming**: **{n}** works published between **{y0}** and **{y1}**, each normalized to publication date, first author, first-author affiliation, hardware layer (device / array / algorithm / system), phase-time structure, delay implementation, operating band and the hardware metrics disclosed in the source, with a full citation.
 
 Entries come in two scopes: **core ({nc})** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background ({nb})** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
@@ -661,6 +697,7 @@ The data source is `data/pta.json`; rendering lives in `assets/app.js`. To add o
 
 ```bash
 python tools/fetch_zotero.py     # 1. fetch fresh metadata from Zotero (or --csv for an export)
+python tools/fetch_affiliations.py  # 1.5 fetch author affiliations from OpenAlex; rerun only when they change
 python tools/build_data.py       # 2. clean, dedupe, number, infer facets -> data/pta.json
 python tools/build_site.py       # 3. regenerate assets/data.js, README.md and README.en.md
 python tools/plot_figs.py        # 4. (optional) redraw both Chinese and English figures

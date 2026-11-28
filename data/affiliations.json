@@ -1,0 +1,4010 @@
+{
+ "source": "OpenAlex works API",
+ "generated": "2026-11-29",
+ "works": {
+  "10.1002/ett.70234": {
+   "title": "Near‐Field Beamforming for Terahertz Communications With NLG and Massive MIMO",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413739358",
+   "n_authors": 5,
+   "insts": [],
+   "first_raw": "Guangxi Power Grid Co., Ltd, Nanning, China"
+  },
+  "10.1007/s11277-025-11891-4": {
+   "title": "Delay-Phase Joint Optimization for Wideband Hybrid Precoding Massive MIMO Systems with Angular Spread",
+   "year": 2025,
+   "openalex": "https://openalex.org/W7117166470",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "SRM Institute of Science and Technology",
+     "cc": "IN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "SRM Institute of Science and Technology, Tiruchirappalli Campus, Tiruchirappalli, 621105, Tamilnadu, India"
+    },
+    {
+     "name": "M. Kumarasamy College of Engineering",
+     "cc": "IN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "M. Kumarasamy College of Engineering, Thalavapalayam, Karur, 639113, Tamilnadu, India"
+    }
+   ],
+   "first_raw": "SRM Institute of Science and Technology, Tiruchirappalli Campus, Tiruchirappalli, 621105, Tamilnadu, India"
+  },
+  "10.1007/s11432-025-4884-2": {
+   "title": "Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7155715621",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Purple Mountain Laboratories",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "raw": "Purple Mountain Laboratories, Nanjing, 211100, China"
+    },
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "School of Information Science and Engineering, Southeast University, Nanjing, 210096, China"
+    }
+   ],
+   "first_raw": "Purple Mountain Laboratories, Nanjing, 211100, China"
+  },
+  "10.1038/s41467-025-62854-z": {
+   "title": "Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integrated sensing and communication",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413140336",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 6,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China"
+  },
+  "10.1038/s41467-026-74485-z": {
+   "title": "Fully-connected microwave photonic multi-beamformer with fast beam-steering for broadband wireless communication",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7165122128",
+   "n_authors": 10,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "raw": "State Key Laboratory of Photonics and Communications, Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+     "name": "Huawei Technologies (China)",
+     "cc": "CN",
+     "type": "company",
+     "n": 3,
+     "first": false,
+     "raw": "Wireless Technology Laboratory, Centre Research Institute, Huawei Technologies Company, Ltd., Chengdu, China"
+    },
+    {
+     "name": "Huawei Technologies (Canada)",
+     "cc": "CA",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "raw": "Canada Research Center, Huawei Technologies Company Ltd., Ottawa, ON, Canada"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Photonics and Communications, Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1038/s41586-024-07075-y": {
+   "title": "Ultra-compact quasi-true time delay for boosting wireless channel capacity",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4392518008",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Cornell University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, Cornell University, Ithaca, NY, USA. bg373@cornell.edu"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, Cornell University, Ithaca, NY, USA. bg373@cornell.edu"
+  },
+  "10.1038/s44459-026-00026-1": {
+   "title": "Volumetric beam focusing: a new paradigm in extreme MIMO",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7147289374",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Vodafone Chair Mobile Communications Systems, TU Dresden, Dresden, 01062, Saxony, Germany"
+    },
+    {
+     "name": "Barkhausen Institut",
+     "cc": "DE",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "Barkhausen Institut, Dresden, 01187, Saxony, Germany"
+    }
+   ],
+   "first_raw": "Vodafone Chair Mobile Communications Systems, TU Dresden, Dresden, 01062, Saxony, Germany"
+  },
+  "10.1038/s44459-026-00058-7": {
+   "title": "Wireless wavefront shaping for non-coherent few-shot near-field localization",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7172429992",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Princeton University",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+  },
+  "10.1109/access.2022.3188992": {
+   "title": "Photonic Beamforming for 5G and Beyond: A Review of True Time Delay Devices Enabling Ultra-Wideband Beamforming for mmWave Communications",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4285049213",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "The Ohio State University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, ElectroScience Laboratory, The Ohio State University, Columbus, OH, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, ElectroScience Laboratory, The Ohio State University, Columbus, OH, USA"
+  },
+  "10.1109/access.2022.3190418": {
+   "title": "Joint Phase-Time Arrays: A Paradigm for Frequency-Dependent Analog Beamforming in 6G",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4285019080",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "University of Southern California",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Ming Hsieh Department of Electrical and Computer Engineering, University of Southern California, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+  },
+  "10.1109/access.2022.3200334": {
+   "title": "Extending Uplink Coverage of mmWave and Terahertz Systems Through Joint Phase-Time Arrays",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4292347993",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "North Carolina State University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "ECE Department, North Carolina State University, Raleigh, NC, USA"
+    },
+    {
+     "name": "Samsung (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "raw": "Advanced Communications Research Center, Samsung Research, Seoul, South Korea"
+    },
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "raw": "Advanced Communications Research Center, Samsung Research, Seoul, South Korea"
+    }
+   ],
+   "first_raw": "Standards and Mobility Innovation Laboratory, Samsung Research America, Plano, TX, USA"
+  },
+  "10.1109/access.2026.3722212": {
+   "title": "Two-Stage High-Resolution AoA Estimation With Rainbow Beams",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7202130813",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Sejong University",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Sejong University, Seoul, Republic of Korea"
+    }
+   ],
+   "first_raw": "Sejong University, Seoul, Republic of Korea"
+  },
+  "10.1109/acp/poem59049.2023.10369780": {
+   "title": "Optical True Time Delay Compensation Network-Based Beam Tracking for THz Massive MIMO Systems",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4390485822",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "raw": "School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+    },
+    {
+     "name": "Guangdong University of Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Information Engineering, Guangdong University of Technology, Guangzhou, China"
+    }
+   ],
+   "first_raw": "School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+  },
+  "10.1109/auteee62881.2024.10869754": {
+   "title": "3-D Hybrid Beamforming Based on Time Delay Compensation Network",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4407477377",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Beijing University of Posts and Telecommunications",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Beijing University of Posts and Telecommunications,Beijing,China"
+    }
+   ],
+   "first_raw": "Beijing University of Posts and Telecommunications,Beijing,China"
+  },
+  "10.1109/cama56352.2022.10002553": {
+   "title": "A Simple Ultra-Wideband Transmit-Array With True Time Delay Lines",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4313556227",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Shenzhen University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Shenzhen University,College of Electronics and Information Engineering,Shenzhen,China"
+    }
+   ],
+   "first_raw": "Shenzhen University,College of Electronics and Information Engineering,Shenzhen,China"
+  },
+  "10.1109/cicc60959.2024.10528972": {
+   "title": "A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigation for Wideband Beamforming/Spatial-Nulling",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4396918190",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "ETH Zurich",
+     "cc": "CH",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "ETH Zurich, Zurich, Switzerland"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Georgia Institute of Technology, Atlanta, GA"
+    }
+   ],
+   "first_raw": "ETH Zurich, Zurich, Switzerland"
+  },
+  "10.1109/cicc63670.2025.10983769": {
+   "title": "Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with Millimeter Wave Testbed for Applications in Radar Systems",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4410492353",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of California,Los Angeles,USA"
+    },
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "Washington State University,USA"
+    }
+   ],
+   "first_raw": "University of California,Los Angeles,USA"
+  },
+  "10.1109/comcas58210.2024.10666249": {
+   "title": "Investigating the Bistatic Sensing Capability of a Broadcasting 5G-NR BS and a True-Time-Delay Array UE",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4402630263",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of Twente",
+     "cc": "NL",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "University of Twente,EEMCS,Enschede,the Netherlands"
+    },
+    {
+     "name": "KU Leuven",
+     "cc": "BE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "KU Leuven,ESAT,Leuven,Belgium"
+    }
+   ],
+   "first_raw": "University of Twente,EEMCS,Enschede,the Netherlands"
+  },
+  "10.1109/globecom38437.2019.9014304": {
+   "title": "Delay-Phase Precoding for THz Massive MIMO with Beam Split",
+   "year": 2019,
+   "openalex": "https://openalex.org/W3010025739",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Beijing National Research Center for Information Science and Technology, Tsinghua University, Beijing, China"
+  },
+  "10.1109/globecom54140.2023.10437220": {
+   "title": "Structured Two-Stage True-Time-Delay Array Code book Design for Multi - User Data Communication",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4392152306",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+    }
+   ],
+   "first_raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+  },
+  "10.1109/globecom54140.2023.10437313": {
+   "title": "Delay-Phase Precoding to Alleviate Beam Defocus Effect for Circular Arrays",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4392152765",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist),Department of Electronic Engineering,Beijing,China,100084"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist),Department of Electronic Engineering,Beijing,China,100084"
+    }
+   ],
+   "first_raw": "Tsinghua University, Beijing National Research Center for Information Science and Technology (BNRist),Department of Electronic Engineering,Beijing,China,100084"
+  },
+  "10.1109/icassp49357.2023.10094643": {
+   "title": "Joint Millimeter-Wave AoD and AoA Estimation Using one OFDM Symbol and Frequency-Dependent Beams",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4372260028",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of California,Los Angeles Electrical and Computer Engineering Department"
+    }
+   ],
+   "first_raw": "University of California,Los Angeles Electrical and Computer Engineering Department"
+  },
+  "10.1109/icassp55912.2026.11464689": {
+   "title": "Near-Field Wideband Beamforming for ISAC via Algorithm Unrolling",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7155097323",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Aalto University",
+     "cc": "FI",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Aalto University,Department of Information and Communications Engineering,Espoo,Finland"
+    }
+   ],
+   "first_raw": "Aalto University,Department of Information and Communications Engineering,Espoo,Finland"
+  },
+  "10.1109/icc42927.2021.9500385": {
+   "title": "Propagation Measurements and Path Loss Models for sub-THz in Urban Microcells",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3134821084",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "New York University",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "NYU WIRELESS, NYU Tandon School of Engineering, Brooklyn, NY"
+    }
+   ],
+   "first_raw": "NYU WIRELESS, NYU Tandon School of Engineering, Brooklyn, NY"
+  },
+  "10.1109/icc45855.2022.9839132": {
+   "title": "Joint Delay and Phase Precoding Under True-Time Delay Constraints for THz Massive MIMO",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4290973906",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of Kansas",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of Kansas,Department of Electrical Engineering and Computer Science,Lawrence,USA,KS 66045"
+    }
+   ],
+   "first_raw": "University of Kansas,Department of Electrical Engineering and Computer Science,Lawrence,USA,KS 66045"
+  },
+  "10.1109/icc51166.2024.10622779": {
+   "title": "Custom Over-the-air Scalable mmWave Testbed for Fast TTD-Based Rainbow Beam Training",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4402159457",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University,WA,USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles,CA,USA"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering and Computer Science, Washington State University,WA,USA"
+  },
+  "10.1109/icc52391.2025.11161602": {
+   "title": "Hybrid True-Time-Delay Array-Based Subband Beam Design for Multi-User Data Communication",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4414539277",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+    }
+   ],
+   "first_raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+  },
+  "10.1109/iccc65529.2025.11149018": {
+   "title": "CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam Radar",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4414117127",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Shanghai Jiao Tong University,Dept. of Electronic Engineering,Shanghai,China"
+    }
+   ],
+   "first_raw": "Shanghai Jiao Tong University,Dept. of Electronic Engineering,Shanghai,China"
+  },
+  "10.1109/iccworkshops50388.2021.9473600": {
+   "title": "End-to-end 140 GHz Wireless Link Demonstration with Fully-Digital Beamformed System",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3183085656",
+   "n_authors": 14,
+   "insts": [
+    {
+     "name": "Samsung (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 3,
+     "first": false,
+     "raw": "Samsung Research, Samsung Electronics, Seoul, South Korea"
+    },
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 3,
+     "first": false,
+     "raw": "Samsung Research, Samsung Electronics, Seoul, South Korea"
+    },
+    {
+     "name": "University of California, Santa Barbara",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "University of California, Santa Barbara, CA, USA"
+    }
+   ],
+   "first_raw": "Samsung Research America, Plano, TX, USA"
+  },
+  "10.1109/icnc59896.2024.10556361": {
+   "title": "Fast Frequency-Direction Mapping Design for Data Communication With True-Time-Delay Array Architecture",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4399882562",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+    }
+   ],
+   "first_raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+  },
+  "10.1109/icoin63865.2025.10993167": {
+   "title": "Direction of Arrival Estimation Through Joint Phase-Time Arrays",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4410359051",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of Electro-Communications",
+     "cc": "JP",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "The University of Electro-Communications, 1-5-1 Chofugaoka, Chofu-shi,Advanced Wireless & Communication Research Center (AWCC),Tokyo,Japan"
+    }
+   ],
+   "first_raw": "The University of Electro-Communications, 1-5-1 Chofugaoka, Chofu-shi,Advanced Wireless & Communication Research Center (AWCC),Tokyo,Japan"
+  },
+  "10.1109/icvadv63329.2025.10961432": {
+   "title": "Delay-Phase Optimization for Hybrid Precoding in WideBand Massive MIMO System*",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4409660674",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "M. Kumarasamy College of Engineering",
+     "cc": "IN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "M.Kumarasamy College of Engineering,Department of Electronics and Communication Engineering,Karur,Tamilnadu,India,639113"
+    }
+   ],
+   "first_raw": "M.Kumarasamy College of Engineering,Department of Electronics and Communication Engineering,Karur,Tamilnadu,India,639113"
+  },
+  "10.1109/ieeeconf44664.2019.9048885": {
+   "title": "Wideband Millimeter-Wave Beam Training with True-Time-Delay Array Architecture",
+   "year": 2019,
+   "openalex": "https://openalex.org/W2993361693",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+    }
+   ],
+   "first_raw": "University of California,Department of Electrical and Computer Engineering,Los Angeles"
+  },
+  "10.1109/ieeeconf60004.2024.10942922": {
+   "title": "Beamforming with Joint Phase and Time Array: System Design, Prototyping and Performance",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4409156982",
+   "n_authors": 7,
+   "insts": [],
+   "first_raw": "Samsung Research America,Standards and Mobility Innovation Laboratory,Plano,TX,USA,75024"
+  },
+  "10.1109/ieeeconf60004.2024.10942936": {
+   "title": "Near-Field Beam Training with Analog Extremely Large True-Time-Delay Arrays: (Invited Paper)",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4409156487",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of California,Electrical and Computer Engineering Department,Los Angeles"
+    },
+    {
+     "name": "Tampere University",
+     "cc": "FI",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Tampere Wireless Research Center, Tampere University,Department of Electrical Engineering,Finland"
+    },
+    {
+     "name": "University of Tampere",
+     "cc": "FI",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Tampere Wireless Research Center, Tampere University,Department of Electrical Engineering,Finland"
+    }
+   ],
+   "first_raw": "University of California,Electrical and Computer Engineering Department,Los Angeles"
+  },
+  "10.1109/ieeeconf67917.2025.11443660": {
+   "title": "Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility",
+   "year": 2025,
+   "openalex": "https://openalex.org/W7140873097",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "University of California,Electrical and Computer Engineering Department,Los Angeles"
+    }
+   ],
+   "first_raw": "University of California,Electrical and Computer Engineering Department,Los Angeles"
+  },
+  "10.1109/imsrftt43070.2026.11602475": {
+   "title": "A 0.14-mm 2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Lines Covering 52.8ps for 5G/B5G Carrier Aggregation",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7168379827",
+   "n_authors": 11,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 10,
+     "first": true,
+     "raw": "Shanghai Jiao Tong University,State Key Laboratory of Radio Frequency Heterogeneous Integration,China"
+    },
+    {
+     "name": "Hebei Semiconductor Research Institute",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "Hebei Semiconductor Research Institute,National Key Laboratory of Solid-State Microwave Devices and Circuits,China"
+    }
+   ],
+   "first_raw": "Shanghai Jiao Tong University,State Key Laboratory of Radio Frequency Heterogeneous Integration,China"
+  },
+  "10.1109/infocom53939.2023.10229065": {
+   "title": "mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Networks",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4386243258",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of California San Diego",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of California San Diego, La Jolla, CA"
+    }
+   ],
+   "first_raw": "University of California San Diego, La Jolla, CA"
+  },
+  "10.1109/isscc19947.2020.9063006": {
+   "title": "4.1 A 39GHz-Band CMOS 16-Channel Phased-Array Transceiver IC with a Companion Dual-Stream IF Transceiver IC for 5G NR Base-Station Applications",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3016052205",
+   "n_authors": 34,
+   "insts": [
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 34,
+     "first": true,
+     "raw": "Samsung Electronics, Suwon, Korea"
+    }
+   ],
+   "first_raw": "Samsung Electronics, Suwon, Korea"
+  },
+  "10.1109/iwcmc61514.2024.10592328": {
+   "title": "Multicarrier Waveform Design for mmWave/THz Integrated Sensing and Communication",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4400728621",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "raw": "Tsinghua University,Beijing National Research Center for Information Science and Technology,Department of Electronic Engineering,Beijing,China,100080"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Tsinghua University,Beijing National Research Center for Information Science and Technology,Department of Electronic Engineering,Beijing,China,100080"
+    },
+    {
+     "name": "Beijing Institute of Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Beijing Institute of Technology,MIIT Key Laboratory of Complex-Field Intelligent Sensing,Beijing,China,100081"
+    },
+    {
+     "name": "ZTE (China)",
+     "cc": "CN",
+     "type": "company",
+     "n": 2,
+     "first": false,
+     "raw": "Wireless and Computing Research Institute, ZTE Corporation,Beijing,China,100029"
+    }
+   ],
+   "first_raw": "Tsinghua University,Beijing National Research Center for Information Science and Technology,Department of Electronic Engineering,Beijing,China,100080"
+  },
+  "10.1109/iwem65640.2025.11167932": {
+   "title": "Calibration for Multibeam Time-Modulated Array Antenna with Low Sidelobe Levels",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4414500606",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Nanjing Normal University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "School of Electrical & Automation Engineering, Nanjing Normal University,Nanjing,China"
+    },
+    {
+     "name": "Nanjing University of Science and Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "School of Electronic and Optical Engineering, Nanjing University of Scince & Technology,Nanjing,China"
+    }
+   ],
+   "first_raw": "School of Electrical & Automation Engineering, Nanjing Normal University,Nanjing,China"
+  },
+  "10.1109/jcs61227.2024.10646302": {
+   "title": "Angle-of-Departure Estimation Algorithms for True-Time-Delay Antenna Arrays with Software-Defined Radio",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4402191404",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Technische Universität,Vodafone Chair Mobile Communications Systems,Dresden,Germany"
+    }
+   ],
+   "first_raw": "Technische Universität,Vodafone Chair Mobile Communications Systems,Dresden,Germany"
+  },
+  "10.1109/jiot.2025.3585829": {
+   "title": "Initial Access Design for Millimeter Wave IoT Networks Based on Rainbow Link Protocol",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4411995850",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Electrical and Computer Engineering Department, University of California at Los Angeles, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "Electrical and Computer Engineering Department, University of California at Los Angeles, Los Angeles, CA, USA"
+  },
+  "10.1109/jiot.2026.3750730": {
+   "title": "TTD-assisted Hybrid Beamfocusing for Near-Field Wideband Integrated Sensing and Communication",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7225304549",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Asian Institute of Technology",
+     "cc": "TH",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Asian Institute of Technology"
+    },
+    {
+     "name": "Guangxi University of Foreign Languages",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Guangxi University of Foreign Languages, Nanning, China"
+    },
+    {
+     "name": "Guangxi University of Finance and Economics",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Guangxi University of Finance and Economics, Nanning, China"
+    }
+   ],
+   "first_raw": "Asian Institute of Technology"
+  },
+  "10.1109/jproc.2016.2515122": {
+   "title": "True Time Delay in Phased Arrays",
+   "year": 2016,
+   "openalex": "https://openalex.org/W2277196941",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Tel Aviv University",
+     "cc": "IL",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Sch. of Electr. Eng., Tel Aviv Univ., Tel Aviv, Israel"
+    }
+   ],
+   "first_raw": "Elta Syst. Inc., Ashdod, Israel"
+  },
+  "10.1109/jsac.2020.3000876": {
+   "title": "A Dynamic Array-of-Subarrays Architecture and Hybrid Precoding Algorithms for Terahertz Wireless Communications",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3034646744",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Terahertz Wireless Communications (TWC) Laboratory, University of Michigan-Shanghai Jiao Tong University Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+     "name": "UNSW Sydney",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, Australia"
+    }
+   ],
+   "first_raw": "Terahertz Wireless Communications (TWC) Laboratory, University of Michigan-Shanghai Jiao Tong University Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/jsac.2021.3071817": {
+   "title": "Wideband Beam Tracking in THz Massive MIMO Systems",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3154003107",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Tsinghua University, Beijing, China"
+    }
+   ],
+   "first_raw": "Tsinghua University, Beijing, China"
+  },
+  "10.1109/jsac.2021.3071818": {
+   "title": "SS-OFDMA: Spatial-Spread Orthogonal Frequency Division Multiple Access for Terahertz Networks",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3156097243",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of Michigan–Shanghai Jiao Tong University Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "University of Michigan–Shanghai Jiao Tong University Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/jsac.2021.3071822": {
+   "title": "Wideband Beamforming for Hybrid Massive MIMO Terahertz Communications",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3154707999",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Beijing Institute of Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electrical and Electronic Engineering, Imperial College London, London, UK"
+    },
+    {
+     "name": "State Key Laboratory of Intelligent Technology and Systems",
+     "cc": "CN",
+     "type": "facility",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electrical and Electronic Engineering, Imperial College London, London, UK"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electrical and Electronic Engineering, Imperial College London, London, UK"
+    },
+    {
+     "name": "Imperial College London",
+     "cc": "GB",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electrical and Electronic Engineering, Imperial College London, London, UK"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electrical and Electronic Engineering, Imperial College London, London, UK"
+    }
+   ],
+   "first_raw": "Department of Electrical and Electronic Engineering, Imperial College London, London, UK"
+  },
+  "10.1109/jsac.2021.3071851": {
+   "title": "Channel Estimation and Hybrid Combining for Wideband Terahertz Massive MIMO Systems",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3129205268",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Universitat Pompeu Fabra",
+     "cc": "ES",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Information and Communication Technologies, Pompeu Fabra University, Barcelona, Spain"
+    },
+    {
+     "name": "Queen's University Belfast",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "Institute of Electronics, Communications and Information Technology (ECIT), Queen’s University Belfast, Belfast, U.K"
+    }
+   ],
+   "first_raw": "Department of Information and Communication Technologies, Pompeu Fabra University, Barcelona, Spain"
+  },
+  "10.1109/jsac.2022.3143261": {
+   "title": "Rainbow-Link: Beam-Alignment-Free and Grant-Free mmW Multiple Access Using True-Time-Delay Array",
+   "year": 2022,
+   "openalex": "https://openalex.org/W3197364948",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Electrical and Computer Engineering Department, University of California at Los Angeles, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "Electrical and Computer Engineering Department, University of California at Los Angeles, Los Angeles, CA, USA"
+  },
+  "10.1109/jsac.2022.3196090": {
+   "title": "Energy-Efficient Dynamic-Subarray With Fixed True-Time-Delay Design for Terahertz Wideband Hybrid Beamforming",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4293768949",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Terahertz Wireless Communications (TWC) Laboratory, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+     "name": "UNSW Sydney",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, NSW, Australia"
+    }
+   ],
+   "first_raw": "Terahertz Wireless Communications (TWC) Laboratory, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/jsac.2025.3531538": {
+   "title": "Radar Rainbow Beams for Wideband mmWave Communication: Beam Training and Tracking",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4406611005",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Institute for Digital Communications, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Erlangen, Germany"
+    },
+    {
+     "name": "University of British Columbia",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, The University of British Columbia, Vancouver, BC, Canada"
+    },
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "National Mobile Communications Research Laboratory, Southeast University, Nanjing, China"
+    }
+   ],
+   "first_raw": "Institute for Digital Communications, Friedrich-Alexander-Universität Erlangen-Nürnberg (FAU), Erlangen, Germany"
+  },
+  "10.1109/jsac.2025.3536503": {
+   "title": "Exploiting Beam Split Effect on Wideband Beam Alignment: A Deep Unfolding Based Posterior Matching Approach",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4406983162",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Wuhan University",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "School of Electronic Information, Wuhan University, Wuhan, China"
+    },
+    {
+     "name": "Shenzhen Research Institute of Big Data",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Shenzhen Research Institute of Big Data, Shenzhen, China"
+    }
+   ],
+   "first_raw": "School of Electronic Information, Wuhan University, Wuhan, China"
+  },
+  "10.1109/jsac.2025.3536557": {
+   "title": "Next Generation Advanced Transceiver Technologies for 6G and Beyond",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4406948532",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Southern University of Science and Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "raw": "Department of Electronic and Electrical Engineering, Southern University of Science and Technology, Shenzhen, China"
+    },
+    {
+     "name": "Zhejiang University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "College of Information Science and Electronic Engineering, Zhejiang University, Hangzhou, China"
+    },
+    {
+     "name": "Queen Mary University of London",
+     "cc": "GB",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Hong Kong, China"
+    },
+    {
+     "name": "University of Hong Kong",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Hong Kong, China"
+    },
+    {
+     "name": "Centre National de la Recherche Scientifique",
+     "cc": "FR",
+     "type": "government",
+     "n": 1,
+     "first": false,
+     "raw": "Université Paris-Saclay, CNRS, CentraleSupélec, Laboratoire des Signaux et Systèmes, 3 Rue Joliot-Curie, Gif-sur-Yvette, France"
+    },
+    {
+     "name": "Université Paris-Saclay",
+     "cc": "FR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Université Paris-Saclay, CNRS, CentraleSupélec, Laboratoire des Signaux et Systèmes, 3 Rue Joliot-Curie, Gif-sur-Yvette, France"
+    },
+    {
+     "name": "Laboratoire des signaux et systèmes",
+     "cc": "FR",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "Université Paris-Saclay, CNRS, CentraleSupélec, Laboratoire des Signaux et Systèmes, 3 Rue Joliot-Curie, Gif-sur-Yvette, France"
+    },
+    {
+     "name": "CentraleSupélec",
+     "cc": "FR",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "Université Paris-Saclay, CNRS, CentraleSupélec, Laboratoire des Signaux et Systèmes, 3 Rue Joliot-Curie, Gif-sur-Yvette, France"
+    },
+    {
+     "name": "Bilkent University",
+     "cc": "TR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronics Engineering, Bilkent University, Ankara, Türkiye"
+    },
+    {
+     "name": "The Ohio State University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, the Department of Computer Science and Engineering, and, Department of Integrated Systems Engineering, The Ohio State University, Columbus, OH, USA"
+    },
+    {
+     "name": "University of California, Irvine",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Center for Pervasive Communications and Computing, University of California at Irvine, Irvine, CA, USA"
+    }
+   ],
+   "first_raw": "Department of Electronic and Electrical Engineering, Southern University of Science and Technology, Shenzhen, China"
+  },
+  "10.1109/jssc.2019.2894357": {
+   "title": "A 1-GHz 16-Element Four-Beam True-Time-Delay Digital Beamformer",
+   "year": 2019,
+   "openalex": "https://openalex.org/W2913917836",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of Michigan",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA"
+    },
+    {
+     "name": "Broadcom (United States)",
+     "cc": "US",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "raw": "Broadcom Corporation, Irvine, CA, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical Engineering and Computer Science, University of Michigan, Ann Arbor, MI, USA"
+  },
+  "10.1109/jssc.2019.2899734": {
+   "title": "A 28-GHz CMOS Phased-Array Transceiver Based on LO Phase-Shifting Architecture With Gain Invariant Phase Tuning for 5G New Radio",
+   "year": 2019,
+   "openalex": "https://openalex.org/W2922196175",
+   "n_authors": 23,
+   "insts": [
+    {
+     "name": "Tokyo Institute of Technology",
+     "cc": "JP",
+     "type": "education",
+     "n": 18,
+     "first": true,
+     "raw": "Tokyo Institute of Technology, Tokyo, Japan"
+    },
+    {
+     "name": "NEC (Japan)",
+     "cc": "JP",
+     "type": "company",
+     "n": 5,
+     "first": false,
+     "raw": "NEC Corporation, Kawasaki, Japan"
+    }
+   ],
+   "first_raw": "Tokyo Institute of Technology, Tokyo, Japan"
+  },
+  "10.1109/jssc.2021.3063658": {
+   "title": "A Full-Duplex Receiver With True-Time-Delay Cancelers Based on Switched-Capacitor-Networks Operating Beyond the Delay–Bandwidth Limit",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3137062190",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Columbia University",
+     "cc": "US",
+     "type": "education",
+     "n": 7,
+     "first": true,
+     "raw": "Columbia University, New York, NY, USA"
+    },
+    {
+     "name": "Yale University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Columbia University, New York, NY, USA"
+    }
+   ],
+   "first_raw": "Columbia University, New York, NY, USA"
+  },
+  "10.1109/jssc.2021.3115407": {
+   "title": "THz Prism: One-Shot Simultaneous Localization of Multiple Wireless Nodes With Leaky-Wave THz Antennas and Transceivers in CMOS",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3207361103",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Princeton University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+    },
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, University of Michigan–Shanghai Jiao Tong University Joint Institute (UM-SJTU JI), Shanghai, China"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+  },
+  "10.1109/jssc.2022.3167431": {
+   "title": "A Commutated-LC RF Broadband Delay Circuit",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4293219748",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of Illinois Urbana-Champaign",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, University of Illinois at Urbana–Champaign, Champaign, IL, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, University of Illinois at Urbana–Champaign, Champaign, IL, USA"
+  },
+  "10.1109/jssc.2022.3178798": {
+   "title": "Multi-Mode Spatial Signal Processor With Rainbow-Like Fast Beam Training and Wideband Communications Using True-Time-Delay Arrays",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4221155487",
+   "n_authors": 10,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 7,
+     "first": true,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+  },
+  "10.1109/jssc.2023.3237462": {
+   "title": "A Reconfigurable Phase-Time Array Transmitter Achieving Keyless Secured Transmission and Multi-Receiver Localization for Low-Latency Joint Communication and Sensing",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4318038621",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Georgia Institute of Technology",
+     "cc": "US",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "raw": "School of Electrical and Computer Engineering, Georgia Institute of Technology, Atlanta, GA, USA"
+    }
+   ],
+   "first_raw": "School of Electrical and Computer Engineering, Georgia Institute of Technology, Atlanta, GA, USA"
+  },
+  "10.1109/jssc.2023.3257545": {
+   "title": "A 0.2–2 GHz Time-Interleaved Multistage Switched-Capacitor Delay Element Achieving 2.55–448.6 ns Programmable Delay Range and 330 ns/mm2 Area Efficiency",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4361990424",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Sandia National Laboratories",
+     "cc": "US",
+     "type": "facility",
+     "n": 6,
+     "first": true,
+     "raw": "Sandia National Laboratories, Albuquerque, NM, USA"
+    }
+   ],
+   "first_raw": "Sandia National Laboratories, Albuquerque, NM, USA"
+  },
+  "10.1109/jssc.2025.3546958": {
+   "title": "A TTD-Based Fast Precise Localization Enabled by Passive-Active Signal Combiner With Negative-Capacitance Stabilized RAMP",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4408564697",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+    },
+    {
+     "name": "Southern University of Science and Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Microelectronics, Southern University of Science and Technology (SUSTech), Shenzhen, China"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+  },
+  "10.1109/jssc.2025.3590509": {
+   "title": "A 3–5.5 GHz Compact, Power-Efficient, Switched LC Delay-Line With 0.2–1.1 ns Delay Range",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413319079",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Indian Institute of Technology Kanpur",
+     "cc": "IN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electrical Engineering, Indian Institute of Technology Kanpur, Kanpur, India"
+    }
+   ],
+   "first_raw": "Department of Electrical Engineering, Indian Institute of Technology Kanpur, Kanpur, India"
+  },
+  "10.1109/lcomm.2021.3117900": {
+   "title": "Millimeter Wave and Terahertz Urban Microcell Propagation Measurements and Models",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3201994159",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "New York University",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "NYU WIRELESS, NYU Tandon School of Engineering, Brooklyn, NY, USA"
+    }
+   ],
+   "first_raw": "NYU WIRELESS, NYU Tandon School of Engineering, Brooklyn, NY, USA"
+  },
+  "10.1109/lcomm.2024.3451696": {
+   "title": "Cross Near- and Far-Field Beamforming for Wideband Multi-User Terahertz Communications",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4401991142",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+    }
+   ],
+   "first_raw": "School of Information and Communication Engineering, University of Electronic Science and Technology of China, Chengdu, China"
+  },
+  "10.1109/lcomm.2025.3553763": {
+   "title": "Optimizing TTD-Based Wideband Hybrid Beamforming for Energy-Efficient Wireless Power Transfer",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4408703287",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "University of Oulu",
+     "cc": "FI",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Centre for Wireless Communications, University of Oulu, Oulu, Finland"
+    }
+   ],
+   "first_raw": "Centre for Wireless Communications, University of Oulu, Oulu, Finland"
+  },
+  "10.1109/lcomm.2026.3740964": {
+   "title": "Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Links",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7220707237",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Phenikaa University",
+     "cc": "VN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Phenikaa University, Hanoi, Vietnam"
+    }
+   ],
+   "first_raw": "Phenikaa University, Hanoi, Vietnam"
+  },
+  "10.1109/lwc.2020.2974468": {
+   "title": "THzPrism: Frequency-Based Beam Spreading for Terahertz Communication Systems",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3008131863",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of Michigan–Shanghai Jiao Tong University Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "University of Michigan–Shanghai Jiao Tong University Joint Institute, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/lwc.2022.3233566": {
+   "title": "Deep Learning of Near Field Beam Focusing in Terahertz Wideband Massive MIMO Systems",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4313478248",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Arizona State University",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA"
+    }
+   ],
+   "first_raw": "School of Electrical, Computer and Energy Engineering, Arizona State University, Tempe, AZ, USA"
+  },
+  "10.1109/lwc.2025.3536801": {
+   "title": "Beam Squint Reduction by Combining Phased Subarrays With True Time Delays in Baseband",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4406982837",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Vodafone Chair Mobile Communications Systems, Technische Universität Dresden, Dresden, Germany"
+    }
+   ],
+   "first_raw": "Vodafone Chair Mobile Communications Systems, Technische Universität Dresden, Dresden, Germany"
+  },
+  "10.1109/lwc.2025.3605391": {
+   "title": "Cramér-Rao Bound Optimization for Near-Field Wideband ISAC: Delay-Phase Precoding for Beam Squint Mitigation",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413926121",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Harbin Institute of Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Information Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
+    },
+    {
+     "name": "Tongji University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "College of Electronic and Information Engineering, State Key Laboratory of High-Speed Maglev Transportation Technology, Shanghai Institute of Intelligent Science and Technology, Tongji University, Shanghai, China"
+    },
+    {
+     "name": "Guangxi Normal University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Guangxi Key Laboratory of Brain-inspired Computing and Intelligent Chips, School of Electronic and Information Engineering, Guangxi Normal University, Guilin, China"
+    }
+   ],
+   "first_raw": "School of Information Science and Technology, Harbin Institute of Technology (Shenzhen), Shenzhen, China"
+  },
+  "10.1109/lwc.2026.3651742": {
+   "title": "Frequency-Dependent Beamforming and Beam Training for XL-MIMO With Practical TTDs",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7123337314",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Vodafone Chair for Mobile Communications Systems, Technische Universität Dresden, Dresden, Germany"
+    }
+   ],
+   "first_raw": "Vodafone Chair for Mobile Communications Systems, Technische Universität Dresden, Dresden, Germany"
+  },
+  "10.1109/lwc.2026.3671452": {
+   "title": "SPOT: Single-Shot Positioning via Trainable Near-Field Rainbow Beamforming",
+   "year": 2026,
+   "openalex": "https://openalex.org/W4416344452",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/lwc.2026.3706723": {
+   "title": "Deep Learning-Based TTD Hybrid Beamforming for Wideband Near-Field UCA Systems",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7165767459",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Beijing University of Posts and Telecommunications",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Beijing Key Laboratory of State Networking and Switching Technology, Beijing University of Posts and Telecommunications, Beijing, China"
+    },
+    {
+     "name": "State Key Laboratory of Networking and Switching Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "raw": "Beijing Key Laboratory of State Networking and Switching Technology, Beijing University of Posts and Telecommunications, Beijing, China"
+    }
+   ],
+   "first_raw": "Beijing Key Laboratory of State Networking and Switching Technology, Beijing University of Posts and Telecommunications, Beijing, China"
+  },
+  "10.1109/mcas.2022.3214408": {
+   "title": "Wideband Beamforming With Rainbow Beam Training Using Reconfigurable True-Time-Delay Arrays for Millimeter-Wave Wireless [Feature]",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4316661277",
+   "n_authors": 14,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 10,
+     "first": true,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+  },
+  "10.1109/mcom.001.2400677": {
+   "title": "Joint Phase Time Array: Opportunities, Challenges, and System Design Considerations",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4414798985",
+   "n_authors": 4,
+   "insts": [],
+   "first_raw": "Samsung Research America,USA"
+  },
+  "10.1109/mcom.001.2600104": {
+   "title": "Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Applications, and Technical Challenges",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7167575418",
+   "n_authors": 7,
+   "insts": [],
+   "first_raw": ""
+  },
+  "10.1109/mcom.011.2100195": {
+   "title": "Terahertz Wireless Communications for 2030 and Beyond: A Cutting-Edge Frontier",
+   "year": 2021,
+   "openalex": "https://openalex.org/W4206478251",
+   "n_authors": 8,
+   "insts": [
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of Electricronic Science and Technology of China"
+    },
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Shanghai Jiao Tong University"
+    },
+    {
+     "name": "Zhejiang University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Zhejiang University"
+    },
+    {
+     "name": "Huawei Technologies (China)",
+     "cc": "CN",
+     "type": "company",
+     "n": 2,
+     "first": false,
+     "raw": "Huawei Technologies"
+    }
+   ],
+   "first_raw": "University of Electricronic Science and Technology of China"
+  },
+  "10.1109/mcom.2018.1701051": {
+   "title": "Spatial-Wideband Effect in Massive MIMO with Application in mmWave Systems",
+   "year": 2018,
+   "openalex": "https://openalex.org/W2888283726",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Tsinghua University"
+    },
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Southeast University, Nanjing"
+    },
+    {
+     "name": "Osaka Prefecture University",
+     "cc": "JP",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Osaka Prefecture University"
+    },
+    {
+     "name": "Georgia Institute of Technology",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Georgia Institute of Technology"
+    },
+    {
+     "name": "New York University",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "New York University"
+    }
+   ],
+   "first_raw": "Tsinghua University"
+  },
+  "10.1109/metamaterials65622.2025.11174193": {
+   "title": "Nonreciprocal Magnetless Phased-Array Antenna with Decoupled Beam Scanning",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4414539330",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of Toronto",
+     "cc": "CA",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of Toronto,Department of Electrical & Computer Engineering,Toronto,Canada,M5S 3G4"
+    }
+   ],
+   "first_raw": "University of Toronto,Department of Electrical & Computer Engineering,Toronto,Canada,M5S 3G4"
+  },
+  "10.1109/mmm.2024.3517545": {
+   "title": "A Review of True Time Delay-Based Beamforming and Analysis of Some Practical Implications",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413966927",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Indian Institute of Technology Dharwad",
+     "cc": "IN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electrical, Electronics, and Communication Engineering, Indian Institute of Technology Dharwad, Dharwad, India"
+    }
+   ],
+   "first_raw": "Department of Electrical, Electronics, and Communication Engineering, Indian Institute of Technology Dharwad, Dharwad, India"
+  },
+  "10.1109/msp.2024.3496396": {
+   "title": "Wideband Near-Field Integrated Sensing and Communications: A hybrid precoding perspective",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4408697683",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Beihang University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "School of Electronic and Information Engineering, Beihang University, Beijing, China"
+    },
+    {
+     "name": "Beijing University of Posts and Telecommunications",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Intelligent Engineering and Automation, Beijing University of Posts and Telecommunications, Beijing, China"
+    },
+    {
+     "name": "Villanova University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Center for Advanced Communications, Villanova University, Villanova, PA, USA"
+    },
+    {
+     "name": "Technische Universität Darmstadt",
+     "cc": "DE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Signal Processing Group, Technische Universität Darmstadt, Darmstadt, Germany"
+    }
+   ],
+   "first_raw": "School of Electronic and Information Engineering, Beihang University, Beijing, China"
+  },
+  "10.1109/mwc.007.2100530": {
+   "title": "Beam Squint in Ultra-Wideband mmWave Systems: RF Lens Array vs. Phase-Shifter-Based Array",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4200629446",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Yonsei University",
+     "cc": "KR",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Yonsei University, Korea"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Tsinghua University, China"
+    },
+    {
+     "name": "University College London",
+     "cc": "GB",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "University College London, UK"
+    }
+   ],
+   "first_raw": "Yonsei University, Korea"
+  },
+  "10.1109/mwc.2026.3680867": {
+   "title": "Beam Squint Mitigation in Wideband Hybrid Beamformers: Full-TTD, Sparse-TTD, or Non-TTD?",
+   "year": 2026,
+   "openalex": "https://openalex.org/W4414683978",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "University of Oulu",
+     "cc": "FI",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "University of Oulu, Oulu, Finland"
+    },
+    {
+     "name": "Payame Noor University",
+     "cc": "IR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Payame Noor University (PNU), Tehran, Iran"
+    },
+    {
+     "name": "Yazd University",
+     "cc": "IR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Yazd University, Yazd, Iran"
+    }
+   ],
+   "first_raw": "University of Oulu, Oulu, Finland"
+  },
+  "10.1109/ojcoms.2026.3651840": {
+   "title": "TTD-Based Hybrid Beamforming for Multi-User Near-Field Communications: A Riemannian Optimization Approach",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7123335511",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Innopolis University",
+     "cc": "RU",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Faculty of Computer and Engineering Sciences, Innopolis University, Innopolis, Russia"
+    },
+    {
+     "name": "Skolkovo Institute of Science and Technology",
+     "cc": "RU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Center for Next Generation Wireless and IoT, Skolkovo Institute of Science and Technology, Moscow, Russia"
+    },
+    {
+     "name": "Indian Institute of Technology Bombay",
+     "cc": "IN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of IEOR, IIT Bombay, Mumbai, India"
+    }
+   ],
+   "first_raw": "Faculty of Computer and Engineering Sciences, Innopolis University, Innopolis, Russia"
+  },
+  "10.1109/ojcoms.2026.3695965": {
+   "title": "A Hardware-Efficient Hybrid Beamforming Architecture for Near-Field Beam Training in 6G Wideband XL-MIMO Systems",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7162085956",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "King Fahd University of Petroleum and Minerals",
+     "cc": "SA",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical Engineering, King Fahd University of Petroleum and Minerals (KFUPM), Dhahran, Saudi Arabia"
+    },
+    {
+     "name": "University of Hong Kong",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Pokfulam Road, Hong Kong"
+    }
+   ],
+   "first_raw": "Department of Electrical Engineering, King Fahd University of Petroleum and Minerals (KFUPM), Dhahran, Saudi Arabia"
+  },
+  "10.1109/ojvt.2025.3631629": {
+   "title": "Cross Far- and Near-Field Beam Management Technologies in Millimeter-Wave and Terahertz MIMO Systems",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4416113919",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Terahertz Wireless Communications Laboratory, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "Terahertz Wireless Communications Laboratory, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/rfic.2018.8428977": {
+   "title": "A True Time Delay-based SiGe Bi-directional T/R Chipset for Large-Scale Wideband Timed Array Antennas",
+   "year": 2018,
+   "openalex": "https://openalex.org/W2887697691",
+   "n_authors": 3,
+   "insts": [],
+   "first_raw": "School of Electrical and Computer Engineering, GA, USA"
+  },
+  "10.1109/rfic61187.2024.10600032": {
+   "title": "A 10ns Delay Range 1.5GHz BW True-Time-Delay Array-Based Passive-Active Signal Combiner with Negative-Cap Stabilized RAMP for Fast Precise Localization",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4400945676",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Washington State University,USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "University of California,Los Angeles,USA"
+    }
+   ],
+   "first_raw": "Washington State University,USA"
+  },
+  "10.1109/sips52927.2021.00038": {
+   "title": "Compressive Estimation of Wideband mmW Channel using Analog True-Time-Delay Array",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3212769659",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Electrical and Computer Engineering Department, University of California, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "Electrical and Computer Engineering Department, University of California, Los Angeles, CA, USA"
+  },
+  "10.1109/spawc48557.2020.9154233": {
+   "title": "Design of Millimeter-Wave Single-Shot Beam Training for True-Time-Delay Array",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3008253117",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Electrical and Computer Engineering Department, University of California, Los Angeles, CA, USA"
+    },
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, WA, USA"
+    }
+   ],
+   "first_raw": "Electrical and Computer Engineering Department, University of California, Los Angeles, CA, USA"
+  },
+  "10.1109/spawc66079.2025.11143537": {
+   "title": "Deep Learning Based Near-Field Positioning in True-Time-Delay Array Systems",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413980552",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Tampere University",
+     "cc": "FI",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Tampere University,Tampere,Finland"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "University of California,Los Angeles,USA"
+    }
+   ],
+   "first_raw": "Tampere University,Tampere,Finland"
+  },
+  "10.1109/tap.2017.2735549": {
+   "title": "Optically Upconverted, Spatially Coherent Phased-Array-Antenna Feed Networks for Beam-Space MIMO in 5G Cellular Communications",
+   "year": 2017,
+   "openalex": "https://openalex.org/W2743714708",
+   "n_authors": 10,
+   "insts": [
+    {
+     "name": "University of Delaware",
+     "cc": "US",
+     "type": "education",
+     "n": 8,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, University of Delaware, Newark, DE, USA"
+    },
+    {
+     "name": "Phase Sensitive Innovations (United States)",
+     "cc": "US",
+     "type": "company",
+     "n": 2,
+     "first": false,
+     "raw": "Phase Sensitive Innovations, Inc., Newark, DE, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, University of Delaware, Newark, DE, USA"
+  },
+  "10.1109/tap.2025.3622415": {
+   "title": "A Single-Channel FMCW Radar Based on 1-bit Time-Modulated Array",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4415482374",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/tbc.2022.3205214": {
+   "title": "3-D Hybrid Beamforming for Terahertz Broadband Communication System With Beam Squint",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4296425646",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Wuhan National Laboratory for Optoelectronics",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "raw": "Research Center of 6G Mobile Communications, the School of Cyber Science and Engineering, and the Wuhan National Laboratory for Optoelectronics, Huazhong University of Science and Technology, Wuhan, China"
+    },
+    {
+     "name": "Huazhong University of Science and Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Research Center of 6G Mobile Communications, the School of Cyber Science and Engineering, and the Wuhan National Laboratory for Optoelectronics, Huazhong University of Science and Technology, Wuhan, China"
+    },
+    {
+     "name": "China Academy of Information and Communications Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": false,
+     "raw": "Mobile Communications Innovation Center, China Academy of Information and Communications Technology, Beijing, China"
+    }
+   ],
+   "first_raw": "Research Center of 6G Mobile Communications, the School of Cyber Science and Engineering, and the Wuhan National Laboratory for Optoelectronics, Huazhong University of Science and Technology, Wuhan, China"
+  },
+  "10.1109/tcomm.2023.3252584": {
+   "title": "Integrated Sensing and Communications With Joint Beam-Squint and Beam-Split for mmWave/THz Massive MIMO",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4323345758",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Automation, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Automation, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "University of Macau",
+     "cc": "MO",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, State Key Laboratory of Internet of Things for Smart City, University of Macau, Macau, China"
+    }
+   ],
+   "first_raw": "Department of Automation, Tsinghua University, Beijing, China"
+  },
+  "10.1109/tcomm.2024.3354199": {
+   "title": "The Manifestation of Spatial Wideband Effect in Circular Array: From Beam Split to Beam Defocus",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4390873721",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+  },
+  "10.1109/tcomm.2024.3370832": {
+   "title": "TTD Configurations for Near-Field Beamforming: Parallel, Serial, or Hybrid?",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4392405863",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Queen Mary University of London",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+    },
+    {
+     "name": "Kyung Hee University",
+     "cc": "KR",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+    },
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "cc": "DE",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Institute for Digital Communications, Friedrich-Alexander-Universität Erlangen-Nürnberg, Erlangen, Germany"
+    }
+   ],
+   "first_raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+  },
+  "10.1109/tcomm.2024.3402616": {
+   "title": "Joint Delay-Phase Precoding Under True-Time Delay Constraints in Wideband Sub-THz Hybrid Massive MIMO Systems",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4397026247",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of Kansas",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electrical Engineering and Computer Science, The University of Kansas, Lawrence, KS, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical Engineering and Computer Science, The University of Kansas, Lawrence, KS, USA"
+  },
+  "10.1109/tcomm.2024.3424244": {
+   "title": "Beamfocusing Optimization for Near-Field Wideband Multi-User Communications",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4400351801",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Queen Mary University of London",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+    },
+    {
+     "name": "Queen's University Belfast",
+     "cc": "GB",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Centre for Wireless Innovation (CWI), Queen’s University Belfast, Belfast, U.K"
+    },
+    {
+     "name": "University of Hong Kong",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Pokfulam, Hong Kong"
+    }
+   ],
+   "first_raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+  },
+  "10.1109/tcomm.2024.3439445": {
+   "title": "User Sensing in RIS-Aided Wideband mmWave System With Beam-Squint and Beam-Split",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4401358046",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Xidian University",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "State Key Laboratory of Integrated Services Networks, Xidian University, Xi’an, China"
+    },
+    {
+     "name": "Memorial University of Newfoundland",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Faculty of Engineering and Applied Science, Memorial University, St. John’s, NL, Canada"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Integrated Services Networks, Xidian University, Xi’an, China"
+  },
+  "10.1109/tcomm.2025.3562357": {
+   "title": "Channel Estimation and Hybrid Precoding for Massive MIMO-OTFS System With Doubly Squint",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4409581219",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Xidian University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "State Key Laboratory of Integrated Services Networks, Xidian University, Xi’an, China"
+    },
+    {
+     "name": "Nanyang Technological University",
+     "cc": "SG",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Continental-NTU Corporate Laboratory, Nanyang Technological University, Jurong West, Singapore"
+    },
+    {
+     "name": "Memorial University of Newfoundland",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Faculty of Engineering and Applied Science, Memorial University, St. Johns, NL, Canada"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Integrated Services Networks, Xidian University, Xi’an, China"
+  },
+  "10.1109/tcomm.2026.3663508": {
+   "title": "Low-Overhead Sensing-Aided Communication With Frequency-Compensated Rainbow Beams",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7128530886",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Beijing Jiaotong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electronic and Information Engineering, Beijing Jiaotong University, Beijing, China"
+    },
+    {
+     "name": "University of Hong Kong",
+     "cc": "HK",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Pokfulam, Hong Kong"
+    },
+    {
+     "name": "China Academy of Information and Communications Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "China Academy of Information and Communications Technology, Beijing, China"
+    },
+    {
+     "name": "Zhengzhou University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Information Engineering, Zhengzhou University, Zhengzhou, China"
+    }
+   ],
+   "first_raw": "School of Electronic and Information Engineering, Beijing Jiaotong University, Beijing, China"
+  },
+  "10.1109/tcsi.2019.2926309": {
+   "title": "An Integrated Discrete-Time Delay-Compensating Technique for Large-Array Beamformers",
+   "year": 2019,
+   "openalex": "https://openalex.org/W2964745453",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+    },
+    {
+     "name": "University of British Columbia",
+     "cc": "CA",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, The University of British Columbia, Vancouver, BC, Canada"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+  },
+  "10.1109/tcsi.2021.3054428": {
+   "title": "Fast Beam Training With True-Time-Delay Arrays in Wideband Millimeter-Wave Systems",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3127477746",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+    },
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+  },
+  "10.1109/tcsi.2025.3617017": {
+   "title": "A 6–33-GHz Half-Nanosecond True-Time Delay Line With Gain Compensation for Wideband Large-Scale Antenna Array",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4415123924",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "National Mobile Communications Research Laboratory, School of Information Science and Engineering, Southeast University, Nanjing, China"
+    }
+   ],
+   "first_raw": "National Mobile Communications Research Laboratory, School of Information Science and Engineering, Southeast University, Nanjing, China"
+  },
+  "10.1109/tcsii.2022.3178716": {
+   "title": "A Switching-Less True-Time-Delay-Based Beam Probing Approach for Ultra-Low Latency Wireless Communications: System Analysis and Demonstration",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4285120249",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Washington State University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering and Computer Science, Washington State University, Pullman, WA, USA"
+  },
+  "10.1109/tcsii.2023.3298482": {
+   "title": "Design Considerations for Wideband Hybrid Large-Scale Antenna Array and Implementation of a 5–23-GHz CMOS True-Time-Delay Circuit",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4385255491",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Purple Mountain Laboratories",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "National Mobile Communications Research Laboratory, School of Information Science and Engineering, Southeast University, Nanjing, China"
+    },
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "National Mobile Communications Research Laboratory, School of Information Science and Engineering, Southeast University, Nanjing, China"
+    }
+   ],
+   "first_raw": "National Mobile Communications Research Laboratory, School of Information Science and Engineering, Southeast University, Nanjing, China"
+  },
+  "10.1109/tcsii.2024.3366658": {
+   "title": "A Wideband Transmitarray Antenna Based on True-Time Delay Magneto-Electric Dipole Elements",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4391876912",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "State Key Laboratory of Millimeter Waves",
+     "cc": "CN",
+     "type": "facility",
+     "n": 6,
+     "first": true,
+     "raw": "State Key Laboratory of Millimeter Waves, School of Information Science and Engineering, Southeast University, Nanjing, China"
+    },
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 6,
+     "first": true,
+     "raw": "State Key Laboratory of Millimeter Waves, School of Information Science and Engineering, Southeast University, Nanjing, China"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Millimeter Waves, School of Information Science and Engineering, Southeast University, Nanjing, China"
+  },
+  "10.1109/tmtt.2020.3023710": {
+   "title": "A Compact 3–30-GHz 68.5-ps CMOS True-Time Delay for Wideband Phased Array Systems",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3087835045",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Yonsei University",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Network Business, Samsung Electronics, Suwon, South Korea"
+    },
+    {
+     "name": "Samsung Electronics (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": true,
+     "raw": "Network Business, Samsung Electronics, Suwon, South Korea"
+    }
+   ],
+   "first_raw": "Network Business, Samsung Electronics, Suwon, South Korea"
+  },
+  "10.1109/tsp.2022.3231182": {
+   "title": "A Fast DVM Algorithm for Wideband Time-Delay Multi-Beam Beamformers",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4312875715",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Embry-Riddle Aeronautical University Daytona Beach Florida Campus",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Mathematics, Embry-Riddle Aeronautical University, Daytona Beach, FL, USA"
+    },
+    {
+     "name": "Embry–Riddle Aeronautical University",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Mathematics, Embry-Riddle Aeronautical University, Daytona Beach, FL, USA"
+    },
+    {
+     "name": "Florida International University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, FL International University, Miami, FL, USA"
+    },
+    {
+     "name": "University of Florida",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, University of Florida, Gainesville, FL, USA"
+    },
+    {
+     "name": "Istituto per le Applicazioni del Calcolo Mauro Picone",
+     "cc": "IT",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "Istituto per le Applicazioni del Calcolo, “M. Picone,” Consiglio Nazionale delle Ricerche (CNR), Sez. Bari, Bari, Italy"
+    },
+    {
+     "name": "National Research Council",
+     "cc": "IT",
+     "type": "nonprofit",
+     "n": 1,
+     "first": false,
+     "raw": "Istituto per le Applicazioni del Calcolo, “M. Picone,” Consiglio Nazionale delle Ricerche (CNR), Sez. Bari, Bari, Italy"
+    }
+   ],
+   "first_raw": "Department of Mathematics, Embry-Riddle Aeronautical University, Daytona Beach, FL, USA"
+  },
+  "10.1109/tsp.2026.3754411": {
+   "title": "Subarray-Based Fast Beam Management for Wideband MIMO Systems",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7234132860",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Seoul National University",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Seoul National University, Seoul, Republic of Korea"
+    },
+    {
+     "name": "Massachusetts Institute of Technology",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Massachusetts Institute of Technology, Cambridge, MA, USA"
+    },
+    {
+     "name": "Singapore University of Technology and Design",
+     "cc": "SG",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Singapore University of Technology and Design"
+    }
+   ],
+   "first_raw": "Seoul National University, Seoul, Republic of Korea"
+  },
+  "10.1109/tthz.2021.3128677": {
+   "title": "Terahertz Communications: Challenges in the Next Decade",
+   "year": 2021,
+   "openalex": "https://openalex.org/W3212677559",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Pohang University of Science and Technology",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Pohang University of Science and Technology, Pohang, South Korea"
+    }
+   ],
+   "first_raw": "Pohang University of Science and Technology, Pohang, South Korea"
+  },
+  "10.1109/tvt.2026.3675366": {
+   "title": "Beyond Beam Sweeping: One-Shot Satellite Acquisition With Doppler-Aware Rainbow Beamforming",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7139087613",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Korea University",
+     "cc": "KR",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Korea University, Seoul, South Korea"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "UCLA, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "Korea University, Seoul, South Korea"
+  },
+  "10.1109/tvt.2026.3706538": {
+   "title": "Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communications",
+   "year": 2026,
+   "openalex": "https://openalex.org/W4417077341",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Harbin Institute of Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "School of Information Science and Technology, Harbin Institute of Technology, Shenzhen, China"
+    }
+   ],
+   "first_raw": "School of Information Science and Technology, Harbin Institute of Technology, Shenzhen, China"
+  },
+  "10.1109/twc.2020.3036945": {
+   "title": "Hybrid Precoding for WideBand Millimeter Wave MIMO Systems in the Face of Beam Squint",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3102971715",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Wuhan National Laboratory for Optoelectronics",
+     "cc": "CN",
+     "type": "facility",
+     "n": 3,
+     "first": true,
+     "raw": "Wuhan National Laboratory for Optoelectronics and the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China"
+    },
+    {
+     "name": "Huazhong University of Science and Technology",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Wuhan National Laboratory for Optoelectronics and the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China"
+    },
+    {
+     "name": "University of Southampton",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "School of Electronics and Computer Science, University of Southampton, Southampton, U.K"
+    }
+   ],
+   "first_raw": "Wuhan National Laboratory for Optoelectronics and the School of Electronic Information and Communications, Huazhong University of Science and Technology, Wuhan, China"
+  },
+  "10.1109/twc.2022.3157315": {
+   "title": "Delay-Phase Precoding for Wideband THz Massive MIMO",
+   "year": 2022,
+   "openalex": "https://openalex.org/W3126485115",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "Beijing National Research Center for Information Science and Technology (BNRist) and the Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Beijing National Research Center for Information Science and Technology (BNRist) and the Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "National Key Laboratory of Science and Technology on Communications, University of Electronic Science and Technology of China, Chengdu, China"
+    },
+    {
+     "name": "National Key Laboratory of Science and Technology on Communications",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "National Key Laboratory of Science and Technology on Communications, University of Electronic Science and Technology of China, Chengdu, China"
+    },
+    {
+     "name": "Princeton University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+    }
+   ],
+   "first_raw": "Beijing National Research Center for Information Science and Technology (BNRist) and the Department of Electronic Engineering, Tsinghua University, Beijing, China"
+  },
+  "10.1109/twc.2022.3222198": {
+   "title": "Near-Field Rainbow: Wideband Beam Training for XL-MIMO",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4312688996",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+  },
+  "10.1109/twc.2023.3291440": {
+   "title": "Fast and Accurate Terahertz Beam Management via Frequency-Dependent Beamforming",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4383899759",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Seoul National University",
+     "cc": "KR",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Institute of New Media and Communications and the Department of Electrical and Computer Engineering, Seoul National University, Seoul, Republic of Korea"
+    },
+    {
+     "name": "LG (South Korea)",
+     "cc": "KR",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "raw": "LG Innotek, Seoul, Republic of Korea"
+    }
+   ],
+   "first_raw": "Institute of New Media and Communications and the Department of Electrical and Computer Engineering, Seoul National University, Seoul, Republic of Korea"
+  },
+  "10.1109/twc.2023.3319474": {
+   "title": "Beam Squint Assisted User Localization in Near-Field Integrated Sensing and Communications Systems",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4387303220",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "State Key Laboratory of Intelligent Technology and Systems",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "State Key Laboratory of Intelligent Technologies and Systems, Institute for Artificial Intelligence, Tsinghua University (THUAI), and the Beijing National Research Center for Information Science and Technology (BNRist), Department of Automation, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Beijing National Research Center for Information Science and Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "State Key Laboratory of Intelligent Technologies and Systems, Institute for Artificial Intelligence, Tsinghua University (THUAI), and the Beijing National Research Center for Information Science and Technology (BNRist), Department of Automation, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "State Key Laboratory of Intelligent Technologies and Systems, Institute for Artificial Intelligence, Tsinghua University (THUAI), and the Beijing National Research Center for Information Science and Technology (BNRist), Department of Automation, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Xidian University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "State Key Laboratory of Integrated Services Networks, Xidian University, Xi’an, China"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Intelligent Technologies and Systems, Institute for Artificial Intelligence, Tsinghua University (THUAI), and the Beijing National Research Center for Information Science and Technology (BNRist), Department of Automation, Tsinghua University, Beijing, China"
+  },
+  "10.1109/twc.2023.3338814": {
+   "title": "Hybrid Delay-Phase Precoding in Wideband UM-MIMO Systems Under True Time Delay and Phase Shifter Hardware Limitations",
+   "year": 2023,
+   "openalex": "https://openalex.org/W4389610147",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of Duisburg-Essen",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Institute of Digital Signal Processing, University of Duisburg-Essen, Duisburg, Germany"
+    }
+   ],
+   "first_raw": "Institute of Digital Signal Processing, University of Duisburg-Essen, Duisburg, Germany"
+  },
+  "10.1109/twc.2023.3347428": {
+   "title": "Hybrid Beamforming for Wideband Terahertz Massive MIMO Communications With Low-Resolution Phase Shifters and True-Time-Delay",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4390576635",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "National Taiwan University",
+     "cc": "TW",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Graduate Institute of Electronics Engineering, National Taiwan University, Taipei, Taiwan"
+    },
+    {
+     "name": "MediaTek (Taiwan)",
+     "cc": "TW",
+     "type": "company",
+     "n": 1,
+     "first": true,
+     "raw": "Graduate Institute of Electronics Engineering, National Taiwan University, Taipei, Taiwan"
+    }
+   ],
+   "first_raw": "Graduate Institute of Electronics Engineering, National Taiwan University, Taipei, Taiwan"
+  },
+  "10.1109/twc.2024.3362069": {
+   "title": "YOLO: An Efficient Terahertz Band Integrated Sensing and Communications Scheme With Beam Squint",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4392843728",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Automation, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "Osaka Metropolitan University",
+     "cc": "JP",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Systems Engineering, Graduate School of Engineering, Osaka Metropolitan University, Sakai, Osaka, Japan"
+    },
+    {
+     "name": "University of Macau",
+     "cc": "MO",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "State Key Laboratory of Internet of Things for Smart City and the Department of Electrical and Computer Engineering, University of Macau, Macau, SAR, China"
+    },
+    {
+     "name": "Princeton University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+    }
+   ],
+   "first_raw": "Department of Automation, Tsinghua University, Beijing, China"
+  },
+  "10.1109/twc.2024.3398770": {
+   "title": "Near-Field Wideband Beamforming for Extremely Large Antenna Arrays",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4399118807",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+  },
+  "10.1109/twc.2024.3478368": {
+   "title": "Wideband Beamforming for Near-Field Communications With Circular Arrays",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4403534291",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Xidian University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "State Key Laboratory of Integrated Service Networks, Xidian University, Xi’an, China"
+    },
+    {
+     "name": "State Key Laboratory of Integrated Service Network Theory and Key Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": true,
+     "raw": "State Key Laboratory of Integrated Service Networks, Xidian University, Xi’an, China"
+    },
+    {
+     "name": "Queen Mary University of London",
+     "cc": "GB",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Integrated Service Networks, Xidian University, Xi’an, China"
+  },
+  "10.1109/twc.2024.3491419": {
+   "title": "Adaptive TTD Configurations for Near-Field Communications: An Unsupervised Transformer Approach",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4404293934",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Queen Mary University of London",
+     "cc": "GB",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+    }
+   ],
+   "first_raw": "School of Electronic Engineering and Computer Science, Queen Mary University of London, London, U.K"
+  },
+  "10.1109/twc.2024.3507795": {
+   "title": "Near-Field Wideband Beam Training Based on Distance-Dependent Beam Split",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4405179358",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+    },
+    {
+     "name": "University of Hong Kong",
+     "cc": "HK",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Electronic Engineering, The University of Hong Kong, Pokfulam, Hong Kong"
+    }
+   ],
+   "first_raw": "Department of Electronic Engineering, Tsinghua University, Beijing, China"
+  },
+  "10.1109/twc.2024.3510303": {
+   "title": "Deep Learning-Based Near-Field User Localization With Beam Squint in Wideband XL-MIMO Systems",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4405232174",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Beijing Jiaotong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "State Key Laboratory of Advanced Rail Autonomous Operation and the School of Electronics and Information Engineering, Beijing Jiaotong University, Beijing, China"
+    },
+    {
+     "name": "ZTE (China)",
+     "cc": "CN",
+     "type": "company",
+     "n": 1,
+     "first": false,
+     "raw": "State Key Laboratory of Mobile Network and Mobile Multimedia Technology, ZTE Corporation, Shenzhen, China"
+    },
+    {
+     "name": "State Key Laboratory of Mobile Networks and Mobile Multimedia Technology",
+     "cc": "CN",
+     "type": "facility",
+     "n": 1,
+     "first": false,
+     "raw": "State Key Laboratory of Mobile Network and Mobile Multimedia Technology, ZTE Corporation, Shenzhen, China"
+    },
+    {
+     "name": "UNSW Sydney",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, NSW, Australia"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Advanced Rail Autonomous Operation and the School of Electronics and Information Engineering, Beijing Jiaotong University, Beijing, China"
+  },
+  "10.1109/twc.2024.3516777": {
+   "title": "Optimal Resource Allocation Design for Wideband Integrated Sensing and Communication Systems",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4405631911",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "East China Normal University",
+     "cc": "CN",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Shanghai Key Laboratory of Multidimensional Information Processing, School of Communication and Electronic Engineering, East China Normal University, Shanghai, China"
+    },
+    {
+     "name": "Chinese Academy of Sciences",
+     "cc": "CN",
+     "type": "government",
+     "n": 2,
+     "first": false,
+     "raw": "Key Laboratory of Space Utilization, Technology and Engineering Center for Space Utilization, Chinese Academy of Sciences, Beijing, China"
+    },
+    {
+     "name": "Technology and Engineering Center for Space Utilization",
+     "cc": "CN",
+     "type": "facility",
+     "n": 2,
+     "first": false,
+     "raw": "Key Laboratory of Space Utilization, Technology and Engineering Center for Space Utilization, Chinese Academy of Sciences, Beijing, China"
+    },
+    {
+     "name": "UNSW Sydney",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Electrical Engineering and Telecommunications, University of New South Wales, Sydney, NSW, Australia"
+    }
+   ],
+   "first_raw": "Shanghai Key Laboratory of Multidimensional Information Processing, School of Communication and Electronic Engineering, East China Normal University, Shanghai, China"
+  },
+  "10.1109/twc.2025.3546157": {
+   "title": "Fast 3D Beam Training With True-Time-Delay Arrays in Wideband Millimeter-Wave Systems",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4411194659",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+    }
+   ],
+   "first_raw": "Department of Electrical and Computer Engineering, University of California at Los Angeles, Los Angeles, CA, USA"
+  },
+  "10.1109/twc.2025.3560150": {
+   "title": "Delay Alignment Modulation With Hybrid Analog/Digital Beamforming for Millimeter Wave and Terahertz Communications",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4409641232",
+   "n_authors": 7,
+   "insts": [
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "National Mobile Communication Research Laboratory, Southeast University, Nanjing, China"
+    },
+    {
+     "name": "Nanjing University of Aeronautics and Astronautics",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "College of Electronic and Information Engineering, Nanjing University of Aeronautics and Astronautics, Nanjing, China"
+    },
+    {
+     "name": "UNSW Sydney",
+     "cc": "AU",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Electrical Engineering and Telecommunications, The University of New South Wales, Sydney, NSW, Australia"
+    },
+    {
+     "name": "University of Electronic Science and Technology of China",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Center for Intelligent Networking and Communications (CINC), University of Electronic Science and Technology of China (UESTC), Chengdu, China"
+    },
+    {
+     "name": "Shenzhen Research Institute of Big Data",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Science and Engineering, Shenzhen Research Institute of Big Data, The Chinese University of Hong Kong, Shenzhen, Guangdong, China"
+    },
+    {
+     "name": "Chinese University of Hong Kong, Shenzhen",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "School of Science and Engineering, Shenzhen Research Institute of Big Data, The Chinese University of Hong Kong, Shenzhen, Guangdong, China"
+    }
+   ],
+   "first_raw": "National Mobile Communication Research Laboratory, Southeast University, Nanjing, China"
+  },
+  "10.1109/twc.2026.3673927": {
+   "title": "Hybrid Near/Far-Field Frequency-Dependent Beamforming via Phase-Time Arrays With Single RF Chain",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7138948569",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+  },
+  "10.1109/twc.2026.3685821": {
+   "title": "Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Rainbow Beamforming Approach",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7159976944",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Korea University",
+     "cc": "KR",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+    },
+    {
+     "name": "Princeton University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+  },
+  "10.1109/twc.2026.3693793": {
+   "title": "Mitigating Beam Squint in Wideband Transmission: A Hardware-Aware TTD Precoding for XL Arrays",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7162016797",
+   "n_authors": 5,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "Vodafone Chair for Mobile Communications Systems, Technische Universität Dresden, Dresden, Germany"
+    }
+   ],
+   "first_raw": "Vodafone Chair for Mobile Communications Systems, Technische Universität Dresden, Dresden, Germany"
+  },
+  "10.1109/vlsic.2018.8502268": {
+   "title": "A 10-Bit 20–40 GS/S ADC with 37 dB SNDR at 40 GHz Input Using First Order Sampling Bandwidth Calibration",
+   "year": 2018,
+   "openalex": "https://openalex.org/W2899345358",
+   "n_authors": 10,
+   "insts": [
+    {
+     "name": "IBM Research - Zurich",
+     "cc": "CH",
+     "type": "facility",
+     "n": 9,
+     "first": true,
+     "raw": "IBM Research - Zurich, Rueschlikon, Switzerland"
+    },
+    {
+     "name": "ETH Zurich",
+     "cc": "CH",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "ETH, Zurich, Switzerland"
+    }
+   ],
+   "first_raw": "IBM Research - Zurich, Rueschlikon, Switzerland"
+  },
+  "10.1109/vtc2024-fall63153.2024.10757955": {
+   "title": "3D Beamforming Through Joint Phase-Time Arrays",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4406267515",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "New York University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "New York University,Electrical and Computer Engineering, NYU Tandon School of Engineering,Brooklyn,NY,USA"
+    }
+   ],
+   "first_raw": "Samsung Research America,Standards and Mobility Innovation Laboratory,Plano,TX,USA,75024"
+  },
+  "10.1109/wcnc45663.2020.9120815": {
+   "title": "Frequency-Selective Analog Beam Probing for Millimeter Wave Communication Systems",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3036205014",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Vodafone Chair Mobile Communications Systems, Technische Universität, Dresden, Germany"
+    }
+   ],
+   "first_raw": "Vodafone Chair Mobile Communications Systems, Technische Universität, Dresden, Germany"
+  },
+  "10.1109/wcnc57260.2024.10571276": {
+   "title": "Rainbow Beams for Wideband mmWave Radar: Beam Training",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4400276309",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Friedrich-Alexander-Universität Erlangen-Nürnberg",
+     "cc": "DE",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "Friedrich-Alexander-Universität,Erlangen-Nürnberg,Germany"
+    },
+    {
+     "name": "University of British Columbia",
+     "cc": "CA",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "The University of British Columbia,Canada"
+    },
+    {
+     "name": "Southeast University",
+     "cc": "CN",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Southeast University,China"
+    }
+   ],
+   "first_raw": "Friedrich-Alexander-Universität,Erlangen-Nürnberg,Germany"
+  },
+  "10.1109/wcnc61545.2025.10978711": {
+   "title": "Frequency-Dependent Beamforming for Hybrid Near-Far Field Communications Through Joint Phase-Time Arrays",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4410229606",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Shanghai Jiao Tong University,Department of Electronic Engineering,Shanghai,China"
+    }
+   ],
+   "first_raw": "Shanghai Jiao Tong University,Department of Electronic Engineering,Shanghai,China"
+  },
+  "10.1109/wcnc65185.2026.11555563": {
+   "title": "MARBLE-Net: Learning to Localize in Multipath Environment with Adaptive Rainbow Beams",
+   "year": 2026,
+   "openalex": "https://openalex.org/W4416158510",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University,Shanghai,China"
+    }
+   ],
+   "first_raw": "School of Information Science and Electronic Engineering, Shanghai Jiao Tong University,Shanghai,China"
+  },
+  "10.1109/wsa70353.2026.11778039": {
+   "title": "Homomorphic Directional Beamforming for Analog True-Time-Delay Arrays with Parameter Learning",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7160879188",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": true,
+     "raw": "University of California, Los Angeles"
+    }
+   ],
+   "first_raw": "University of California, Los Angeles"
+  },
+  "10.1145/3384419.3430717": {
+   "title": "LeakyTrack: non-coherent single-antenna nodal and environmental mobility tracking with a leaky-wave antenna",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3110074321",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Rice University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Rice University"
+    },
+    {
+     "name": "Brown University",
+     "cc": "US",
+     "type": "education",
+     "n": 3,
+     "first": false,
+     "raw": "Brown University"
+    }
+   ],
+   "first_raw": "Rice University"
+  },
+  "10.1145/3636534.3698869": {
+   "title": "FlexLink Demo: Flexible Frequency-Dependent Multi-Beamforming with Delay-Phased Array",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4405014408",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Rensselaer Polytechnic Institute",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "raw": "Rensselaer Polytechnic Institute, Troy, NY, USA"
+    },
+    {
+     "name": "University of California San Diego",
+     "cc": "US",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Rensselaer Polytechnic Institute, Troy, NY, USA"
+    }
+   ],
+   "first_raw": "Rensselaer Polytechnic Institute, Troy, NY, USA"
+  },
+  "10.1145/3704413.3764470": {
+   "title": "FlexLink: Decoupling Control and Data Beams for Next-Generation Wideband Networks",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4415480666",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Rensselaer Polytechnic Institute",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "raw": "RPI, Troy, NY, USA"
+    },
+    {
+     "name": "University of California San Diego",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "UC San Diego, San Diego, California, USA"
+    }
+   ],
+   "first_raw": "RPI, Troy, NY, USA"
+  },
+  "10.1364/oe.555053": {
+   "title": "Integrated sensing and communication system based on a photonic integrated broadband multi-beamformer",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4409407788",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "University of Chinese Academy of Sciences",
+     "cc": "CN",
+     "type": "education",
+     "n": 5,
+     "first": true,
+     "raw": "University of Chinese Academy of Sciences"
+    },
+    {
+     "name": "Chinese Academy of Sciences",
+     "cc": "CN",
+     "type": "government",
+     "n": 1,
+     "first": false,
+     "raw": "Chinese Academy of Sciences"
+    }
+   ],
+   "first_raw": "University of Chinese Academy of Sciences"
+  },
+  "10.23919/comex.2026xbl0066": {
+   "title": "A Preliminary Evaluation on Uplink Coverage Extension in Millimeter Wave Communication using Repeater with TTD Array",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7163254156",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "KDDI Research (Japan)",
+     "cc": "JP",
+     "type": "company",
+     "n": 4,
+     "first": true,
+     "raw": "KDDI Research, Inc., Saitama, Japan"
+    }
+   ],
+   "first_raw": "KDDI Research, Inc., Saitama, Japan"
+  },
+  "10.23919/eucap48036.2020.9135934": {
+   "title": "Holographic-Based mmW-Wideband Bidirectional Frequency Scanning Leaky Wave Antenna",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3013557473",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "University of Surrey",
+     "cc": "GB",
+     "type": "education",
+     "n": 4,
+     "first": true,
+     "raw": "Home of 5G Innovation Centre, Institute for Communication Systems University of Surrey, Guildford, UK"
+    }
+   ],
+   "first_raw": "Home of 5G Innovation Centre, Institute for Communication Systems University of Surrey, Guildford, UK"
+  },
+  "10.48550/arxiv.2601.03735": {
+   "title": "Cramer-Rao Bound for Angle of Arrival Estimates in True-Time-Delay Systems",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7119541727",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Technische Universität Dresden",
+     "cc": "DE",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "Vodafone Chair Mobile Communications Systems , Technische Universität Dresden , Germany"
+    }
+   ],
+   "first_raw": "Vodafone Chair Mobile Communications Systems , Technische Universität Dresden , Germany"
+  },
+  "10.48550/arxiv.2604.21022": {
+   "title": "The Radon Transform, True Time Delay Beamforming, and Ultra-Wideband Antenna Arrays (Invited Paper)",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7155493349",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "New York University",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": true,
+     "raw": "( formerly with NYU Wireless , New York University , New York , NY , USA"
+    },
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "type": "education",
+     "n": 2,
+     "first": false,
+     "raw": "Samueli School of Engineering , University of California Los Angeles , Los Angeles , CA , USA"
+    },
+    {
+     "name": "University of Maryland, College Park",
+     "cc": "US",
+     "type": "education",
+     "n": 1,
+     "first": false,
+     "raw": "Clark School of Engineering , University of Maryland , College Park , MD , USA"
+    }
+   ],
+   "first_raw": "( formerly with NYU Wireless , New York University , New York , NY , USA"
+  },
+  "10.48550/arxiv.2605.04919": {
+   "title": "Phase-Time Array Enabled Multistatic Sensing with Multi-Level Fusion for UAV Localization",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7160501523",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "type": "education",
+     "n": 3,
+     "first": true,
+     "raw": "School of Information Science and Electronic Engineering , Shanghai Jiao Tong University , Shanghai , China"
+    }
+   ],
+   "first_raw": "School of Information Science and Electronic Engineering , Shanghai Jiao Tong University , Shanghai , China"
+  }
+ },
+ "by_record": {
+  "T001": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  },
+  "T005": {
+   "title": "A True Time Delay-based SiGe Bi-directional T/R Chipset for Large-Scale Wideband Timed Array Antennas",
+   "year": 2018,
+   "openalex": "https://openalex.org/W2887697691",
+   "n_authors": 3,
+   "insts": [],
+   "first_raw": "School of Electrical and Computer Engineering, GA, USA",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T012": {
+   "title": "Fast Beam Alignment through Simultaneous Beam Steering and Power Spectrum Estimation Using a Frequency Scanning Array.",
+   "year": 2020,
+   "openalex": "https://openalex.org/W3082957346",
+   "n_authors": 4,
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0.996
+  },
+  "T018": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  },
+  "T033": {
+   "title": "Beam Squint in Ultra-Wideband mmWave Systems: RF Lens Array vs. Phase-Shifter-Based Array",
+   "year": 2022,
+   "openalex": "https://openalex.org/W4200629446",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "Yonsei University",
+     "cc": "KR",
+     "n": 4,
+     "first": true,
+     "raw": "Yonsei University, Korea"
+    },
+    {
+     "name": "Tsinghua University",
+     "cc": "CN",
+     "n": 1,
+     "first": false,
+     "raw": "Tsinghua University, China"
+    },
+    {
+     "name": "University College London",
+     "cc": "GB",
+     "n": 1,
+     "first": false,
+     "raw": "University College London, UK"
+    }
+   ],
+   "first_raw": "Yonsei University, Korea",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T050": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  },
+  "T055": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  },
+  "T084": {
+   "title": "Beamforming with Joint Phase and Time Array: System Design, Prototyping and Performance",
+   "year": 2024,
+   "openalex": "https://openalex.org/W4409156982",
+   "n_authors": 7,
+   "insts": [],
+   "first_raw": "Samsung Research America,Standards and Mobility Innovation Laboratory,Plano,TX,USA,75024",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T095": {
+   "title": "An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems with Single RF Chain",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4410227221",
+   "n_authors": 2,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "n": 2,
+     "first": true,
+     "raw": "UM-SJTU Joint Institute, Shanghai Jiao Tong University,Shanghai,China"
+    }
+   ],
+   "first_raw": "UM-SJTU Joint Institute, Shanghai Jiao Tong University,Shanghai,China",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T096": {
+   "title": "Beam Squint Mitigation in Wideband Hybrid Beamformers: Full-TTD, Sparse-TTD, or Non-TTD?",
+   "year": 2026,
+   "openalex": "https://openalex.org/W4414683978",
+   "n_authors": 6,
+   "insts": [
+    {
+     "name": "University of Oulu",
+     "cc": "FI",
+     "n": 4,
+     "first": true,
+     "raw": "University of Oulu, Oulu, Finland"
+    },
+    {
+     "name": "Payame Noor University",
+     "cc": "IR",
+     "n": 1,
+     "first": false,
+     "raw": "Payame Noor University (PNU), Tehran, Iran"
+    },
+    {
+     "name": "Yazd University",
+     "cc": "IR",
+     "n": 1,
+     "first": false,
+     "raw": "Yazd University, Yazd, Iran"
+    }
+   ],
+   "first_raw": "University of Oulu, Oulu, Finland",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T103": {
+   "title": "Near‐Field Beamforming for Terahertz Communications With NLG and Massive MIMO",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4413739358",
+   "n_authors": 5,
+   "insts": [],
+   "first_raw": "Guangxi Power Grid Co., Ltd, Nanning, China",
+   "matched_by": "title",
+   "match_score": 0.987
+  },
+  "T107": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  },
+  "T108": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  },
+  "T114": {
+   "title": "Cross Far- and Near-Field Beam Management Technologies in Millimeter-Wave and Terahertz MIMO Systems",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4416113919",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "n": 3,
+     "first": true,
+     "raw": "Terahertz Wireless Communications Laboratory, Shanghai Jiao Tong University, Shanghai, China"
+    }
+   ],
+   "first_raw": "Terahertz Wireless Communications Laboratory, Shanghai Jiao Tong University, Shanghai, China",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T123": {
+   "title": "Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communications",
+   "year": 2026,
+   "openalex": "https://openalex.org/W4417077341",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Harbin Institute of Technology",
+     "cc": "CN",
+     "n": 4,
+     "first": true,
+     "raw": "School of Information Science and Technology, Harbin Institute of Technology, Shenzhen, China"
+    }
+   ],
+   "first_raw": "School of Information Science and Technology, Harbin Institute of Technology, Shenzhen, China",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T125": {
+   "title": "Fully-connected microwave photonic multi-beamformer with fast beam-steering for broadband wireless communication",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7165122128",
+   "n_authors": 10,
+   "insts": [
+    {
+     "name": "Shanghai Jiao Tong University",
+     "cc": "CN",
+     "n": 6,
+     "first": true,
+     "raw": "State Key Laboratory of Photonics and Communications, Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China"
+    },
+    {
+     "name": "Huawei Technologies (China)",
+     "cc": "CN",
+     "n": 3,
+     "first": false,
+     "raw": "Wireless Technology Laboratory, Centre Research Institute, Huawei Technologies Company, Ltd., Chengdu, China"
+    },
+    {
+     "name": "Huawei Technologies (Canada)",
+     "cc": "CA",
+     "n": 1,
+     "first": false,
+     "raw": "Canada Research Center, Huawei Technologies Company Ltd., Ottawa, ON, Canada"
+    }
+   ],
+   "first_raw": "State Key Laboratory of Photonics and Communications, Department of Electronic Engineering, Shanghai Jiao Tong University, Shanghai, China",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T130": {
+   "title": "Joint Phase Time Array: Opportunities, Challenges, and System Design Considerations",
+   "year": 2025,
+   "openalex": "https://openalex.org/W4414798985",
+   "n_authors": 4,
+   "insts": [],
+   "first_raw": "Samsung Research America,USA",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T132": {
+   "title": "Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Rainbow Beamforming Approach",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7159976944",
+   "n_authors": 4,
+   "insts": [
+    {
+     "name": "Korea University",
+     "cc": "KR",
+     "n": 3,
+     "first": true,
+     "raw": "School of Electrical Engineering, Korea University, Seoul, South Korea"
+    },
+    {
+     "name": "Princeton University",
+     "cc": "US",
+     "n": 1,
+     "first": false,
+     "raw": "Department of Electrical and Computer Engineering, Princeton University, Princeton, NJ, USA"
+    }
+   ],
+   "first_raw": "School of Electrical Engineering, Korea University, Seoul, South Korea",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T133": {
+   "title": "Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility",
+   "year": 2025,
+   "openalex": "https://openalex.org/W7140873097",
+   "n_authors": 3,
+   "insts": [
+    {
+     "name": "University of California, Los Angeles",
+     "cc": "US",
+     "n": 3,
+     "first": true,
+     "raw": "University of California,Electrical and Computer Engineering Department,Los Angeles"
+    }
+   ],
+   "first_raw": "University of California,Electrical and Computer Engineering Department,Los Angeles",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T143": {
+   "title": "Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Applications, and Technical Challenges",
+   "year": 2026,
+   "openalex": "https://openalex.org/W7167575418",
+   "n_authors": 7,
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 1.0
+  },
+  "T155": {
+   "insts": [],
+   "first_raw": "",
+   "matched_by": "title",
+   "match_score": 0
+  }
+ }
+}

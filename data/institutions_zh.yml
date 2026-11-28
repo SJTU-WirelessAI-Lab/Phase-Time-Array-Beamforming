@@ -1,0 +1,161 @@
+# 机构中文名
+#
+# 键为 OpenAlex 的 `display_name`（即 data/affiliations.json 里的 name），
+# 值用于中文界面；英文界面直接用原名，不经过这张表。
+# 没有收录的机构在中文界面下回退为原名——宁可显示英文，也不要臆造译名。
+#
+# `alias` 用于把同一机构的不同写法归并成一个显示名（例如校区写法、合并前的旧校名），
+# 归并发生在统计与显示之前，因此不会在卡片上出现同一所学校两次。
+
+names:
+  Aalto University: 阿尔托大学
+  Arizona State University: 亚利桑那州立大学
+  Asian Institute of Technology: 亚洲理工学院
+  Analog Devices: 亚德诺半导体
+  Barkhausen Institut: 巴克豪森研究所
+  Beihang University: 北京航空航天大学
+  Beijing Institute of Technology: 北京理工大学
+  Beijing Jiaotong University: 北京交通大学
+  Beijing National Research Center for Information Science and Technology: 北京信息科学与技术国家研究中心
+  Beijing University of Posts and Telecommunications: 北京邮电大学
+  Bilkent University: 比尔肯特大学
+  Broadcom (United States): 博通（美国）
+  Brown University: 布朗大学
+  CentraleSupélec: 巴黎中央理工-高等电力学院
+  Centre National de la Recherche Scientifique: 法国国家科学研究中心
+  Chang Gung University: 长庚大学
+  China Academy of Information and Communications Technology: 中国信息通信研究院
+  Chinese Academy of Sciences: 中国科学院
+  Chinese University of Hong Kong, Shenzhen: 香港中文大学（深圳）
+  Columbia University: 哥伦比亚大学
+  Cornell University: 康奈尔大学
+  ETH Zurich: 苏黎世联邦理工学院
+  East China Normal University: 华东师范大学
+  Embry-Riddle Aeronautical University Daytona Beach Florida Campus: 安柏瑞德航空大学
+  Embry–Riddle Aeronautical University: 安柏瑞德航空大学
+  Florida International University: 佛罗里达国际大学
+  Friedrich-Alexander-Universität Erlangen-Nürnberg: 埃尔朗根-纽伦堡大学
+  Georgia Institute of Technology: 佐治亚理工学院
+  Guangdong University of Technology: 广东工业大学
+  Guangxi Normal University: 广西师范大学
+  Guangxi Power Grid Co., Ltd: 广西电网有限责任公司
+  Guangxi University of Finance and Economics: 广西财经学院
+  Guangxi University of Foreign Languages: 广西外国语学院
+  Harbin Institute of Technology: 哈尔滨工业大学
+  Hebei Semiconductor Research Institute: 河北半导体研究所
+  Henan Polytechnic University: 河南理工大学
+  Huawei Technologies (Canada): 华为（加拿大）
+  Huawei Technologies (China): 华为（中国）
+  Huazhong University of Science and Technology: 华中科技大学
+  IBM Research - Zurich: IBM 苏黎世研究院
+  Imperial College London: 帝国理工学院
+  Indian Institute of Technology Bombay: 印度理工学院孟买分校
+  Indian Institute of Technology Dharwad: 印度理工学院达尔瓦德分校
+  Indian Institute of Technology Kanpur: 印度理工学院坎普尔分校
+  Innopolis University: 因诺波利斯大学
+  Istituto per le Applicazioni del Calcolo Mauro Picone: 毛罗·皮科内计算应用研究所
+  KDDI Research (Japan): KDDI 研究所（日本）
+  KU Leuven: 鲁汶大学
+  King Fahd University of Petroleum and Minerals: 法赫德国王石油与矿产大学
+  Korea University: 高丽大学
+  Kyung Hee University: 庆熙大学
+  LG (South Korea): LG（韩国）
+  Laboratoire des signaux et systèmes: 信号与系统实验室
+  M. Kumarasamy College of Engineering: 库马拉萨米工程学院
+  Massachusetts Institute of Technology: 麻省理工学院
+  MediaTek (Taiwan): 联发科（中国台湾）
+  Memorial University of Newfoundland: 纽芬兰纪念大学
+  NEC (Japan): NEC（日本）
+  Nanjing Normal University: 南京师范大学
+  Nanjing University of Aeronautics and Astronautics: 南京航空航天大学
+  Nanjing University of Science and Technology: 南京理工大学
+  Nanyang Technological University: 南洋理工大学
+  National Key Laboratory of Science and Technology on Communications: 通信抗干扰全国重点实验室
+  National Research Council: 意大利国家研究委员会
+  National Taiwan University: 台湾大学
+  New York University: 纽约大学
+  North Carolina State University: 北卡罗来纳州立大学
+  Osaka Metropolitan University: 大阪公立大学
+  Osaka Prefecture University: 大阪府立大学
+  Payame Noor University: 帕亚姆努尔大学
+  Phase Sensitive Innovations (United States): Phase Sensitive Innovations（美国）
+  Phenikaa University: 菲尼卡大学
+  Pohang University of Science and Technology: 浦项工科大学
+  Princeton University: 普林斯顿大学
+  Purple Mountain Laboratories: 紫金山实验室
+  Queen Mary University of London: 伦敦玛丽女王大学
+  Queen's University Belfast: 贝尔法斯特女王大学
+  Rensselaer Polytechnic Institute: 伦斯勒理工学院
+  Rice University: 莱斯大学
+  SRM Institute of Science and Technology: SRM 科学技术学院
+  Samsung (South Korea): 三星（韩国）
+  Samsung Electronics (South Korea): 三星电子（韩国）
+  Samsung Research America: 三星美国研究院
+  Sandia National Laboratories: 桑迪亚国家实验室
+  Sejong University: 世宗大学
+  Seoul National University: 首尔国立大学
+  Shanghai Jiao Tong University: 上海交通大学
+  Shenzhen Research Institute of Big Data: 深圳大数据研究院
+  Shenzhen University: 深圳大学
+  Singapore University of Technology and Design: 新加坡科技设计大学
+  Skolkovo Institute of Science and Technology: 斯科尔科沃科学技术学院
+  Southeast University: 东南大学
+  Southern University of Science and Technology: 南方科技大学
+  State Key Laboratory of Integrated Service Network Theory and Key Technology: 综合业务网理论及关键技术国家重点实验室
+  State Key Laboratory of Intelligent Technology and Systems: 智能技术与系统国家重点实验室
+  State Key Laboratory of Millimeter Waves: 毫米波国家重点实验室
+  State Key Laboratory of Mobile Networks and Mobile Multimedia Technology: 移动网络与移动多媒体技术国家重点实验室
+  State Key Laboratory of Networking and Switching Technology: 网络与交换技术国家重点实验室
+  Tampere University: 坦佩雷大学
+  Technische Universität Darmstadt: 达姆施塔特工业大学
+  Technische Universität Dresden: 德累斯顿工业大学
+  Technology and Engineering Center for Space Utilization: 空间应用工程与技术中心
+  Tel Aviv University: 特拉维夫大学
+  The Ohio State University: 俄亥俄州立大学
+  Tokyo Institute of Technology: 东京工业大学
+  Tongji University: 同济大学
+  Tsinghua University: 清华大学
+  UNSW Sydney: 新南威尔士大学
+  Universitat Pompeu Fabra: 庞培法布拉大学
+  University College London: 伦敦大学学院
+  University of British Columbia: 不列颠哥伦比亚大学
+  University of California San Diego: 加州大学圣迭戈分校
+  University of California, Irvine: 加州大学欧文分校
+  University of California, Los Angeles: 加州大学洛杉矶分校
+  University of California, Santa Barbara: 加州大学圣芭芭拉分校
+  University of Chinese Academy of Sciences: 中国科学院大学
+  University of Delaware: 特拉华大学
+  University of Duisburg-Essen: 杜伊斯堡-埃森大学
+  University of Electro-Communications: 电气通信大学
+  University of Electronic Science and Technology of China: 电子科技大学
+  University of Florida: 佛罗里达大学
+  University of Hong Kong: 香港大学
+  University of Illinois Urbana-Champaign: 伊利诺伊大学厄巴纳-香槟分校
+  University of Kansas: 堪萨斯大学
+  University of Macau: 澳门大学
+  University of Maryland, College Park: 马里兰大学帕克分校
+  University of Michigan: 密歇根大学
+  University of Oulu: 奥卢大学
+  University of Southampton: 南安普顿大学
+  University of Southern California: 南加州大学
+  University of Surrey: 萨里大学
+  University of Tampere: 坦佩雷大学
+  University of Toronto: 多伦多大学
+  University of Twente: 特文特大学
+  Université Paris-Saclay: 巴黎-萨克雷大学
+  Villanova University: 维拉诺瓦大学
+  Washington State University: 华盛顿州立大学
+  Wuhan National Laboratory for Optoelectronics: 武汉光电国家研究中心
+  Wuhan University: 武汉大学
+  Xidian University: 西安电子科技大学
+  Xi'an Key Laboratory of Reconfigurable Chips and Materials: 西安市可重构芯片及材料重点实验室
+  Yale University: 耶鲁大学
+  Yazd University: 亚兹德大学
+  Yonsei University: 延世大学
+  ZTE (China): 中兴通讯（中国）
+  Zhejiang University: 浙江大学
+  Zhengzhou University: 郑州大学
+
+alias:
+  Embry-Riddle Aeronautical University Daytona Beach Florida Campus: Embry–Riddle Aeronautical University
+  University of Tampere: Tampere University
