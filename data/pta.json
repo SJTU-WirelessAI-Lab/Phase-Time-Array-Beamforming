@@ -3637,10 +3637,10 @@
     "res_ps": 4,
     "area_mm2": 12.5,
     "n_ant": 4,
-    "n_ttd": 4
+    "n_ttd": 8
    },
    "metrics_auto": [],
-   "notes": "TTD 链为 4 级级联，每级用 Gm-C 有源全通滤波 + 开关电容阵列调延时（带逐级旁路开关与工艺校准支路），模拟延时 120 ps、步进 4 ps；延时在 1–12 GHz 中频域实现，射频域由 5 位矢量调制器在 LO 上相移，故属相时联合阵；45 nm CMOS SOI，管芯 3.8×3.3 mm²，25–32 GHz 4 阵元双向收发阵（ETH/Georgia Tech，CICC 2024）",
+   "notes": "TTD 链为 4 级级联，每级用 Gm-C 有源全通滤波 + 开关电容阵列调延时（带逐级旁路开关与工艺校准支路），模拟延时 120 ps、步进 4 ps；每通道 I/Q 两条中频链各含一套 TTD 链，全阵共 8 套；延时在 1–12 GHz 中频域实现，射频域由 5 位矢量调制器在 LO 上相移，故属相时联合阵；45 nm CMOS SOI，管芯 3.8×3.3 mm²，25–32 GHz 4 阵元双向收发阵（ETH/Georgia Tech，CICC 2024）",
    "zotero_collections": [
     "TTD",
     "TTD Circuits, Chips & Delay Elements"
