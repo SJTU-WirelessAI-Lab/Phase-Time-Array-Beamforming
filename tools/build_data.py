@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 """build_data.py -- 归一化 Zotero 元数据，产出 data/pta.json。
 
-流程：清洗非文献条目 -> 去重合并 -> 按发表时间编号 T001.. -> 推断 facet -> 写盘
+流程：清洗非文献条目 -> 去重合并 -> 按发表时间排序并分配稳定 ID -> 推断 facet -> 写盘
 所有推断字段在 review.csv 中标出，便于人工回填；不做任何数值推算。
 """
 
@@ -23,6 +23,8 @@ RAW = os.path.join(ROOT, "data", "raw", "zotero-items.json")
 OUT = os.path.join(ROOT, "data", "pta.json")
 REVIEW = os.path.join(ROOT, "data", "review.csv")
 MERGES = os.path.join(ROOT, "data", "merges.csv")
+LEGACY_IDS = os.path.join(ROOT, "data", "legacy_ids.json")
+ZOTERO_KEY = re.compile(r"[A-Z0-9]{8}")
 
 TYPE_RANK = {"journalArticle": 3, "conferencePaper": 2, "preprint": 1}
 TYPE_NAME = {"journalArticle": "journal", "conferencePaper": "conference", "preprint": "preprint"}
@@ -111,6 +113,15 @@ def load_overrides():
         return yaml.safe_load(fh) or {}
 
 
+def validate_override_keys(overrides, filename):
+    for key, rule in overrides.items():
+        if not isinstance(key, str) or not ZOTERO_KEY.fullmatch(key):
+            raise ValueError(f"{filename}: {key!r} 应使用 Zotero 条目 key")
+        target = rule.get("merge_into")
+        if target is not None and (not isinstance(target, str) or not ZOTERO_KEY.fullmatch(target)):
+            raise ValueError(f"{filename}: {key} 的 merge_into 应使用 Zotero 条目 key")
+
+
 def load_affiliations():
     """OpenAlex 缓存 + 人工核定 + 中文校名。
 
@@ -169,7 +180,7 @@ def strip_country(name, zh=""):
 def affiliations_for(rec, cache, manual, zhmap, alias, ccmap):
     """给一条记录装配单位列表：人工核定优先，其次 OpenAlex，再次原始串。"""
     rid = rec["id"]
-    m = manual.get(rid) or {}
+    m = manual.get(rec["zotero_key"]) or {}
     src = "manual"
     raw_insts = list(m.get("insts") or [])
     if not raw_insts:
@@ -469,12 +480,20 @@ def build(args):
     tax = load_taxonomy()
     ovr = load_overrides()
     aff_cache, aff_manual, aff_zh, aff_alias = load_affiliations()
-    with open(RAW, encoding="utf-8") as fh:
+    validate_override_keys(ovr, "overrides.yml")
+    validate_override_keys(aff_manual, "affiliations_manual.yml")
+    with open(LEGACY_IDS, encoding="utf-8") as fh:
+        legacy_ids = json.load(fh)
+    if (len(set(legacy_ids.values())) != len(legacy_ids)
+            or any(not re.fullmatch(r"T[0-9]{3}", value) for value in legacy_ids.values())):
+        raise ValueError("legacy_ids.json: 历史 ID 格式错误或重复")
+    with open(args.raw, encoding="utf-8") as fh:
         payload = json.load(fh)
     raw_items = payload["items"]
     dropped = []
 
     records = []
+    seen_keys = set()
     for it in raw_items:
         d = it.get("data", {})
         t = d.get("itemType", "")
@@ -482,11 +501,15 @@ def build(args):
             dropped.append({"key": it.get("key"), "why": "非文献条目(%s)" % t,
                             "title": clean_text(d.get("title"))[:90]})
             continue
+        key = it["key"]
+        if not ZOTERO_KEY.fullmatch(key) or key in seen_keys:
+            raise ValueError(f"Zotero 条目 key 格式错误或重复: {key!r}")
+        seen_keys.add(key)
         year, month = parse_date(it.get("meta", {}), d)
         title = clean_text(d.get("title"))
         venue = venue_of(d)
         rec = {
-            "zotero_key": it["key"],
+            "zotero_key": key,
             "title": title,
             "authors": creators_of(d),
             "venue": venue or ("arXiv" if t == "preprint" else ""),
@@ -608,8 +631,12 @@ def build(args):
     core_kw = (tax.get("scope_rules") or {}).get("core_keywords") or []
 
     final, review_rows = [], []
-    for idx, r in enumerate(merged, 1):
-        rid = "T%03d" % idx
+    for r in merged:
+        key = r["zotero_key"]
+        o = ovr.get(key) or {}
+        if o.get("drop"):
+            continue
+        rid = legacy_ids.get(key, f"T-{key}")
         text = " ".join([r["title"], r["abstract"]])
         layers, funcs = set(), set()
         for ck in r["zotero_collections"]:
@@ -664,10 +691,6 @@ def build(args):
         }
 
         # 人工覆盖层
-        o = dict(ovr.get(r["zotero_key"]) or {})
-        o.update(ovr.get(rid) or {})
-        if o.get("drop"):
-            continue
         for k in ("scope", "title", "venue", "venue_short", "year", "month", "notes",
                   "first_affiliation", "verified"):
             if k in o:

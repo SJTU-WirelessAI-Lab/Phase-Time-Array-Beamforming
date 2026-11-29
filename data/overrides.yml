@@ -1,5 +1,5 @@
 # 人工覆盖层：构建时优先级最高，用于修正自动推断。
-# 键可以是 Zotero key，也可以是编号（T001）。
+# 键及 merge_into 目标均使用 Zotero 条目 key。
 # 可覆盖字段：scope / title / venue / venue_short / year / month / notes /
 #             first_affiliation / facets / metrics
 # drop: true            剔除该条（误收）

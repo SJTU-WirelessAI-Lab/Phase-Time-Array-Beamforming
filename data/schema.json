@@ -15,8 +15,8 @@
  "properties": {
   "id": {
    "type": "string",
-   "pattern": "^T[0-9]{3}$",
-   "description": "统一编号，按发表时间从旧到新"
+   "pattern": "^T([0-9]{3}|-[A-Z0-9]{8})$",
+   "description": "稳定 ID，历史条目保留 T001 格式，新条目使用 T-<Zotero key>"
   },
   "zotero_key": {
    "type": "string",

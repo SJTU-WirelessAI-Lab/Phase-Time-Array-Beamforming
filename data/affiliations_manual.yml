@@ -1,72 +1,72 @@
 # 人工核定的作者单位
 #
 # 用于 OpenAlex 抓不到机构的条目：arXiv 预印本、中文期刊、没有 DOI 的会议论文，
-# 以及作者单位只写在首页脚注里的情况。键为目录编号，`source` 记明依据，
+# 以及作者单位只写在首页脚注里的情况。键为 Zotero 条目 key，`source` 记明依据，
 # `insts` 的顺序即作者顺序（首作者所在单位在前）。
 #
 # build_data.py 的取值优先级：本文件 > data/affiliations.json > 留空。
 # 留空的卡片不显示单位行，而不是猜一个。
 
-T001:   # 长庚大学（台湾）；PDF 首页作者栏
+2N6W4TWI:   # 长庚大学（台湾）；PDF 首页作者栏
   source: PDF 首页
   insts:
     - {name: Chang Gung University, cc: TW, type: education}
 
-T005:   # 佐治亚理工学院；PDF 首页脚注 "School of Electrical and Computer Engineering, GA, USA"
+RGM993PB:   # 佐治亚理工学院；PDF 首页脚注 "School of Electrical and Computer Engineering, GA, USA"
   source: PDF 首页脚注
   insts:
     - {name: Georgia Institute of Technology, cc: US, type: education}
 
-T012:   # 德累斯顿工业大学；PDF 首页作者栏
+NUC3TSLB:   # 德累斯顿工业大学；PDF 首页作者栏
   source: PDF 首页
   insts:
     - {name: Technische Universität Dresden, cc: DE, type: education}
 
-T018:   # UCLA + 华盛顿州立大学；arXiv 版首页脚注分列
+7QGYNQVH:   # UCLA + 华盛顿州立大学；arXiv 版首页脚注分列
   source: PDF 首页脚注
   insts:
     - {name: "University of California, Los Angeles", cc: US, type: education}
     - {name: Washington State University, cc: US, type: education}
 
-T050:   # 堪萨斯大学；PDF 首页作者栏
+GX96PRK7:   # 堪萨斯大学；PDF 首页作者栏
   source: PDF 首页
   insts:
     - {name: University of Kansas, cc: US, type: education}
 
-T055:   # ADI 技术文章，作者为该公司 IC 设计工程师
+CE5Z37LM:   # ADI 技术文章，作者为该公司 IC 设计工程师
   source: 文章题头
   insts:
     - {name: Analog Devices, cc: US, type: company}
 
-T084:   # 三星美国研究院；OpenAlex 只给原始串 "Samsung Research America,Standards and Mobility"
+RZA47XGU:   # 三星美国研究院；OpenAlex 只给原始串 "Samsung Research America,Standards and Mobility"
   source: OpenAlex 原始串
   insts:
     - {name: Samsung Research America, cc: US, type: company}
 
-T103:   # 广西电网有限责任公司；Crossref 五位作者单位一致
+J89GYVK7:   # 广西电网有限责任公司；Crossref 五位作者单位一致
   source: Crossref
   insts:
     - {name: "Guangxi Power Grid Co., Ltd", cc: CN, type: company}
 
-T107:   # 西安电子科技大学集成电路学部 + 西安市可重构芯片及材料重点实验室；中文首页作者栏
+XNNKLQYN:   # 西安电子科技大学集成电路学部 + 西安市可重构芯片及材料重点实验室；中文首页作者栏
   source: PDF 首页
   insts:
     - {name: Xidian University, cc: CN, type: education}
     - {name: Xi'an Key Laboratory of Reconfigurable Chips and Materials, cc: CN, type: facility}
 
-T108:   # 郑州大学 + 东南大学移动通信全国重点实验室 + 河南理工大学；中文首页作者栏
+7556XNJ2:   # 郑州大学 + 东南大学移动通信全国重点实验室 + 河南理工大学；中文首页作者栏
   source: 期刊页面
   insts:
     - {name: Zhengzhou University, cc: CN, type: education}
     - {name: Southeast University, cc: CN, type: education}
     - {name: Henan Polytechnic University, cc: CN, type: education}
 
-T130:   # 三星美国研究院；OpenAlex 原始串 "Samsung Research America,USA"
+2J8CBW42:   # 三星美国研究院；OpenAlex 原始串 "Samsung Research America,USA"
   source: OpenAlex 原始串
   insts:
     - {name: Samsung Research America, cc: US, type: company}
 
-T143:   # 高丽大学（首作者）+ POSTECH + UCLA + 普林斯顿；首页脚注
+HS4RSYQL:   # 高丽大学（首作者）+ POSTECH + UCLA + 普林斯顿；首页脚注
   source: PDF 首页脚注
   insts:
     - {name: Korea University, cc: KR, type: education}
@@ -74,7 +74,7 @@ T143:   # 高丽大学（首作者）+ POSTECH + UCLA + 普林斯顿；首页脚
     - {name: "University of California, Los Angeles", cc: US, type: education}
     - {name: Princeton University, cc: US, type: education}
 
-T155:   # UCLA（Cabric 组）；arXiv 版未列单位，按通讯作者所在机构补
+HXZDJDHR:   # UCLA（Cabric 组）；arXiv 版未列单位，按通讯作者所在机构补
   source: arXiv 元数据 + 课题组
   insts:
     - {name: "University of California, Los Angeles", cc: US, type: education}

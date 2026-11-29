@@ -8,7 +8,7 @@
   var TAX = DATA.taxonomy || {};
   var S = DATA.stats || {};
 
-  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, view: "card", sort: "id", dir: 1, limit: 48 };
+  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, view: "card", sort: null, dir: 1, limit: 48 };
 
   var $ = function (id) { return document.getElementById(id); };
 
@@ -358,6 +358,7 @@
   function filtered() {
     var list = R.filter(match);
     var key = state.sort;
+    if (!key) return list;
     list.sort(function (a, b) {
       var va, vb;
       if (key === "year") { va = a.year || 0; vb = b.year || 0; }

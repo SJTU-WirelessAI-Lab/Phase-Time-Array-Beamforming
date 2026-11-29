@@ -12,7 +12,7 @@
 
 ## Abstract
 
-This repository indexes **161** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a single identifier (**T001–T161**), four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review (†); entries whose delay cell was adjudicated against the **full text** carry no dagger and `verified: full` in the data. The delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
+This repository indexes **161** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a stable identifier, four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review (†); entries whose delay cell was adjudicated against the **full text** carry no dagger and `verified: full` in the data. The delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
 
 * * *
 
@@ -331,7 +331,7 @@ This repository indexes **161** publications (2016–2026) on phase-time array b
 
 | 项目 | 说明 |
 |---|---|
-| 编号 | T001–T161，按发表时间从旧到新排列。时间只精确到年或月时，以该年/该月首日作为排序值。 |
+| 编号 | 历史条目沿用 T001 等 ID，新条目使用 T- 加 Zotero 条目 key。表格按发表时间排序。时间只精确到年或月时，以该年/该月首日作为排序值。 |
 | 发表时间 | 正式发表取出版时间；会议取会议时间；预印本取首版公开时间。同一工作存在预印本与正式版时只保留正式版。 |
 | 相时结构 | 依据题名与摘要判定，属**归一化标签**而非原文用语；一条工作只取一个主标签。 |
 | 层级 | 多值。器件类工作常同时涉及阵列与系统，故各层合计大于条目总数。 |
@@ -533,7 +533,7 @@ python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / READ
 python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
 ```
 
-需要修正自动推断时，写入 `data/overrides.yml` 后重跑第 2、3 步；同一工作的多版本合并用 `merge_into` 声明。
+需要修正自动推断时，用 Zotero 条目 key 写入 `data/overrides.yml` 后重跑第 2、3 步；同一工作的多版本合并用 `merge_into` 声明。
 
 ## 引用
 

@@ -12,7 +12,7 @@ Browse online (searchable, five facet filters, Chinese/English toggle at the top
 
 ## 摘要
 
-本仓库索引 **161** 篇相时阵波束赋形文献（2016–2026），覆盖真时延器件与电路、从全时延与稀疏时延到子阵混合及相时联合（JPTA）的阵列架构、时延-相位预编码、彩虹波束训练与频向映射、近场宽带聚焦，以及感知定位应用。每条记录统一编号（T001–T161），归入硬件层级、功能、相时结构与频段四个正交维度，并附原文披露的硬件指标。题录信息与 Zotero 库机器核对；硬件指标按题名或摘要原文照录并标 † 待核，已逐项核对正文者不标 †（`verified: full`）；原文未披露者一律留空，不做推算。
+本仓库索引 **161** 篇相时阵波束赋形文献（2016–2026），覆盖真时延器件与电路、从全时延与稀疏时延到子阵混合及相时联合（JPTA）的阵列架构、时延-相位预编码、彩虹波束训练与频向映射、近场宽带聚焦，以及感知定位应用。每条记录具有稳定 ID，归入硬件层级、功能、相时结构与频段四个正交维度，并附原文披露的硬件指标。题录信息与 Zotero 库机器核对；硬件指标按题名或摘要原文照录并标 † 待核，已逐项核对正文者不标 †（`verified: full`）；原文未披露者一律留空，不做推算。
 
 * * *
 
@@ -331,7 +331,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 
 | Field | Definition |
 |---|---|
-| ID | T001–T161, ordered by publication date from oldest to newest. When only year or month is known, the first day of that year/month is used as the sort key. |
+| ID | Existing records keep IDs such as T001. New IDs use T- followed by the Zotero item key. The tables are ordered by publication date. When only year or month is known, the first day of that year/month is used as the sort key. |
 | Publication date | Journal papers use the publication date, conference papers the conference date, preprints the first public release. When both a preprint and a formal version exist, only the formal version is kept. |
 | Phase-time structure | Assigned from title and abstract; a **normalized label**, not the authors' own wording. Exactly one primary label per entry. |
 | Layer | Multi-valued. Device work often also involves array and system layers, so layer totals exceed the entry count. |
@@ -532,7 +532,7 @@ python tools/build_site.py       # 3. regenerate assets/data.js, README.md and R
 python tools/plot_figs.py        # 4. (optional) redraw both Chinese and English figures
 ```
 
-To correct an automatic inference, add an override to `data/overrides.yml` and rerun steps 2 and 3; multiple versions of the same work are merged with `merge_into`.
+To correct an automatic inference, add an override keyed by the Zotero item key to `data/overrides.yml` and rerun steps 2 and 3; multiple versions of the same work are merged with `merge_into`.
 
 ## Citation
 

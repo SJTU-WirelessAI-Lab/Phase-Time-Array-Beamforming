@@ -272,7 +272,7 @@ def aff_cell(r, lang):
 def build_table_b(recs, tax, lang):
     u = UI[lang]
     rows = []
-    for r in sorted(recs, key=lambda x: (x["year"] or 0, x["id"])):
+    for r in sorted(recs, key=lambda x: x["year"] or 0):
         m = r.get("metrics") or {}
         rows.append([
             idcell(r), str(r["year"] or "—"), esc(author_str(r)),
@@ -309,7 +309,7 @@ def build_table_impl(recs, tax, lang):
 def build_lit_table(recs, tax, lang, with_counts=False):
     u = UI[lang]
     rows = []
-    for r in sorted(recs, key=lambda x: (x["year"] or 0, x["id"])):
+    for r in sorted(recs, key=lambda x: x["year"] or 0):
         m = r.get("metrics") or {}
         if with_counts:
             rows.append([idcell(r), str(r["year"] or "—"), esc(author_str(r)),
@@ -387,7 +387,7 @@ TEMPLATE_ZH = """# 相时阵波束赋形索引 · Phase Time Array Beamforming: 
 
 ## Abstract
 
-This repository indexes **{n}** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a single identifier (**T001–{last_id}**), four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review (†); entries whose delay cell was adjudicated against the **full text** carry no dagger and `verified: full` in the data. The delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
+This repository indexes **{n}** publications (2016–2026) on phase-time array beamforming. It covers true-time-delay (TTD) delay elements and circuits, array architectures ranging from full-TTD and sparse-TTD to subarray and joint phase-time (JPTA) topologies, delay-phase precoding, rainbow-beam training and frequency-direction mapping, near-field wideband focusing, and sensing/localization applications. Every entry is normalized into one record with a stable identifier, four orthogonal facets — hardware layer, function, phase-time structure and band — and a set of hardware metrics where reported. Bibliographic fields are machine-verified against the Zotero library. Hardware metrics are quoted **verbatim from titles or abstracts** and marked for review (†); entries whose delay cell was adjudicated against the **full text** carry no dagger and `verified: full` in the data. The delay-implementation facet is adjudicated by reading each title and abstract, and is left blank rather than inferred when the source does not disclose it. No value is imputed: an em dash means the original text does not disclose it. Data are released under CC BY 4.0, site code under MIT.
 
 * * *
 
@@ -481,7 +481,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 
 | 项目 | 说明 |
 |---|---|
-| 编号 | T001–{last_id}，按发表时间从旧到新排列。时间只精确到年或月时，以该年/该月首日作为排序值。 |
+| 编号 | 历史条目沿用 T001 等 ID，新条目使用 T- 加 Zotero 条目 key。表格按发表时间排序。时间只精确到年或月时，以该年/该月首日作为排序值。 |
 | 发表时间 | 正式发表取出版时间；会议取会议时间；预印本取首版公开时间。同一工作存在预印本与正式版时只保留正式版。 |
 | 相时结构 | 依据题名与摘要判定，属**归一化标签**而非原文用语；一条工作只取一个主标签。 |
 | 层级 | 多值。器件类工作常同时涉及阵列与系统，故各层合计大于条目总数。 |
@@ -521,7 +521,7 @@ python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / READ
 python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
 ```
 
-需要修正自动推断时，写入 `data/overrides.yml` 后重跑第 2、3 步；同一工作的多版本合并用 `merge_into` 声明。
+需要修正自动推断时，用 Zotero 条目 key 写入 `data/overrides.yml` 后重跑第 2、3 步；同一工作的多版本合并用 `merge_into` 声明。
 
 ## 引用
 
@@ -570,7 +570,7 @@ Browse online (searchable, five facet filters, Chinese/English toggle at the top
 
 ## 摘要
 
-本仓库索引 **{n}** 篇相时阵波束赋形文献（{y0}–{y1}），覆盖真时延器件与电路、从全时延与稀疏时延到子阵混合及相时联合（JPTA）的阵列架构、时延-相位预编码、彩虹波束训练与频向映射、近场宽带聚焦，以及感知定位应用。每条记录统一编号（T001–{last_id}），归入硬件层级、功能、相时结构与频段四个正交维度，并附原文披露的硬件指标。题录信息与 Zotero 库机器核对；硬件指标按题名或摘要原文照录并标 † 待核，已逐项核对正文者不标 †（`verified: full`）；原文未披露者一律留空，不做推算。
+本仓库索引 **{n}** 篇相时阵波束赋形文献（{y0}–{y1}），覆盖真时延器件与电路、从全时延与稀疏时延到子阵混合及相时联合（JPTA）的阵列架构、时延-相位预编码、彩虹波束训练与频向映射、近场宽带聚焦，以及感知定位应用。每条记录具有稳定 ID，归入硬件层级、功能、相时结构与频段四个正交维度，并附原文披露的硬件指标。题录信息与 Zotero 库机器核对；硬件指标按题名或摘要原文照录并标 † 待核，已逐项核对正文者不标 †（`verified: full`）；原文未披露者一律留空，不做推算。
 
 * * *
 
@@ -664,7 +664,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 
 | Field | Definition |
 |---|---|
-| ID | T001–{last_id}, ordered by publication date from oldest to newest. When only year or month is known, the first day of that year/month is used as the sort key. |
+| ID | Existing records keep IDs such as T001. New IDs use T- followed by the Zotero item key. The tables are ordered by publication date. When only year or month is known, the first day of that year/month is used as the sort key. |
 | Publication date | Journal papers use the publication date, conference papers the conference date, preprints the first public release. When both a preprint and a formal version exist, only the formal version is kept. |
 | Phase-time structure | Assigned from title and abstract; a **normalized label**, not the authors' own wording. Exactly one primary label per entry. |
 | Layer | Multi-valued. Device work often also involves array and system layers, so layer totals exceed the entry count. |
@@ -703,7 +703,7 @@ python tools/build_site.py       # 3. regenerate assets/data.js, README.md and R
 python tools/plot_figs.py        # 4. (optional) redraw both Chinese and English figures
 ```
 
-To correct an automatic inference, add an override to `data/overrides.yml` and rerun steps 2 and 3; multiple versions of the same work are merged with `merge_into`.
+To correct an automatic inference, add an override keyed by the Zotero item key to `data/overrides.yml` and rerun steps 2 and 3; multiple versions of the same work are merged with `merge_into`.
 
 ## Citation
 
@@ -757,7 +757,7 @@ def main():
     se = [r for r in R if set(r["facets"]["function"]) & {"sensing", "fundamentals"}]
 
     common = dict(
-        n=len(R), nc=len(core), nb=len(bg), last_id="T%03d" % len(R),
+        n=len(R), nc=len(core), nb=len(bg),
         y0=S["year_min"], y1=S["year_max"], ya=S["years_active"],
         vj=S["by_venue_type"].get("journal", 0),
         vc=S["by_venue_type"].get("conference", 0),
