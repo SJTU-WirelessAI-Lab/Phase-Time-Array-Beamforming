@@ -53,7 +53,7 @@ ZWVIG9G2:
 # 原则：不因期刊名或常识推测。"transmission line""delay line" 一类泛词不作为判据。
 # =====================================================================
 
-2N6W4TWI:   # T001
+2N6W4TWI:   # T002
   venue: "EMERGING 2016, The Eighth International Conference on Emerging Networks and Systems Intelligence"
   venue_short: "EMERGING 2016"
   facets:
@@ -116,25 +116,25 @@ LRKBZ5SB:   # T025
     delay_impl: [switched_cap]
   notes: "多相时钟开关电容网络实现超越延时-带宽积的片上大延时；原标注的慢波线实为文中对比对象，已删"
 
-MG49YZU7:   # T037
+MG49YZU7:   # T048
   metrics:
     freq_lo_ghz: 360
     freq_hi_ghz: 400
   notes: "双端口 CIW 漏波天线把频率映射到空间，360–400 GHz 单次定位多节点"
 
-HY8VF5HF:   # T041
+HY8VF5HF:   # T050
   facets:
     delay_impl: [photonic]
   notes: "光子真时延器件的综述（IEEE Access，按维护者口径保留但不作代表性论著引用）"
 
-9MJDUG5W:   # T049
+9MJDUG5W:   # T047
   facets:
     delay_impl: [lc]
   metrics:
     tech: "CMOS 65 nm"
   notes: "交换电感-电容（commutated-LC）LPTV 延时电路；作者明确指出其与开关电容方案的区别在于引入电感这一自由度，故不记开关电容"
 
-3UKE33JC:   # T050（已并入 ESSCIRC 2021 会议版）
+3UKE33JC:   # T049（已并入 ESSCIRC 2021 会议版）
   facets:
     delay_impl: [digital_baseband]
   metrics:
@@ -154,7 +154,7 @@ QCXHG6NG:   # T060
     delay_impl: [switched_cap]
   notes: "时间交织多级开关电容（TIMS-SC），0.2–2 GHz、2.55–448.6 ns、330 ns/mm²；RFIC 2022 会议版的期刊扩展版"
 
-RV5IRWNK:   # T067
+RV5IRWNK:   # T066
   facets:
     delay_impl: [var_line]
   metrics:
@@ -164,23 +164,23 @@ RV5IRWNK:   # T067
     tech: "CMOS 40 nm"
   notes: "伸缩线（trombone）结构，3 位、125 ps，版图 1.6×0.53 mm²；驱动 1024 阵元相时混合阵"
 
-HR2TR6NY:   # T073
+HR2TR6NY:   # T071
   facets:
     delay_impl: [var_line]
   notes: "反射式结构，用 3D 可变 TTD 反射器改变波导到地的路径长度，在亚波长尺寸内实现准真时延（Nature 627: 88–94）"
 
-LC2DTSYZ:   # T083
+LC2DTSYZ:   # T081
   facets:
     delay_impl: [metasurface, antenna_level]
   notes: "磁电偶极子 + 带状线延时的透射阵单元，相位覆盖 1200°；延时在单元内由线长设定"
 
-7BKS7WDP:   # T107
+7BKS7WDP:   # T109
   scope: bg
   facets:
     delay_impl: []
   notes: "6G 先进收发机技术教程性综述（近场、超大规模 MIMO、相时阵），非器件本体，降为背景"
 
-XNNKLQYN:   # T110
+XNNKLQYN:   # T101
   facets:
     delay_impl: [slow_wave_tl]
   metrics:
@@ -191,18 +191,18 @@ XNNKLQYN:   # T110
     tech: "SiGe BiCMOS 0.13 µm"
   notes: "人工传输线（ATL）延时单元，6 位、6 ps 步进、378 ps 最大延时，芯片 3×0.9 mm²、141.6 ps/mm²"
 
-AC2QRZE7:   # T120
+AC2QRZE7:   # T116
   facets:
     band: cmwave
     delay_impl: [photonic]
   notes: "光子集成光真时延 Blass 矩阵，Ku 段同时合成五个无斜视波束，兼做雷达感知与通信"
 
-XALFVXN7:   # T130
+XALFVXN7:   # T129
   facets:
     delay_impl: [photonic]
   notes: "频率梳 + 频率分集阵 + 光子混频，明确取消延时线；原标注的开关线系关键词误命中"
 
-PI5WXD4J:   # T127
+PI5WXD4J:   # T126
   facets:
     delay_impl: [photonic]
   metrics:
@@ -210,27 +210,27 @@ PI5WXD4J:   # T127
     res_ps: 4.93
   notes: "硅基 8 通道集成可调光真时延线（OTTDL），单通道 310.84 ps、4.93 ps 步进、状态切换 60 ns；全连接多波束网络"
 
-SLFFSPQW:   # T131
+SLFFSPQW:   # T130
   scope: bg
   facets:
     delay_impl: []
   notes: "时间调制非互易移相器实现收发解耦扫描；机制是相位而非时延，降为背景"
 
-8GVFMT43:   # T156
+8GVFMT43:   # T147
   facets:
     delay_impl: [lc]
   metrics:
     tech: "CMOS 65 nm"
   notes: "LPTV 开关 LC 延时线，把 8 路径滤波器的谐波峰拼接成宽带通带，电感用于扩展带宽而非储能；题名含 delay-line 但并非开关线拓扑"
 
-ZHS5LC6G:   # T157
+ZHS5LC6G:   # T148
   facets:
     delay_impl: [switched_line]
   metrics:
     delay_max_ps: 500
   notes: "选路式（path-selecting）TTD，标题 half-nanosecond 即约 500 ps；T 型线圈峰值电感做增益补偿"
 
-XSEUTXNT:   # T160
+XSEUTXNT:   # T152
   verified: full
   facets:
     band: cmwave
@@ -251,7 +251,7 @@ XSEUTXNT:   # T160
     n_rf: 4
   notes: "TTD 芯片为选路式（path-selecting）开关线拓扑，65 nm 体硅、3.3 V、最大 0.8 W、封装 2.6×5.15 mm²；5–34 GHz 内延时 1 ns、7 位（步进 8 ps），10.7–12.7 GHz 群时延 RMS 误差 <2.5 ps，为作者前作 TCAS-I 2025 线延迟时的改进版；4 颗芯片分别馈 4 块 16×16 Ku 子阵，子阵内移相器以同步相位偏置补偿 TTD 量化残差（11.7 GHz 处 8 ps 折合 33.7°），属相时联合阵"
 
-IXY4YQN5:   # T165
+IXY4YQN5:   # T160
   facets:
     band: multi
     delay_impl: [var_line, lc, slow_wave_tl]
@@ -262,7 +262,7 @@ IXY4YQN5:   # T165
     freq_hi_ghz: 31
   notes: "混合型：反射式 TTD + 两级全通网络（APN）TTD + 慢波传输线提面积效率；21–31 GHz、52.8 ps、4.8 ps 步进"
 
-6UD7LY7I:   # T074
+6UD7LY7I:   # T072
   verified: full
   facets:
     delay_impl: [switched_cap]

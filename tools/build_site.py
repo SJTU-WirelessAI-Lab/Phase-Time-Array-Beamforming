@@ -483,7 +483,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 
 | 项目 | 说明 |
 |---|---|
-| 编号 | 历史条目沿用 T001 等 ID，新条目使用 T- 加 Zotero 条目 key。表格按发表时间排序。时间只精确到年或月时，以该年/该月首日作为排序值。 |
+| 编号 | `Txxx` 按发表时间升序统一分配，同一年内按月、按日排列；日期精确到年/月/日，仅知年份的条目排在当年末尾。表格按发表时间排序。 |
 | 发表时间 | 正式发表取出版时间；会议取会议时间；预印本取首版公开时间。同一工作存在预印本与正式版时只保留正式版。 |
 | 相时结构 | 依据题名与摘要判定，属**归一化标签**而非原文用语；一条工作只取一个主标签。 |
 | 层级 | 多值。器件类工作常同时涉及阵列与系统，故各层合计大于条目总数。 |
@@ -510,7 +510,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - **剔除**：{nd} 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 - **双语**：本文件为中文版，英文版见 [README.en.md](README.en.md)；在线站点右上角可切换中英文，默认按浏览器语言选择。
-- **检索与排序**：支持空格分隔多词搜索与八个维度筛选（含单位与高频作者）；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。编号按发表日期升序分配（`T001` 最早）。
+- **检索与排序**：支持空格分隔多词搜索与八个维度筛选（含单位与高频作者）；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。编号按发表时间（年 → 月 → 日）升序分配，同年内按月排列；仅知年份的条目排在当年末尾，日期来源见 `data/pubdates.yml`。
 - **卡片内容**：卡片显示逐篇人工核定的一句话「要点」（不直接贴摘要），并在底部给出 DOI／出版方论文链接。
 
 ## 贡献方式
@@ -668,7 +668,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 
 | Field | Definition |
 |---|---|
-| ID | Existing records keep IDs such as T001. New IDs use T- followed by the Zotero item key. The tables are ordered by publication date. When only year or month is known, the first day of that year/month is used as the sort key. |
+| ID | `Txxx` IDs are assigned in ascending order of publication time, month by month and day by day within a year. Entries known only by year are placed at the end of that year. The tables are ordered by publication date. |
 | Publication date | Journal papers use the publication date, conference papers the conference date, preprints the first public release. When both a preprint and a formal version exist, only the formal version is kept. |
 | Phase-time structure | Assigned from title and abstract; a **normalized label**, not the authors' own wording. Exactly one primary label per entry. |
 | Layer | Multi-valued. Device work often also involves array and system layers, so layer totals exceed the entry count. |
@@ -694,7 +694,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 - **Excluded**: {nd} non-literature items (attachments, web snapshots) are not indexed.
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
-- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including affiliation and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs are assigned in ascending publication date (`T001` is the earliest).
+- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including affiliation and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs follow publication time (year, then month, then day); entries known only by year sit at the end of that year, with date provenance recorded in `data/pubdates.yml`.
 - **Card content**: cards show a curated, paper-specific Highlights line (not the abstract), plus a DOI / publisher link at the bottom.
 
 ## Contributing

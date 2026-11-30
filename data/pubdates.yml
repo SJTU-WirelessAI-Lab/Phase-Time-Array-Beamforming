@@ -1,0 +1,64 @@
+# 出版日期覆盖层
+#
+# 用途：Zotero 条目 date 字段只有年份（如 "2024"）时，用于补齐月份/日期，
+#       使 T 编号能在同一年内按时间先后排列。键为 Zotero item key。
+#
+# 取值优先级（tools/build_data.py）：本文件 > Zotero date 字段。
+# 本文件缺失的条目仍按 Zotero 字段解析；若连月份也没有，排序时置于当年末尾
+# （不猜测月份），并在 review.csv 中标注。
+#
+# 数据来源：
+#   - Crossref（api.crossref.org）的 published-online / created / published-print，
+#     取与 Zotero 年份一致的最早可查日期；IEEE 的 01-01 批量登记日视为占位，弃用。
+#   - arXiv API（条目 2506.19381）。
+#   - 会议/期刊官网会期与期号（IEEE WCNC 2025、WSA 2020、《遥测遥控》2025 年第 4 期）。
+#
+# 编号会随时间重排，故本文件不写 Txxx，只写 Zotero key。
+
+# ---- 2020 ----
+NUC3TSLB: "2020-02"     # WSA 2020（24th ITG Workshop on Smart Antennas）会期 2020-02-18~20
+
+# ---- 2021 ----
+K6IYXXDZ: "2021-03"     # IEEE TWC 2021-03 期
+
+# ---- 2022 ----
+KHB8XD6Z: "2022-12"     # IEEE TSP，2022-12-21 上线
+8XALMZSA: "2022-08"     # IEEE Access，2022-08-19
+4HEA7BKL: "2022-07"     # IEEE Access，2022-07-12
+HY8VF5HF: "2022-07"     # IEEE Access，2022-07-11
+JR4UU2T8: "2022-12"     # IEEE CAS Magazine Vol.22 No.4（2022 年第四季度）
+
+# ---- 2024 ----
+56NCM8DK: "2024-12"     # IEEE TWC，2024-12-10 上线（正刊 2025-02）
+L2QMDGD6: "2024-01"     # IEEE TWC，2024-01-04 上线
+P8M2M3KK: "2024-08"     # IEEE TCOMM，2024-08-06 上线（正刊 2025-02）
+
+# ---- 2025 ----
+FKBLQGJN: "2025-01"     # IEEE JSAC，2025-01-30
+7BKS7WDP: "2025-01"     # IEEE JSAC，2025-01-29
+A9T8N2I4: "2025-03"     # IEEE TWC，2025-03-05
+VH37GBX5: "2025-03"     # IEEE JSSC，2025-03-18
+SHTNS2G7: "2025-03"     # IEEE LCOMM，2025-03-22
+XNNKLQYN: "2025-04"     # 遥测遥控 2025, 46(4): 33-39
+KN38JWSC: "2025-06-24"  # arXiv 2506.19381 首次提交
+J89GYVK7: "2025-08"     # ETT，2025-08-26 在线
+8Y7ZBXEE: "2025-09"     # IEEE LWC，2025-09-02
+ZWVIG9G2: "2025-10"     # IEEE TAP，2025-10-23 上线（正刊 2026-01）
+YBQLD7DZ: "2025-10-23"  # ACM 会议，2025-10-23
+WBCY5PKI: "2025-03"     # IEEE WCNC 2025 会期 2025-03-24~27（Milan）
+
+# ---- 2026 ----
+2ZAR3LEA: "2026-01"     # IEEE LWC，2026-01-12
+LVCBYUK9: "2026-01"     # IEEE OJ-COMS，2026-01-12
+Y5E38UEK: "2026-02"     # IEEE TCOMM，2026-02-10
+LM32VSTQ: "2026-03"     # IEEE LWC，2026-03-06
+JYMBSBJX: "2026-03"     # IEEE TWC，2026-03-19
+76WSXLNI: "2026-05"     # IEEE OJ-COMS，2026-05-22
+SWUYWHEN: "2026-05"     # IEEE TWC，2026-05-21
+TWPEWILX: "2026-06"     # China Communications，2026-06-02
+RJ65ZC8G: "2026-06"     # IEEE LWC，2026-06-24
+EX57M3XE: "2026-08"     # IEEE Access，2026-08-10
+F7L6XSSZ: "2026-10"     # IEEE LCOMM，2026-10-06
+HS4RSYQL: "2026-10"     # IEEE Communications Magazine，2026-10-16
+4PBJEP7V: "2026-11"     # IEEE IoT-J，2026-11-05
+8HBG472G: "2026-11"     # IEEE TSP，2026-11-16

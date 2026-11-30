@@ -3711,7 +3711,7 @@
   }
  },
  "by_record": {
-  "T001": {
+  "T002": {
    "insts": [],
    "first_raw": "",
    "matched_by": "title",
@@ -3727,7 +3727,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T012": {
+  "T013": {
    "title": "Fast Beam Alignment through Simultaneous Beam Steering and Power Spectrum Estimation Using a Frequency Scanning Array.",
    "year": 2020,
    "openalex": "https://openalex.org/W3082957346",
@@ -3781,13 +3781,13 @@
    "matched_by": "title",
    "match_score": 0
   },
-  "T056": {
+  "T058": {
    "insts": [],
    "first_raw": "",
    "matched_by": "title",
    "match_score": 0
   },
-  "T087": {
+  "T086": {
    "title": "Beamforming with Joint Phase and Time Array: System Design, Prototyping and Performance",
    "year": 2024,
    "openalex": "https://openalex.org/W4409156982",
@@ -3797,7 +3797,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T098": {
+  "T104": {
    "title": "An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems with Single RF Chain",
    "year": 2025,
    "openalex": "https://openalex.org/W4410227221",
@@ -3815,7 +3815,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T099": {
+  "T117": {
    "title": "Beam Squint Mitigation in Wideband Hybrid Beamformers: Full-TTD, Sparse-TTD, or Non-TTD?",
    "year": 2026,
    "openalex": "https://openalex.org/W4414683978",
@@ -3847,7 +3847,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T105": {
+  "T122": {
    "title": "Near‐Field Beamforming for Terahertz Communications With NLG and Massive MIMO",
    "year": 2025,
    "openalex": "https://openalex.org/W4413739358",
@@ -3857,19 +3857,19 @@
    "matched_by": "title",
    "match_score": 0.987
   },
-  "T109": {
+  "T113": {
    "insts": [],
    "first_raw": "",
    "matched_by": "title",
    "match_score": 0
   },
-  "T110": {
+  "T101": {
    "insts": [],
    "first_raw": "",
    "matched_by": "title",
    "match_score": 0
   },
-  "T118": {
+  "T114": {
    "title": "Cross Far- and Near-Field Beam Management Technologies in Millimeter-Wave and Terahertz MIMO Systems",
    "year": 2025,
    "openalex": "https://openalex.org/W4416113919",
@@ -3887,7 +3887,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T130": {
+  "T129": {
    "title": "Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communications",
    "year": 2026,
    "openalex": "https://openalex.org/W4417077341",
@@ -3905,7 +3905,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T129": {
+  "T128": {
    "title": "Fully-connected microwave photonic multi-beamformer with fast beam-steering for broadband wireless communication",
    "year": 2026,
    "openalex": "https://openalex.org/W7165122128",
@@ -3990,7 +3990,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T147": {
+  "T165": {
    "title": "Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Applications, and Technical Challenges",
    "year": 2026,
    "openalex": "https://openalex.org/W7167575418",
@@ -4000,7 +4000,7 @@
    "matched_by": "title",
    "match_score": 1.0
   },
-  "T162": {
+  "T155": {
    "insts": [],
    "first_raw": "",
    "matched_by": "title",

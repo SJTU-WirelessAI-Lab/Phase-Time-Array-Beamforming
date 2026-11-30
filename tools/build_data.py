@@ -26,6 +26,7 @@ MERGES = os.path.join(ROOT, "data", "merges.csv")
 LEGACY_IDS = os.path.join(ROOT, "data", "legacy_ids.json")
 MANUAL_ADD = os.path.join(ROOT, "data", "manual_additions.yml")
 SUMMARIES = os.path.join(ROOT, "data", "summaries.json")
+PUBDATES = os.path.join(ROOT, "data", "pubdates.yml")
 ZOTERO_KEY = re.compile(r"[A-Z0-9]{8}")
 
 TYPE_RANK = {"journalArticle": 3, "conferencePaper": 2, "preprint": 1}
@@ -269,21 +270,85 @@ def norm_title(s):
     return re.sub(r"[^a-z0-9]", "", s)
 
 
+def load_pubdates():
+    """data/pubdates.yml：出版日期覆盖层，键为 Zotero key，值为 "YYYY-MM" 或 "YYYY-MM-DD"。
+
+    用于 Zotero date 字段只到年份的条目：补齐月份后，T 编号才能在同一年内
+    按时间先后排列。值为空字符串表示"月份确实不可考"，排序时置于当年末尾。
+    """
+    if not os.path.exists(PUBDATES):
+        return {}
+    with open(PUBDATES, encoding="utf-8") as fh:
+        raw = yaml.safe_load(fh) or {}
+    out = {}
+    for key, val in raw.items():
+        if not isinstance(key, str) or not ZOTERO_KEY.fullmatch(key):
+            raise ValueError(f"pubdates.yml: {key!r} 应使用 Zotero 条目 key")
+        if val in (None, ""):
+            out[key] = None
+            continue
+        s = str(val).strip()
+        m = re.match(r"^(\d{4})-(\d{1,2})(?:-(\d{1,2}))?$", s)
+        if not m:
+            raise ValueError(f"pubdates.yml: {key} 的日期 {val!r} 应为 YYYY-MM 或 YYYY-MM-DD")
+        out[key] = (int(m.group(1)), int(m.group(2)), int(m.group(3) or 1))
+    return out
+
+
+MONTH_NAMES = {
+    "january": 1, "february": 2, "march": 3, "april": 4, "may": 5, "june": 6,
+    "july": 7, "august": 8, "september": 9, "october": 10, "november": 11, "december": 12,
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "jun": 6, "jul": 7, "aug": 8,
+    "sep": 9, "sept": 9, "oct": 10, "nov": 11, "dec": 12,
+    "一月": 1, "二月": 2, "三月": 3, "四月": 4, "五月": 5, "六月": 6,
+    "七月": 7, "八月": 8, "九月": 9, "十月": 10, "十一月": 11, "十二月": 12,
+}
+
+
 def parse_date(meta, data):
+    """尽量解析到日：支持 2024 / 2024-03 / 2024-03-15 / 3/2024 /
+    "25 January 2025" / "十月 23, 2025" 等 Zotero 常见写法。
+
+    返回 (year, month, day)，月份不可考时为 None（不猜测）。
+    """
     cands = [meta.get("parsedDate"), data.get("date"), data.get("dateAdded")]
+
+    def norm(y, m, d):
+        # Zotero 的 parsedDate 用 0 表示未知：2024-00-00 即"仅知年份"
+        m = int(m) if m and 1 <= int(m) <= 12 else None
+        d = int(d) if d and 1 <= int(d) <= 31 else 1
+        return y, m, d
+
     for raw in cands:
         if not raw:
             continue
-        m = re.search(r"(19|20)\d{2}", str(raw))
+        s = str(raw).strip()
+        m = re.search(r"(19|20)\d{2}", s)
         if not m:
             continue
         year = int(m.group(0))
-        mm = re.search(r"(19|20)\d{2}[-/\.](\d{1,2})", str(raw))
-        month = int(mm.group(2)) if mm else None
-        if month and not 1 <= month <= 12:
-            month = None
-        return year, month
-    return None, None
+
+        d = re.match(r"^(\d{4})-(\d{1,2})-(\d{1,2})", s)
+        if d:
+            return norm(year, d.group(2), d.group(3))
+        d = re.match(r"^(\d{4})[-/\.](\d{1,2})$", s)
+        if d:
+            return norm(year, d.group(2), 1)
+        d = re.match(r"^(\d{1,2})/(\d{4})$", s)
+        if d:
+            return norm(year, d.group(1), 1)
+        d = re.match(r"^(\d{1,2})\s+([A-Za-z]+)\.?,?\s+(\d{4})$", s)
+        if d and d.group(2).lower() in MONTH_NAMES:
+            return norm(year, MONTH_NAMES[d.group(2).lower()], 1)
+        # 中文年月日：十月 23, 2025 / 2025年10月23日
+        d = re.match(r"^([一二三四五六七八九十]+月)\s*(\d{1,2})\s*[,，]\s*(\d{4})$", s)
+        if d and d.group(1) in MONTH_NAMES:
+            return norm(year, MONTH_NAMES[d.group(1)], d.group(2))
+        d = re.match(r"^(\d{4})\s*年\s*(\d{1,2})\s*月(?:\s*(\d{1,2})\s*日)?$", s)
+        if d:
+            return norm(year, d.group(2), d.group(3) or 1)
+        return norm(year, None, 1)
+    return None, None, None
 
 
 def venue_of(data):
@@ -578,6 +643,7 @@ def build(args):
     tax = load_taxonomy()
     ovr = load_overrides()
     summaries = load_summaries()
+    pubdates = load_pubdates()
     additions = load_manual_additions()
     for key, d in additions.items():
         if not isinstance(key, str) or not ZOTERO_KEY.fullmatch(key):
@@ -633,7 +699,18 @@ def build(args):
         if not ZOTERO_KEY.fullmatch(key) or key in seen_keys:
             raise ValueError(f"Zotero 条目 key 格式错误或重复: {key!r}")
         seen_keys.add(key)
-        year, month = parse_date(it.get("meta", {}), d)
+        year, month, day = parse_date(it.get("meta", {}), d)
+        if key in pubdates:
+            # 覆盖层优先：Zotero 只到年份时补齐月份/日期，用于编号的时间排序
+            fixed = pubdates[key]
+            if fixed is None:
+                month, day = None, 1
+            else:
+                py, pm, pd = fixed
+                if year and py != year:
+                    raise ValueError(
+                        f"pubdates.yml: {key} 的年份 {py} 与 Zotero 的 {year} 不一致")
+                year, month, day = py, pm, pd
         title = clean_text(d.get("title"))
         venue = venue_of(d)
         rec = {
@@ -645,6 +722,7 @@ def build(args):
             "venue_type": TYPE_NAME.get(t, "other"),
             "year": year,
             "month": month,
+            "day": day,
             "doi": doi_of(d),
             "url": (d.get("url") or "").strip(),
             "abstract": clean_text(d.get("abstractNote")),
@@ -733,6 +811,7 @@ def build(args):
             tgt["authors"] = src["authors"]
         if not tgt.get("year") and src.get("year"):
             tgt["year"], tgt["month"] = src["year"], src.get("month")
+            tgt["day"] = src.get("day") or 1
         drop_keys.append(src_key)
         merge_rows.append([tgt["zotero_key"], tgt["venue_short"], tgt["year"], src_key,
                            "manual: " + str(o.get("merge_note", "同一工作的另一版本"))])
@@ -743,10 +822,13 @@ def build(args):
                 if p[1]["zotero_key"] in kept and p[2]["zotero_key"] in kept]
 
     # ---- 排序与编号 ----
+    # 按 (年, 月, 日) 升序；月份不可考的条目排在当年末尾（month=13），
+    # 不猜月份，避免"2024"被当成 2024-01 插到已知 1 月条目之前。
     def sort_key(r):
         y = r["year"] or 9999
-        m = r["month"] or 1
-        return (y, m, r["title"].lower())
+        m = r["month"] or 13
+        d = r["day"] or 1
+        return (y, m, d, r["title"].lower())
 
     merged.sort(key=sort_key)
 
@@ -799,7 +881,9 @@ def build(args):
             "venue_type": r["venue_type"],
             "year": r["year"],
             "month": r["month"],
-            "sort_date": "%04d-%02d-01" % (r["year"] or 0, r["month"] or 1),
+            "day": r["day"],
+            "sort_date": ("%04d-%02d-%02d" % (r["year"], r["month"], r["day"] or 1)
+                          if r["month"] else "%04d" % (r["year"] or 0)),
             "doi": r["doi"],
             "url": r["url"],
             "abstract": r["abstract"],
@@ -887,6 +971,8 @@ def build(args):
             inferred.append("delay_impl?")
         if not affs:
             missing.append("affiliation")
+        if not rec["month"]:
+            missing.append("pub_month")
         review_rows.append([rid, r["zotero_key"], rec["venue_short"], rec["year"] or "",
                             ";".join(missing), ";".join(inferred), rec["title"][:80].strip()])
 
