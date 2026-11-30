@@ -478,6 +478,16 @@
     return true;
   }
 
+  // 年内细排：编号与发表时间同向（T001 最旧、编号越大越新），
+  // 故按「年」排序时，同年内先按月日、再按编号，方向与该列保持一致——
+  // 「年份（新→旧）」下同年里编号大的（更新的）排前面。
+  function monthKey(r) {
+    var m = Number(r.month) || 13;   // 月份不可考 → 按惯例排到当年末尾
+    var d = Number(r.day) || 1;
+    return (m < 10 ? "0" + m : "" + m) + "-" + (d < 10 ? "0" + d : "" + d);
+  }
+  function idNum(r) { return parseInt(String(r.id).replace(/\D/g, ""), 10) || 0; }
+
   function filtered() {
     var list = R.filter(match);
     var key = state.sort;
@@ -485,7 +495,14 @@
     list.sort(function (a, b) {
       var va = sortVal(a, key), vb = sortVal(b, key);
       if (va !== vb) return (va > vb ? 1 : -1) * state.dir;
-      // 同值按编号升序兜底，保证排序稳定
+      if (key === "year") {
+        var ka = monthKey(a), kb = monthKey(b);
+        if (ka !== kb) return (ka > kb ? 1 : -1) * state.dir;
+        var ia = idNum(a), ib = idNum(b);
+        if (ia !== ib) return (ia > ib ? 1 : -1) * state.dir;
+        return 0;
+      }
+      // 其他列同值按编号升序兜底，保证排序稳定
       return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
     });
     return list;
