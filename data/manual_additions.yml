@@ -1,0 +1,239 @@
+# 人工补录：不在 Zotero TTD collection、但属于本索引范围的论文
+#
+# 键为 8 位大写字母/数字的内部 key，与 data/legacy_ids.json 一起决定稳定编号。
+# build_data.py 会把这些条目当作 Zotero 条目一起清洗、去重、编号；
+# `override` 中的字段在自动推断之后覆盖，用法与 data/overrides.yml 相同。
+# 单位写在 override.affiliations，顺序即作者顺序，first 标记首作者所在单位。
+#
+# 本批 7 条均为 Yasaman Ghasempour（普林斯顿大学）署名、以漏波天线/超表面的
+# 频率相关辐射实现频谱-空间映射，或研究宽带近场波束分裂抑制的论文。
+# 判据与补录说明见 CLEANING.md「十二、人工补录」节。
+
+MAN00001:
+  itemType: journalArticle
+  title: "Single-shot link discovery for terahertz wireless networks"
+  authors:
+    - Yasaman Ghasempour
+    - Rabi Shrestha
+    - Aaron Charous
+    - Edward W. Knightly
+    - Daniel M. Mittleman
+  venue: Nature Communications
+  date: "2020-04-24"
+  doi: 10.1038/s41467-020-15761-4
+  url: https://doi.org/10.1038/s41467-020-15761-4
+  abstract: |
+    Using a leaky-wave antenna with a broadband transmitter, we demonstrate a single-shot
+    approach for terahertz link discovery. The method relies on the width of a broad spectrum
+    and does not require phase information, enabling rapid mobility support in directional networks.
+  override:
+    venue_short: Nat. Commun.
+    scope: core
+    facets:
+      layer: [device, algorithm, system]
+      function: [photonic_device, beam_training, rainbow]
+      pt_mode: quasi_ttd
+      delay_impl: [leaky_wave]
+      band: thz
+    notes: "漏波天线把频率映射到出射角，宽带一次测量完成太赫兹链路发现；不需相位测量"
+    affiliations:
+      - {name: Rice University, cc: US, type: education, first: true}
+      - {name: Brown University, cc: US, type: education}
+
+MAN00002:
+  itemType: journalArticle
+  title: "Security and Angle-Frequency Coupling in Terahertz WLANs"
+  authors:
+    - Chia-Yi Yeh
+    - Yasaman Ghasempour
+    - Yasith Amarasinghe
+    - Daniel M. Mittleman
+    - Edward W. Knightly
+  venue: IEEE/ACM Transactions on Networking
+  date: "2023-10-09"
+  doi: 10.1109/TNET.2023.3321641
+  url: https://doi.org/10.1109/TNET.2023.3321641
+  abstract: |
+    First security study of terahertz WLANs employing antennas with angle-frequency coupling.
+    Using leaky-wave antennas as a representative, analytical models and over-the-air experiments
+    show non-uniform secrecy capacity across sub-channels and asymmetric performance across angles.
+  override:
+    venue_short: IEEE/ACM ToN
+    scope: core
+    facets:
+      layer: [algorithm, system]
+      function: [rainbow, fundamentals]
+      pt_mode: quasi_ttd
+      delay_impl: [leaky_wave]
+      band: thz
+    notes: "漏波天线的频率-角度耦合使各子信道保密容量不均；WiSec 2020 会议的期刊版"
+    affiliations:
+      - {name: Brown University, cc: US, type: education, first: true}
+      - {name: Massachusetts Institute of Technology, cc: US, type: education}
+      - {name: Princeton University, cc: US, type: education}
+      - {name: Aarhus University, cc: DK, type: education}
+      - {name: Rice University, cc: US, type: education}
+
+MAN00003:
+  itemType: conferencePaper
+  title: "Full-Duplex Beamforming in the Sub-Terahertz Regime"
+  authors:
+    - Subhajit Karmakar
+    - Atsutse Kludze
+    - Jacques Doumani
+    - Andrey Baydin
+    - Junichiro Kono
+    - Yasaman Ghasempour
+  venue: 2023 48th International Conference on Infrared, Millimeter, and Terahertz Waves (IRMMW-THz)
+  date: "2023-09-17"
+  doi: 10.1109/IRMMW-THz57677.2023.10298902
+  url: https://doi.org/10.1109/IRMMW-THz57677.2023.10298902
+  abstract: |
+    A full-duplex directional beamforming architecture that leverages the frequency-controlled
+    beam steering of a leaky-wave antenna together with the polarization-dependent response of
+    aligned single-wall carbon nanotubes.
+  override:
+    venue_short: IEEE IRMMW-THz
+    scope: core
+    facets:
+      layer: [device, array]
+      function: [photonic_device, architecture]
+      pt_mode: quasi_ttd
+      delay_impl: [leaky_wave]
+      band: subthz
+    notes: "漏波天线频率控制偏转 + 碳纳米管极化选择实现亚太赫兹全双工定向波束"
+    affiliations:
+      - {name: Princeton University, cc: US, type: education, first: true}
+      - {name: Rice University, cc: US, type: education}
+
+MAN00004:
+  itemType: conferencePaper
+  title: "Multiuser Localization with Leaky Wave Antennas"
+  authors:
+    - Yoni Bartal
+    - Yasaman Ghasempour
+    - George C. Alexandropoulos
+    - Yonina C. Eldar
+    - Tirza Routtenberg
+    - Nir Shlezinger
+  venue: 2025 IEEE 26th International Workshop on Signal Processing Advances in Wireless Communications (SPAWC)
+  date: "2025-07-07"
+  doi: 10.1109/SPAWC66079.2025.11143514
+  url: https://doi.org/10.1109/SPAWC66079.2025.11143514
+  abstract: |
+    Multiuser localization using leaky-wave antennas. LWAs enable frequency-dependent beam
+    steering with a single element through passive radiation leakage; the paper derives a
+    physics-compliant signal model, two localization algorithms and the CRB for angle estimation.
+  override:
+    venue_short: IEEE SPAWC
+    scope: core
+    facets:
+      layer: [algorithm, system]
+      function: [sensing, rainbow]
+      pt_mode: quasi_ttd
+      delay_impl: [leaky_wave]
+      band: thz
+    notes: "单漏波单元的频率偏转用于多用户定位，给出似然与谱相关两类估计及 CRB"
+    affiliations:
+      - {name: Ben-Gurion University of the Negev, cc: IL, type: education, first: true}
+      - {name: Princeton University, cc: US, type: education}
+      - {name: National and Kapodistrian University of Athens, cc: GR, type: education}
+      - {name: Weizmann Institute of Science, cc: IL, type: education}
+
+MAN00005:
+  itemType: journalArticle
+  title: "Wideband THz Multi-User Downlink Communications With Leaky Wave Antennas"
+  authors:
+    - Natalie Lang
+    - Yaela Gabay
+    - Nir Shlezinger
+    - Tirza Routtenberg
+    - Yasaman Ghasempour
+    - George C. Alexandropoulos
+    - Yonina C. Eldar
+  venue: IEEE Transactions on Wireless Communications
+  date: "2025-11-07"
+  doi: 10.1109/TWC.2025.3627643
+  url: https://doi.org/10.1109/TWC.2025.3627643
+  abstract: |
+    A model for LWA-aided wideband THz downlink systems that captures angle-frequency coupling
+    and spectral lobe width. An alternating optimization jointly designs LWA configuration,
+    subband allocation and power control for multi-user sum-rate maximization.
+  override:
+    venue_short: IEEE TWC
+    scope: core
+    facets:
+      layer: [algorithm, system]
+      function: [precoding, rainbow, fundamentals]
+      pt_mode: quasi_ttd
+      delay_impl: [leaky_wave]
+      band: thz
+    notes: "漏波天线频率选择波束用于太赫兹宽带多用户下行；联合优化配置、子带与功率"
+    affiliations:
+      - {name: Ben-Gurion University of the Negev, cc: IL, type: education, first: true}
+      - {name: Princeton University, cc: US, type: education}
+      - {name: National and Kapodistrian University of Athens, cc: GR, type: education}
+      - {name: Weizmann Institute of Science, cc: IL, type: education}
+
+MAN00006:
+  itemType: conferencePaper
+  title: "WiFocus: Bandwidth-Aware Beam Focusing in Wideband Sub-Terahertz Wireless Networks"
+  authors:
+    - Qiufeng Rui
+    - Haoze Chen
+    - Yasaman Ghasempour
+  venue: 2026 IEEE Conference on Computer Communications (INFOCOM)
+  date: "2026-05-18"
+  doi: 10.1109/INFOCOM59046.2026.11571374
+  url: https://doi.org/10.1109/INFOCOM59046.2026.11571374
+  abstract: |
+    Conventional phased arrays suffer severe beam split in wideband sub-THz near-field links.
+    WiFocus redistributes power across frequencies by strategically offsetting the beam focal
+    point, yielding a closed-form one-shot phase-manipulation solution; D-band over-the-air
+    measurements validate the design.
+  override:
+    venue_short: IEEE INFOCOM
+    scope: core
+    facets:
+      layer: [algorithm]
+      function: [squint_mitigation, nearfield]
+      pt_mode: phase_only
+      delay_impl: [na]
+      band: subthz
+    notes: "纯相移 focal-point 偏置缓解近场宽带波束分裂；作为时延方案的相移对照，D 频段实测"
+    affiliations:
+      - {name: Princeton University, cc: US, type: education, first: true}
+
+MAN00007:
+  itemType: conferencePaper
+  title: "One-Shot Beam Training for Reconfigurable Intelligent Surfaces"
+  authors:
+    - Qiufeng Rui
+    - Jurui Qi
+    - Haoze Chen
+    - Ruiyi Shen
+    - Atsutse Kludze
+    - Heyu Guo
+    - Gabriel M. Rebeiz
+    - Yasaman Ghasempour
+  venue: 2026 United States National Committee of URSI National Radio Science Meeting (USNC-URSI NRSM)
+  date: "2026-01-06"
+  doi: 10.23919/NRSM68586.2026.11551087
+  url: https://doi.org/10.23919/NRSM68586.2026.11551087
+  abstract: |
+    A wideband RIS creates unique spectral-spatial patterns so that a mobile user can map the
+    received power spectrum directly to its angular location relative to the RIS. The approach
+    is one-shot and experimentally demonstrated with a 144-element RIS over 3-4.8 GHz.
+  override:
+    venue_short: USNC-URSI NRSM
+    scope: core
+    facets:
+      layer: [array, algorithm]
+      function: [beam_training, rainbow]
+      pt_mode: quasi_ttd
+      delay_impl: [metasurface]
+      band: sub6
+    notes: "宽带 RIS 的频率相关响应生成频谱-空间签名，3–4.8 GHz 144 单元样机单次测角"
+    affiliations:
+      - {name: Princeton University, cc: US, type: education, first: true}
+      - {name: University of California San Diego, cc: US, type: education}

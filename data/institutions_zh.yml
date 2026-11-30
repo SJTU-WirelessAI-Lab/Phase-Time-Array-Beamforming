@@ -8,6 +8,7 @@
 # 归并发生在统计与显示之前，因此不会在卡片上出现同一所学校两次。
 
 names:
+  Aarhus University: 奥胡斯大学
   Aalto University: 阿尔托大学
   Arizona State University: 亚利桑那州立大学
   Asian Institute of Technology: 亚洲理工学院
@@ -18,6 +19,7 @@ names:
   Beijing Jiaotong University: 北京交通大学
   Beijing National Research Center for Information Science and Technology: 北京信息科学与技术国家研究中心
   Beijing University of Posts and Telecommunications: 北京邮电大学
+  Ben-Gurion University of the Negev: 内盖夫本-古里安大学
   Bilkent University: 比尔肯特大学
   Broadcom (United States): 博通（美国）
   Brown University: 布朗大学
@@ -70,11 +72,13 @@ names:
   Nanjing University of Aeronautics and Astronautics: 南京航空航天大学
   Nanjing University of Science and Technology: 南京理工大学
   Nanyang Technological University: 南洋理工大学
+  National and Kapodistrian University of Athens: 雅典国立卡波季斯特里安大学
   National Key Laboratory of Science and Technology on Communications: 通信抗干扰全国重点实验室
   National Research Council: 意大利国家研究委员会
   National Taiwan University: 台湾大学
   New York University: 纽约大学
   North Carolina State University: 北卡罗来纳州立大学
+  Northeastern University: 美国东北大学
   Osaka Metropolitan University: 大阪公立大学
   Osaka Prefecture University: 大阪府立大学
   Payame Noor University: 帕亚姆努尔大学
@@ -145,6 +149,7 @@ names:
   Université Paris-Saclay: 巴黎-萨克雷大学
   Villanova University: 维拉诺瓦大学
   Washington State University: 华盛顿州立大学
+  Weizmann Institute of Science: 魏茨曼科学研究所
   Wuhan National Laboratory for Optoelectronics: 武汉光电国家研究中心
   Wuhan University: 武汉大学
   Xidian University: 西安电子科技大学

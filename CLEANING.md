@@ -194,3 +194,29 @@
 - `data/merges.csv`：已合并的每一组及其判据；末尾以 `PROBABLE?` 开头的是未合并的候选对。
 - `data/overrides.yml`：人工覆盖层。改字段、改范围、撤销合并都在这里，重跑 `build_data.py` 即生效。
   第五节的每一条判定都对应其中一条以 Zotero key 或编号为键的记录，含 `notes` 判据。
+
+## 十二、人工补录：Ghasempour 组论文
+
+`data/manual_additions.yml` 是本索引的第二条入口，用于收录**不在 Zotero TTD collection、但属于本索引范围**的论文。
+条目被伪装成 Zotero item 后与原始条目一起清洗、去重、编号（T162–T168），`override` 字段与 `overrides.yml` 同义，
+单位直接写在 `override.affiliations`，中文校名仍在 `data/institutions_zh.yml` 维护。整套流程重跑 `build_data.py` 即可复现，
+不改动用户的 Zotero 库。
+
+本次补录 7 篇 Yasaman Ghasempour（普林斯顿大学）署名的论文。检索核对了 OpenAlex 作者 A5076487874（95 篇）、
+ORCID 0000-0002-4494-499X、IEEE Xplore 作者页与期刊页面。**未发现她署名的纯 TTD 器件/电路论文**；
+她的相时阵工作以漏波天线与频率相关辐射为主，故按「准真时延（quasi-TTD）」收录，另收一篇纯相移对照：
+
+| 编号 | 论文 | 出处 | 相时结构 / 实现 | 收录理由 |
+| --- | --- | --- | --- | --- |
+| T162 | Single-shot link discovery for terahertz wireless networks | Nat. Commun. 2020 | quasi-TTD / 漏波天线 | 频率-角度映射，单次链路发现 |
+| T163 | Security and Angle-Frequency Coupling in Terahertz WLANs | IEEE/ACM ToN 2023 | quasi-TTD / 漏波天线 | 角度-频率耦合与非均匀保密容量；WiSec 2020 的期刊版 |
+| T164 | Full-Duplex Beamforming in the Sub-Terahertz Regime | IEEE IRMMW-THz 2023 | quasi-TTD / 漏波天线 | 漏波频率偏转 + 碳纳米管极化选择 |
+| T165 | Multiuser Localization with Leaky Wave Antennas | IEEE SPAWC 2025 | quasi-TTD / 漏波天线 | 单漏波单元频率偏转用于多用户定位 |
+| T166 | Wideband THz Multi-User Downlink Communications With Leaky Wave Antennas | IEEE TWC 2025 | quasi-TTD / 漏波天线 | 频率选择波束 + 子带/功率联合优化 |
+| T167 | WiFocus: Bandwidth-Aware Beam Focusing in Wideband Sub-Terahertz Wireless Networks | IEEE INFOCOM 2026 | phase_only / 相移对照 | 焦点偏置缓解近场波束分裂，作为时延方案对照 |
+| T168 | One-Shot Beam Training for Reconfigurable Intelligent Surfaces | USNC-URSI NRSM 2026 | quasi-TTD / 超表面 | 宽带 RIS 频谱-空间签名，3–4.8 GHz 单次测角 |
+
+去重时剔除了与 T162、T166 重复的会议版（`10.1145/3372224.3380895`、`10.1109/ICASSP48485.2024.10446735`），
+以及纯近场/感知但不含频率-空间映射的论文（如 `10.1038/s41467-026-71793-2`）。DOI 与单位以 OpenAlex 为准，
+会议版题名与期刊版不同时以正式发表版本为准。Ghasempour 参与的另一篇专利「Flexible directional frequency multiplexing」
+（US20260088496A1 / WO2024059466A1）使用 delay-phased 阵列，但专利不属于本索引的文献范围，未收。

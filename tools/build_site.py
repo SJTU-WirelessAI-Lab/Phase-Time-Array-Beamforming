@@ -502,7 +502,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 ## 收录说明
 
 - **范围**：相时阵波束赋形的器件、电路、阵列架构、信号处理与系统研究，含延时单元与芯片、光子与漏波器件、混合波束赋形架构、波束斜视与分裂抑制、波束训练与码本、时延-相位预编码、近场宽带赋形、彩虹波束与频向映射、感知定位与通感一体化。
-- **数据来源**：条目元数据取自维护者的 Zotero 文献库（TTD 分类），经 `tools/fetch_zotero.py` 抓取、`tools/build_data.py` 归一后由 `tools/build_site.py` 生成本文。
+- **数据来源**：条目元数据取自维护者的 Zotero 文献库（TTD 分类），经 `tools/fetch_zotero.py` 抓取、`tools/build_data.py` 归一后由 `tools/build_site.py` 生成本文；另有 `data/manual_additions.yml` 补录不在 Zotero 中但属本索引范围的论文，与 Zotero 条目走同一条清洗、去重与编号流水线。
 - **去重**：同一工作若同时存在预印本与正式版、会议版与期刊版，只保留正式发表的一条，优先级为期刊 > 会议 > 预印本。共合并 {nm} 组重复，明细见 `data/merges.csv`。
 - **核验层级**：所有条目题录信息已核；标 † 的硬件指标取自题名或摘要、未与全文逐项核对；无 † 者取自原文正文（对应 `verified: full`，见 `data/pta.json`）；其余指标空缺表示原文未披露或尚未核校，`data/review.csv` 给出待补字段清单。
 - **剔除**：{nd} 条非文献条目（附件、网页快照）未计入索引。
@@ -517,7 +517,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 ```bash
 python tools/fetch_zotero.py     # 1. 从 Zotero 抓取最新元数据（或 --csv 指定导出文件）
 python tools/fetch_affiliations.py  # 1.5 抓取作者单位（OpenAlex）；单位有变动时才需重跑
-python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet -> data/pta.json
+python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet（含 manual_additions.yml）-> data/pta.json
 python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / README.en.md
 python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
 ```
@@ -685,7 +685,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 ## Scope and method
 
 - **Scope**: devices, circuits, array architectures, signal processing and systems for phase-time array beamforming — delay elements and ICs, photonic and leaky-wave devices, hybrid beamforming architectures, beam-squint and beam-split mitigation, beam training and codebooks, delay-phase precoding, near-field wideband focusing, rainbow beams and frequency-direction mapping, sensing, localization and ISAC.
-- **Data source**: entry metadata come from the maintainer's Zotero library (collection TTD), fetched by `tools/fetch_zotero.py`, normalized by `tools/build_data.py` and rendered by `tools/build_site.py`.
+- **Data source**: entry metadata come from the maintainer's Zotero library (collection TTD), fetched by `tools/fetch_zotero.py`, normalized by `tools/build_data.py` and rendered by `tools/build_site.py`. Entries in `data/manual_additions.yml` are also normalized through the same cleaning, deduplication and numbering pipeline.
 - **Deduplication**: where a work appears as preprint and formal paper, or as conference and journal version, only the formal one is kept, with priority journal > conference > preprint. **{nm}** duplicate groups were merged; details in `data/merges.csv`.
 - **Verification level**: bibliographic fields are machine-checked for every entry. Metrics marked † come from the title or abstract and were not checked line by line; metrics without † come from the body text (`verified: full` in `data/pta.json`). Any remaining blank means the source does not disclose it or it has not been reviewed yet — `data/review.csv` lists the fields still to fill.
 - **Excluded**: {nd} non-literature items (attachments, web snapshots) are not indexed.
@@ -700,7 +700,7 @@ The data source is `data/pta.json`; rendering lives in `assets/app.js`. To add o
 ```bash
 python tools/fetch_zotero.py     # 1. fetch fresh metadata from Zotero (or --csv for an export)
 python tools/fetch_affiliations.py  # 1.5 fetch author affiliations from OpenAlex; rerun only when they change
-python tools/build_data.py       # 2. clean, dedupe, number, infer facets -> data/pta.json
+python tools/build_data.py       # 2. clean, dedupe, number, infer facets (incl. manual_additions.yml) -> data/pta.json
 python tools/build_site.py       # 3. regenerate assets/data.js, README.md and README.en.md
 python tools/plot_figs.py        # 4. (optional) redraw both Chinese and English figures
 ```

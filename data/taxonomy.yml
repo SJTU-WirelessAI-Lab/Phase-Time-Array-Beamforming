@@ -109,7 +109,9 @@ country:
   CA: {zh: 加拿大, en: Canada}
   GB: {zh: 英国, en: UK}
   DE: {zh: 德国, en: Germany}
+  DK: {zh: 丹麦, en: Denmark}
   FR: {zh: 法国, en: France}
+  GR: {zh: 希腊, en: Greece}
   IT: {zh: 意大利, en: Italy}
   NL: {zh: 荷兰, en: Netherlands}
   BE: {zh: 比利时, en: Belgium}

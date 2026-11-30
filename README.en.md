@@ -2,9 +2,9 @@
 
 [中文](README.md) ｜ **English**
 
-A literature index for **phase-time array beamforming**: **161** works published between **2016** and **2026**, each normalized to publication date, first author, first-author affiliation, hardware layer (device / array / algorithm / system), phase-time structure, delay implementation, operating band and the hardware metrics disclosed in the source, with a full citation.
+A literature index for **phase-time array beamforming**: **168** works published between **2016** and **2026**, each normalized to publication date, first author, first-author affiliation, hardware layer (device / array / algorithm / system), phase-time structure, delay implementation, operating band and the hardware metrics disclosed in the source, with a full citation.
 
-Entries come in two scopes: **core (146)** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background (15)** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
+Entries come in two scopes: **core (153)** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background (15)** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
 Browse online (searchable, seven facet filters including research team, Chinese/English toggle in the header): <https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
 
@@ -12,7 +12,7 @@ Browse online (searchable, seven facet filters including research team, Chinese/
 
 ## 摘要
 
-本仓库索引 **161** 篇相时阵波束赋形文献（2016–2026），覆盖真时延器件与电路、从全时延与稀疏时延到子阵混合及相时联合（JPTA）的阵列架构、时延-相位预编码、彩虹波束训练与频向映射、近场宽带聚焦，以及感知定位应用。每条记录具有稳定 ID，归入硬件层级、功能、相时结构与频段四个正交维度，并附原文披露的硬件指标。题录信息与 Zotero 库机器核对；硬件指标按题名或摘要原文照录并标 † 待核，已逐项核对正文者不标 †（`verified: full`）；原文未披露者一律留空，不做推算。
+本仓库索引 **168** 篇相时阵波束赋形文献（2016–2026），覆盖真时延器件与电路、从全时延与稀疏时延到子阵混合及相时联合（JPTA）的阵列架构、时延-相位预编码、彩虹波束训练与频向映射、近场宽带聚焦，以及感知定位应用。每条记录具有稳定 ID，归入硬件层级、功能、相时结构与频段四个正交维度，并附原文披露的硬件指标。题录信息与 Zotero 库机器核对；硬件指标按题名或摘要原文照录并标 † 待核，已逐项核对正文者不标 †（`verified: full`）；原文未披露者一律留空，不做推算。
 
 * * *
 
@@ -36,10 +36,10 @@ Browse online (searchable, seven facet filters including research team, Chinese/
 
 ## At a glance
 
-- **161** entries (core 146 / background 15) spanning **2016 – 2026**, i.e. **11** active years.
-- Venue types: **103** journal, **46** conference, **12** preprint.
-- Layer distribution: device and circuit **32**, array architecture **12**, algorithm **100**, system and theory **39** (layers are multi-valued, so the sum exceeds the entry count).
-- Most frequent venues: IEEE TWC(18), arXiv(12), IEEE JSSC(10), IEEE JSAC(10), IEEE TCOM(8), IEEE WCL(7).
+- **168** entries (core 153 / background 15) spanning **2016 – 2026**, i.e. **11** active years.
+- Venue types: **106** journal, **50** conference, **12** preprint.
+- Layer distribution: device and circuit **34**, array architecture **14**, algorithm **106**, system and theory **43** (layers are multi-valued, so the sum exceeds the entry count).
+- Most frequent venues: IEEE TWC(19), arXiv(12), IEEE JSSC(10), IEEE JSAC(10), IEEE TCOM(8), IEEE WCL(7).
 - Most prolific first authors: Veljko Boljanovic(5), Dang Qua Nguyen(3), Qiuyan Xu(3), Ish Kumar Jain(3), Aditya Wadaskar(3), Ibrahim Pehlivan(3).
 
 The cross-tabulation below counts entries by year and phase-time structure. "TTD only" means elements carry true delay with no phase shifter; "Joint phase-time (JPTA)" corresponds to architectures that place both a phase shifter and a delay unit at every element or subarray; "Delay-phase precoding" covers joint optimisation of phase and delay codewords in baseband or RF; "Quasi-TTD" gathers photonic, leaky-wave and dispersive approximations; "Phase-only" is the conventional phased array usually used as the beam-squint reference.
@@ -50,14 +50,14 @@ The cross-tabulation below counts entries by year and phase-time structure. "TTD
 | 2017 | · | · | · | · | 1 | · | 1 |
 | 2018 | · | 1 | · | · | · | 2 | 3 |
 | 2019 | · | 3 | 1 | · | 1 | · | 5 |
-| 2020 | · | 4 | · | 3 | 1 | 2 | 10 |
+| 2020 | · | 4 | · | 4 | 1 | 2 | 11 |
 | 2021 | · | 5 | 1 | 1 | 2 | 5 | 14 |
 | 2022 | 3 | 9 | 1 | 2 | · | · | 15 |
-| 2023 | 1 | 6 | 2 | 1 | 1 | 1 | 12 |
+| 2023 | 1 | 6 | 2 | 3 | 1 | 1 | 14 |
 | 2024 | 3 | 17 | 5 | 2 | · | 2 | 29 |
-| 2025 | 5 | 20 | 4 | 3 | 3 | 7 | 42 |
-| 2026 | 6 | 12 | 4 | · | · | 6 | 28 |
-| **Total** | **18** | **77** | **18** | **14** | **9** | **25** | **161** |
+| 2025 | 5 | 20 | 4 | 5 | 3 | 7 | 44 |
+| 2026 | 6 | 12 | 4 | 1 | 1 | 6 | 30 |
+| **Total** | **18** | **77** | **18** | **20** | **10** | **25** | **168** |
 
 ![Entries per year and cumulative total](assets/fig-cumulative-en.png)
 
@@ -72,8 +72,8 @@ The cross-tabulation below counts entries by year and phase-time structure. "TTD
 | `joint_phase_time` | Joint phase-time (JPTA) | 18 | Each element or subarray carries both a phase shifter and a delay unit |
 | `ttd_only` | TTD only | 77 | Elements apply true time delay only, with no phase shifter |
 | `delay_phase` | Delay-phase precoding | 18 | Phase and delay codewords jointly optimized in baseband or RF |
-| `quasi_ttd` | Quasi-TTD | 14 | True delay approximated with photonic, dispersive or leaky-wave devices |
-| `phase_only` | Phase-only (reference) | 9 | Conventional phased array, used as the beam-squint reference |
+| `quasi_ttd` | Quasi-TTD | 20 | True delay approximated with photonic, dispersive or leaky-wave devices |
+| `phase_only` | Phase-only (reference) | 10 | Conventional phased array, used as the beam-squint reference |
 | `na` | Not applicable | 25 | Theory, propagation or protocol work without a specific phase-time structure |
 
 * * *
@@ -93,6 +93,7 @@ All entries at the device and circuit layer, background items included (marked b
 | [T009](https://ieeexplore.ieee.org/document/8786920/) | 2019 | Erfan Ghaderi et al. | Washington State University, USA +2 | An Integrated Discrete-Time Delay-Compensating Technique for Large-Array Beamformers | Digital baseband / discrete-time | Unspecified | — | — | — | — | IEEE TCAS-I |
 | [T013](https://doi.org/10.1109/ISSCC19947.2020.9063006) (bg) | 2020 | H.-C. Park et al. | Samsung Electronics, Korea | 4.1 A 39GHz-Band CMOS 16-Channel Phased-Array Transceiver IC with a Companion Dual-Stream IF Transceiver IC for 5G NR Base-Station Applications | — | 39 GHz† | — | — | — | — | IEEE ISSCC |
 | [T014](https://doi.org/10.23919/EuCAP48036.2020.9135934) | 2020 | Ali Araghi et al. | University of Surrey, UK | Holographic-Based mmW-Wideband Bidirectional Frequency Scanning Leaky Wave Antenna | Leaky-wave antenna | mmWave | — | — | — | — | EuCAP |
+| [T162](https://doi.org/10.1038/s41467-020-15761-4) | 2020 | Yasaman Ghasempour et al. | Rice University, USA +2 | Single-shot link discovery for terahertz wireless networks | Leaky-wave antenna | THz | — | — | — | — | Nat. Commun. |
 | [T020](https://dl.acm.org/doi/10.1145/3384419.3430717) | 2020 | Yasaman Ghasempour et al. | Rice University, USA +2 | LeakyTrack: non-coherent single-antenna nodal and environmental mobility tracking with a leaky-wave antenna | Leaky-wave antenna | Unspecified | — | — | — | — | ACM SenSys |
 | [T021](https://ieeexplore.ieee.org/document/9204450/) | 2020 | Minjae Jung & Byung-Wook Min | Yonsei University, Korea +2 | A Compact 3–30-GHz 68.5-ps CMOS True-Time Delay for Wideband Phased Array Systems | Switched line + Switched LC / all-pass | 3–30 GHz† | 68.5 ps† | CMOS | — | 4† | IEEE TMTT |
 | [T024](https://ieeexplore.ieee.org/document/9378791/) | 2021 | Aravind Nagulu et al. | Columbia University, USA +2 | A Full-Duplex Receiver With True-Time-Delay Cancelers Based on Switched-Capacitor-Networks Operating Beyond the Delay–Bandwidth Limit | Switched capacitor | sub-6 GHz | — | — | — | — | IEEE JSSC |
@@ -102,6 +103,7 @@ All entries at the device and circuit layer, background items included (marked b
 | [T048](https://ieeexplore.ieee.org/document/9567822/) | 2022 | Chung-Ching Lin et al. | Washington State University, USA +2 | Multi-Mode Spatial Signal Processor With Rainbow-Like Fast Beam Training and Wideband Communications Using True-Time-Delay Arrays | Digital baseband / discrete-time | mmWave | — | — | — | — | IEEE JSSC |
 | [T049](https://ieeexplore.ieee.org/document/10002553/) | 2022 | Yue Zhao & Lei Ge | Shenzhen University, China | A Simple Ultra-Wideband Transmit-Array With True Time Delay Lines | Metasurface / TTD transmitarray + Antenna-level delay | Unspecified | — | — | — | — | IEEE CAMA |
 | [T059](https://ieeexplore.ieee.org/document/10089498/) | 2023 | Travis Forbes et al. | Sandia National Laboratories, USA | A 0.2–2 GHz Time-Interleaved Multistage Switched-Capacitor Delay Element Achieving 2.55–448.6 ns Programmable Delay Range and 330 ns/mm² Area Efficiency | Switched capacitor | 0.2–2 GHz† | 2.55–448.6 ns† | — | — | — | IEEE JSSC |
+| [T164](https://doi.org/10.1109/IRMMW-THz57677.2023.10298902) | 2023 | Subhajit Karmakar et al. | Princeton University, USA +2 | Full-Duplex Beamforming in the Sub-Terahertz Regime | Leaky-wave antenna | sub-THz | — | — | — | — | IEEE IRMMW-THz |
 | [T064](https://ieeexplore.ieee.org/document/10193778/) | 2024 | Peigen Yu & Dixian Zhao | Southeast University, China +2 | Design Considerations for Wideband Hybrid Large-Scale Antenna Array and Implementation of a 5–23-GHz CMOS True-Time-Delay Circuit | Variable line (trombone / reflective) | 5–23 GHz† | 125 ps† | CMOS 40 nm | 0.85† | 3† | IEEE TCAS-II |
 | [T070](https://www.nature.com/articles/s41586-024-07075-y) | 2024 | Bala Govind et al. | Cornell University, USA | Ultra-compact quasi-true time delay for boosting wireless channel capacity | Variable line (trombone / reflective) | Unspecified | — | — | — | — | Nature |
 | [T071](https://ieeexplore.ieee.org/document/10528972/?arnumber=10528972) | 2024 | Mohamed Eleraky et al. | ETH Zurich, Switzerland +2 | A Mm-Wave Phase-Time Co-Apertured Transceiver Array with Beam Squinting Mitigation for Wideband Beamforming/Spatial-Nulling | Switched capacitor | 25–32 GHz | 120 ps | CMOS 45 nm SOI | 12.5 | — | IEEE CICC |
@@ -128,7 +130,7 @@ Where the delay is formed determines how a family of work should be judged: devi
 | Slow-wave / artificial line | 3 | Slow-wave and artificial transmission lines (ATL) trade phase velocity for delay in a short length | T005, T107, T157 |
 | Digital baseband / discrete-time | 3 | Delay realized in baseband or discrete time; scales with process, needs ADC/DAC support | T007, T009, T048 |
 | Photonic delay | 5 | Optical delay (fibre dispersion, integrated optical TTD lines, frequency combs); huge bandwidth, size and power counted separately | T001, T039, T117, T122, T125 |
-| Leaky-wave antenna | 3 | Frequency-scanning leaky-wave antennas map frequency to angle rather than using a lumped delay line | T014, T020, T035 |
+| Leaky-wave antenna | 5 | Frequency-scanning leaky-wave antennas map frequency to angle rather than using a lumped delay line | T014, T162, T020, T035, T164 |
 | Metasurface / TTD transmitarray | 2 | Delay set by stripline length inside transmitarray/metasurface cells, with spatial feeding | T049, T079 |
 | Antenna-level delay | 2 | Delay formed inside the antenna element, co-designed with the radiating structure | T049, T079 |
 
@@ -147,11 +149,13 @@ RF front-end topologies for phase-time arrays: fully connected TTD, sparse TTD, 
 | [T046](https://ieeexplore.ieee.org/document/9852650/?arnumber=9852650) | 2022 | Longfei Yan et al. | Shanghai Jiao Tong University, China +2 | Energy-Efficient Dynamic-Subarray With Fixed True-Time-Delay Design for Terahertz Wideband Hybrid Beamforming | TTD only | THz | — | — | IEEE JSAC |
 | [T050](http://arxiv.org/abs/2212.07484) | 2022 | Dang Qua Nguyen & Taejoon Kim | University of Kansas, USA | True-Time Delay-Based Hybrid Precoding Under Time Delay Constraints in Wideband THz Massive MIMO Systems | TTD only | THz | — | — | arXiv |
 | T055 | 2023 | Prabir K Saha | Analog Devices, USA | A Quantitative Analysis of the Power Advantage of Hybrid Beamforming for Multi-Beam Phased Array Receivers | Phase-only (reference) | mmWave | — | — | — |
+| [T164](https://doi.org/10.1109/IRMMW-THz57677.2023.10298902) | 2023 | Subhajit Karmakar et al. | Princeton University, USA +2 | Full-Duplex Beamforming in the Sub-Terahertz Regime | Quasi-TTD | sub-THz | — | — | IEEE IRMMW-THz |
 | [T065](https://ieeexplore.ieee.org/document/10381610/) | 2024 | Ping-Hsiang Chang & Tzi-Dar Chiueh | National Taiwan University, Taiwan +2 | Hybrid Beamforming for Wideband Terahertz Massive MIMO Communications with Low-Resolution Phase Shifters and True-Time-Delay | TTD only | THz | — | — | IEEE TWC |
 | [T105](https://ieeexplore.ieee.org/document/10937230/?arnumber=10937230) | 2025 | Abdolrasoul Sakhaei Gharagezlou et al. | University of Oulu, Finland | Optimizing TTD-based Wideband Hybrid Beamforming for Energy-Efficient Wireless Power Transfer | TTD only | Unspecified | — | — | IEEE CL |
 | [T118](https://ieeexplore.ieee.org/document/11161602/) | 2025 | Aditya Wadaskar & Danijela Cabric | University of California, Los Angeles, USA | Hybrid True-Time-Delay Array-Based Subband Beam Design for Multi-User Data Communication | TTD only | THz | — | — | IEEE ICC |
 | [T128](https://ieeexplore.ieee.org/document/11150370/) | 2025 | Mayur S. Marinaik & Naveen Kadayinti | Indian Institute of Technology Dharwad, India | A Review of True Time Delay-Based Beamforming and Analysis of Some Practical Implications | TTD only | Unspecified | — | — | IEEE Microwave Mag. |
 | [T133](http://arxiv.org/abs/2512.08162) | 2025 | Benjamin W. Domae et al. | University of California, Los Angeles, USA | Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility | TTD only | mmWave | — | — | arXiv |
+| [T168](https://doi.org/10.23919/NRSM68586.2026.11551087) | 2026 | Qiufeng Rui et al. | Princeton University, USA +2 | One-Shot Beam Training for Reconfigurable Intelligent Surfaces | Quasi-TTD | sub-6 GHz | — | — | USNC-URSI NRSM |
 
 * * *
 
@@ -163,6 +167,7 @@ Frequency-direction mapping (rainbow beams) turns wideband beam squint from a de
 |---|---|---|---|---|---|---|---|
 | [T010](https://ieeexplore.ieee.org/document/9048885/) | 2019 | Han Yan et al. | University of California, Los Angeles, USA | Wideband Millimeter-Wave Beam Training with True-Time-Delay Array Architecture | TTD only | mmWave | Asilomar |
 | T012 | 2020 | Christoph Jans et al. | Technische Universität Dresden, Germany | Fast Beam Alignment through Simultaneous Beam Steering and Power Spectrum Estimation Using a Frequency Scanning Array | Quasi-TTD | mmWave | — |
+| [T162](https://doi.org/10.1038/s41467-020-15761-4) | 2020 | Yasaman Ghasempour et al. | Rice University, USA +2 | Single-shot link discovery for terahertz wireless networks | Quasi-TTD | THz | Nat. Commun. |
 | [T015](https://ieeexplore.ieee.org/document/9154233/) | 2020 | Veljko Boljanovic et al. | University of California, Los Angeles, USA +2 | Design of Millimeter-Wave Single-Shot Beam Training for True-Time-Delay Array | TTD only | mmWave | IEEE SPAWC |
 | [T016](https://ieeexplore.ieee.org/document/9120815/) | 2020 | Christoph Jans et al. | Technische Universität Dresden, Germany | Frequency-Selective Analog Beam Probing for Millimeter Wave Communication Systems | Not applicable | mmWave | IEEE WCNC |
 | [T017](https://ieeexplore.ieee.org/document/9003298/) | 2020 | Bangzhao Zhai et al. | Shanghai Jiao Tong University, China | THzPrism : Frequency-Based Beam Spreading for Terahertz Communication Systems | TTD only | THz | IEEE WCL |
@@ -178,6 +183,7 @@ Frequency-direction mapping (rainbow beams) turns wideband beam squint from a de
 | [T054](https://ieeexplore.ieee.org/document/10229065/) | 2023 | Ish Kumar Jain et al. | University of California San Diego, USA | mmFlexible: Flexible Directional Frequency Multiplexing for Multi-user mmWave Networks | Delay-phase precoding | mmWave | IEEE INFOCOM |
 | [T056](https://doi.org/10.1109/ICASSP49357.2023.10094643) | 2023 | Veljko Boljanovic & Danijela Cabric | University of California, Los Angeles, USA | Joint Millimeter-Wave AoD and AoA Estimation Using one OFDM Symbol and Frequency-Dependent Beams | TTD only | mmWave | IEEE ICASSP |
 | [T057](https://ieeexplore.ieee.org/document/9957130/) | 2023 | Mingyao Cui et al. | Tsinghua University, China +2 | Near-Field Rainbow: Wideband Beam Training for XL-MIMO | Not applicable | Unspecified | IEEE TWC |
+| [T163](https://doi.org/10.1109/TNET.2023.3321641) | 2023 | Chia-Yi Yeh et al. | Brown University, USA +5 | Security and Angle-Frequency Coupling in Terahertz WLANs | Quasi-TTD | THz | IEEE/ACM ToN |
 | [T062](https://ieeexplore.ieee.org/document/10437220/?arnumber=10437220) | 2023 | Aditya Wadaskar et al. | University of California, Los Angeles, USA | Structured Two-Stage True-Time-Delay Array Codebook Design for Multi-User Wideband Beam Training | TTD only | Multi-band / general | IEEE GLOBECOM |
 | [T067](https://ieeexplore.ieee.org/document/10556361/?arnumber=10556361) | 2024 | Ding Zhao et al. | University of California, Los Angeles, USA | Fast Frequency-Direction Mapping Design for Data Communication With True-Time-Delay Array Architecture | TTD only | Unspecified | IEEE ICNC |
 | [T069](https://ieeexplore.ieee.org/document/10179244/) | 2024 | Seungnyun Kim et al. | Seoul National University, Korea +2 | Fast and Accurate Terahertz Beam Management via Frequency-Dependent Beamforming | TTD only | THz | IEEE TWC |
@@ -188,12 +194,15 @@ Frequency-direction mapping (rainbow beams) turns wideband beam squint from a de
 | [T111](https://ieeexplore.ieee.org/document/10978711/) | 2025 | Yeyue Cai et al. | Shanghai Jiao Tong University, China | Frequency-Dependent Beamforming for Hybrid Near-Far Field Communications Through Joint Phase-Time Arrays | Joint phase-time (JPTA) | Unspecified | IEEE WCNC |
 | [T115](https://ieeexplore.ieee.org/document/10983769/) | 2025 | Aditya Wadaska et al. | University of California, Los Angeles, USA +2 | Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with Millimeter Wave Testbed for Applications in Radar Systems | TTD only | mmWave | IEEE CICC |
 | [T116](https://ieeexplore.ieee.org/document/10845820/) | 2025 | Gui Zhou et al. | Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany +3 | Radar Rainbow Beams for Wideband mmWave Communication: Beam Training and Tracking | TTD only | mmWave | IEEE JSAC |
+| [T165](https://doi.org/10.1109/SPAWC66079.2025.11143514) | 2025 | Yoni Bartal et al. | Ben-Gurion University of the Negev, Israel +4 | Multiuser Localization with Leaky Wave Antennas | Quasi-TTD | THz | IEEE SPAWC |
 | [T121](https://ieeexplore.ieee.org/document/11149018/) | 2025 | Qiushi Liang et al. | Shanghai Jiao Tong University, China | CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam Radar | Joint phase-time (JPTA) | mmWave | IEEE ICC |
 | [T126](https://ieeexplore.ieee.org/document/11067952/) | 2025 | Yen-Chin Wang & Danijela Cabric | University of California, Los Angeles, USA | Initial Access Design for Millimeter Wave IoT Networks Based on Rainbow Link Protocol | TTD only | mmWave | IEEE IoT-J |
+| [T166](https://doi.org/10.1109/TWC.2025.3627643) | 2025 | Natalie Lang et al. | Ben-Gurion University of the Negev, Israel +4 | Wideband THz Multi-User Downlink Communications With Leaky Wave Antennas | Quasi-TTD | THz | IEEE TWC |
 | [T132](http://arxiv.org/abs/2512.18600) | 2025 | Juha Park et al. | Korea University, Korea +2 | Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Rainbow Beamforming Approach | Joint phase-time (JPTA) | Unspecified | arXiv |
 | [T138](https://ieeexplore.ieee.org/document/11334174/) | 2026 | Muhammad Qurratulain Khan et al. | Technische Universität Dresden, Germany | Frequency-Dependent Beamforming and Beam Training for XL-MIMO With Practical TTDs | Delay-phase precoding | Unspecified | IEEE WCL |
 | [T139](https://ieeexplore.ieee.org/document/11447364/) | 2026 | Yeyue Cai et al. | Shanghai Jiao Tong University, China | Hybrid Near/Far-Field Frequency-Dependent Beamforming via Phase-Time Arrays With Single RF Chain | Joint phase-time (JPTA) | Unspecified | IEEE TWC |
 | [T140](https://ieeexplore.ieee.org/document/11389848/) | 2026 | Cong Yu et al. | Beijing Jiaotong University, China +4 | Low-Overhead Sensing-Aided Communication with Frequency-Compensated Rainbow Beams | TTD only | Unspecified | IEEE TCOM |
+| [T168](https://doi.org/10.23919/NRSM68586.2026.11551087) | 2026 | Qiufeng Rui et al. | Princeton University, USA +2 | One-Shot Beam Training for Reconfigurable Intelligent Surfaces | Quasi-TTD | sub-6 GHz | USNC-URSI NRSM |
 | [T143](https://ieeexplore.ieee.org/document/11738913/) | 2026 | Juha Park et al. | Korea University, Korea +4 | Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Applications, and Technical Challenges | Not applicable | Unspecified | IEEE Commun. Mag. |
 | [T144](https://ieeexplore.ieee.org/document/11422914/) | 2026 | Yeyue Cai et al. | Shanghai Jiao Tong University, China | SPOT: Single-Shot Positioning via Trainable Near-Field Rainbow Beamforming | Joint phase-time (JPTA) | Unspecified | IEEE WCL |
 | [T148](https://ieeexplore.ieee.org/document/11646580/) | 2026 | Kitae Kang et al. | Sejong University, Korea | Two-Stage High-Resolution AoA Estimation with Rainbow Beams | TTD only | Unspecified | IEEE Access |
@@ -260,6 +269,7 @@ Joint delay-phase precoding, beam-split suppression, and the range-angle couplin
 | [T124](https://ieeexplore.ieee.org/document/10970425/) | 2025 | Jieni Zhang et al. | Southeast University, China +6 | Delay Alignment Modulation With Hybrid Analog/Digital Beamforming for Millimeter Wave and Terahertz Communications | Not applicable | Multi-band / general | IEEE TWC |
 | [T129](https://ieeexplore.ieee.org/document/10970022/) | 2025 | Mingming Duan et al. | Xidian University, China +3 | Channel Estimation and Hybrid Precoding for Massive MIMO-OTFS System With Doubly Squint | Not applicable | mmWave | IEEE TCOM |
 | [T130](https://ieeexplore.ieee.org/document/11193673/) | 2025 | Young-Han Nam et al. | Samsung Research America, USA | Joint Phase Time Array: Opportunities, Challenges, and System Design Considerations | Joint phase-time (JPTA) | mmWave | IEEE Commun. Mag. |
+| [T166](https://doi.org/10.1109/TWC.2025.3627643) | 2025 | Natalie Lang et al. | Ben-Gurion University of the Negev, Israel +4 | Wideband THz Multi-User Downlink Communications With Leaky Wave Antennas | Quasi-TTD | THz | IEEE TWC |
 | [T131](https://doi.org/10.1007/s11277-025-11891-4) | 2025 | J. Kavitha et al. | SRM Institute of Science and Technology, India +2 | Delay-Phase Joint Optimization for Wideband Hybrid Precoding Massive MIMO Systems with Angular Spread | Delay-phase precoding | THz | Wireless Pers. Commun. |
 | [T132](http://arxiv.org/abs/2512.18600) | 2025 | Juha Park et al. | Korea University, Korea +2 | Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Rainbow Beamforming Approach | Joint phase-time (JPTA) | Unspecified | arXiv |
 | [T134](https://ieeexplore.ieee.org/document/11534304/) | 2026 | Fadi F.M. Qaid et al. | King Fahd University of Petroleum and Minerals, Saudi Arabia +2 | A Hardware-Efficient Hybrid Beamforming Architecture for Near-Field Beam Training in 6G Wideband XL-MIMO Systems | Delay-phase precoding | Multi-band / general | IEEE OJ-COMS |
@@ -271,6 +281,7 @@ Joint delay-phase precoding, beam-split suppression, and the range-angle couplin
 | [T147](https://ieeexplore.ieee.org/document/11339963/) | 2026 | Damir Salakhov et al. | Innopolis University, Russia +3 | TTD-Based Hybrid Beamforming for Multi-User Near-Field Communications: A Riemannian Optimization Approach | TTD only | Unspecified | IEEE OJ-COMS |
 | [T153](https://www.nature.com/articles/s44459-026-00026-1) | 2026 | Bitan Banerjee et al. | Technische Universität Dresden, Germany +2 | Volumetric beam focusing: a new paradigm in extreme MIMO | Not applicable | Unspecified | npj Wireless Technol. |
 | [T154](https://link.springer.com/10.1007/s11432-025-4884-2) | 2026 | Shan Jiang et al. | Purple Mountain Laboratories, China +2 | Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation | Joint phase-time (JPTA) | cm-wave (C/X/Ku) | Sci. China Inf. Sci. |
+| [T167](https://doi.org/10.1109/INFOCOM59046.2026.11571374) | 2026 | Qiufeng Rui et al. | Princeton University, USA | WiFocus: Bandwidth-Aware Beam Focusing in Wideband Sub-Terahertz Wireless Networks | Phase-only (reference) | sub-THz | IEEE INFOCOM |
 
 * * *
 
@@ -292,6 +303,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T053](https://ieeexplore.ieee.org/document/10058989/?arnumber=10058989) | 2023 | Feifei Gao et al. | Tsinghua University, China +3 | Integrated Sensing and Communications With Joint Beam-Squint and Beam-Split for mmWave/THz Massive MIMO | TTD only | Multi-band / general | IEEE TCOM |
 | [T056](https://doi.org/10.1109/ICASSP49357.2023.10094643) | 2023 | Veljko Boljanovic & Danijela Cabric | University of California, Los Angeles, USA | Joint Millimeter-Wave AoD and AoA Estimation Using one OFDM Symbol and Frequency-Dependent Beams | TTD only | mmWave | IEEE ICASSP |
 | [T058](https://ieeexplore.ieee.org/document/10025717/) | 2023 | Naga Sasikanth Mannem et al. | Georgia Institute of Technology, USA | A Reconfigurable Phase-Time Array Transmitter Achieving Keyless Secured Transmission and Multi-Receiver Localization for Low-Latency Joint Communication and Sensing | Joint phase-time (JPTA) | Multi-band / general | IEEE JSSC |
+| [T163](https://doi.org/10.1109/TNET.2023.3321641) | 2023 | Chia-Yi Yeh et al. | Brown University, USA +5 | Security and Angle-Frequency Coupling in Terahertz WLANs | Quasi-TTD | THz | IEEE/ACM ToN |
 | [T063](https://ieeexplore.ieee.org/document/10791408/?arnumber=10791408) | 2024 | Hao Lei et al. | Beijing Jiaotong University, China +4 | Deep Learning Based Near-Field User Localization with Beam Squint in Wideband XL-MIMO Systems | TTD only | Unspecified | IEEE TWC |
 | [T066](https://ieeexplore.ieee.org/document/10623889/?arnumber=10623889) | 2024 | Jinyang Li et al. | Xidian University, China +2 | User Sensing in RIS-aided Wideband mmWave System with Beam-Squint and Beam-Split | TTD only | mmWave | IEEE TCOM |
 | [T068](https://ieeexplore.ieee.org/document/10646302/) | 2024 | Carl Collmann et al. | Technische Universität Dresden, Germany | Angle-of-Departure Estimation Algorithms for True-Time-Delay Antenna Arrays with Software-Defined Radio | TTD only | Unspecified | IEEE JC&S |
@@ -312,10 +324,12 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T115](https://ieeexplore.ieee.org/document/10983769/) | 2025 | Aditya Wadaska et al. | University of California, Los Angeles, USA +2 | Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with Millimeter Wave Testbed for Applications in Radar Systems | TTD only | mmWave | IEEE CICC |
 | [T116](https://ieeexplore.ieee.org/document/10845820/) | 2025 | Gui Zhou et al. | Friedrich-Alexander-Universität Erlangen-Nürnberg, Germany +3 | Radar Rainbow Beams for Wideband mmWave Communication: Beam Training and Tracking | TTD only | mmWave | IEEE JSAC |
 | [T119](https://ieeexplore.ieee.org/document/11143537/) | 2025 | Roman Klus et al. | Tampere University, Finland +2 | Deep Learning Based Near-Field Positioning in True-Time-Delay Array Systems | TTD only | mmWave | IEEE SPAWC |
+| [T165](https://doi.org/10.1109/SPAWC66079.2025.11143514) | 2025 | Yoni Bartal et al. | Ben-Gurion University of the Negev, Israel +4 | Multiuser Localization with Leaky Wave Antennas | Quasi-TTD | THz | IEEE SPAWC |
 | [T120](https://ieeexplore.ieee.org/document/11167932/) (bg) | 2025 | Qiaoyu Chen et al. | Nanjing Normal University, China +2 | Calibration for Multibeam Time-Modulated Array Antenna with Low Sidelobe Levels | Not applicable | Unspecified | IEEE iWEM |
 | [T121](https://ieeexplore.ieee.org/document/11149018/) | 2025 | Qiushi Liang et al. | Shanghai Jiao Tong University, China | CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam Radar | Joint phase-time (JPTA) | mmWave | IEEE ICC |
 | [T122](https://www.nature.com/articles/s41467-025-62854-z) | 2025 | Mian Wang et al. | Tsinghua University, China +2 | Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integrated sensing and communication | Quasi-TTD | sub-6 GHz | Nat. Commun. |
 | [T123](http://arxiv.org/abs/2509.14850) | 2025 | Aibiao Zhang et al. | Harbin Institute of Technology, China | Beam Squint Assisted Joint Angle-Distance Localization for Near-Field Communications | TTD only | Multi-band / general | arXiv |
+| [T166](https://doi.org/10.1109/TWC.2025.3627643) | 2025 | Natalie Lang et al. | Ben-Gurion University of the Negev, Israel +4 | Wideband THz Multi-User Downlink Communications With Leaky Wave Antennas | Quasi-TTD | THz | IEEE TWC |
 | [T135](https://ieeexplore.ieee.org/document/11548540/) | 2026 | Masahiro Takigawa et al. | KDDI Research, Japan | A preliminary evaluation on uplink coverage extension in millimeter wave communication using repeater with TTD array | Joint phase-time (JPTA) | mmWave | IEICE Communications Express |
 | [T136](http://arxiv.org/abs/2601.03735) | 2026 | Carl Collmann et al. | Technische Universität Dresden, Germany | Cramer-Rao Bound for Angle of Arrival Estimates in True-Time-Delay Systems | TTD only | Unspecified | arXiv |
 | [T145](https://ieeexplore.ieee.org/document/11797724/) (bg) | 2026 | Sangmok Shin et al. | Seoul National University, Korea +3 | Subarray-Based Fast Beam Management for Wideband MIMO Systems | Not applicable | mmWave | IEEE TSP |
@@ -360,6 +374,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | T012 | 2020 | Fast Beam Alignment through Simultaneous Beam Steering and Power Spectrum Estimation Using a Frequency Scanning Array | Christoph Jans et al. | — 2020 | — | core |
 | [T013](https://doi.org/10.1109/ISSCC19947.2020.9063006) | 2020 | 4.1 A 39GHz-Band CMOS 16-Channel Phased-Array Transceiver IC with a Companion Dual-Stream IF Transceiver IC for 5G NR Base-Station Applications | H.-C. Park et al. | IEEE ISSCC 2020 | [10.1109/ISSCC19947.2020.9063006](https://doi.org/10.1109/ISSCC19947.2020.9063006) | bg |
 | [T014](https://doi.org/10.23919/EuCAP48036.2020.9135934) | 2020 | Holographic-Based mmW-Wideband Bidirectional Frequency Scanning Leaky Wave Antenna | Ali Araghi et al. | EuCAP 2020 | [10.23919/EuCAP48036.2020.9135934](https://doi.org/10.23919/EuCAP48036.2020.9135934) | core |
+| [T162](https://doi.org/10.1038/s41467-020-15761-4) | 2020 | Single-shot link discovery for terahertz wireless networks | Yasaman Ghasempour et al. | Nat. Commun. 2020 | [10.1038/s41467-020-15761-4](https://doi.org/10.1038/s41467-020-15761-4) | core |
 | [T015](https://ieeexplore.ieee.org/document/9154233/) | 2020 | Design of Millimeter-Wave Single-Shot Beam Training for True-Time-Delay Array | Veljko Boljanovic et al. | IEEE SPAWC 2020 | [10.1109/SPAWC48557.2020.9154233](https://doi.org/10.1109/SPAWC48557.2020.9154233) | core |
 | [T016](https://ieeexplore.ieee.org/document/9120815/) | 2020 | Frequency-Selective Analog Beam Probing for Millimeter Wave Communication Systems | Christoph Jans et al. | IEEE WCNC 2020 | [10.1109/WCNC45663.2020.9120815](https://doi.org/10.1109/WCNC45663.2020.9120815) | core |
 | [T017](https://ieeexplore.ieee.org/document/9003298/) | 2020 | THzPrism : Frequency-Based Beam Spreading for Terahertz Communication Systems | Bangzhao Zhai et al. | IEEE WCL 2020 | [10.1109/LWC.2020.2974468](https://doi.org/10.1109/LWC.2020.2974468) | core |
@@ -405,6 +420,8 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T057](https://ieeexplore.ieee.org/document/9957130/) | 2023 | Near-Field Rainbow: Wideband Beam Training for XL-MIMO | Mingyao Cui et al. | IEEE TWC 2023 | [10.1109/TWC.2022.3222198](https://doi.org/10.1109/TWC.2022.3222198) | core |
 | [T058](https://ieeexplore.ieee.org/document/10025717/) | 2023 | A Reconfigurable Phase-Time Array Transmitter Achieving Keyless Secured Transmission and Multi-Receiver Localization for Low-Latency Joint Communication and Sensing | Naga Sasikanth Mannem et al. | IEEE JSSC 2023 | [10.1109/JSSC.2023.3237462](https://doi.org/10.1109/JSSC.2023.3237462) | core |
 | [T059](https://ieeexplore.ieee.org/document/10089498/) | 2023 | A 0.2–2 GHz Time-Interleaved Multistage Switched-Capacitor Delay Element Achieving 2.55–448.6 ns Programmable Delay Range and 330 ns/mm² Area Efficiency | Travis Forbes et al. | IEEE JSSC 2023 | [10.1109/JSSC.2023.3257545](https://doi.org/10.1109/JSSC.2023.3257545) | core |
+| [T164](https://doi.org/10.1109/IRMMW-THz57677.2023.10298902) | 2023 | Full-Duplex Beamforming in the Sub-Terahertz Regime | Subhajit Karmakar et al. | IEEE IRMMW-THz 2023 | [10.1109/IRMMW-THz57677.2023.10298902](https://doi.org/10.1109/IRMMW-THz57677.2023.10298902) | core |
+| [T163](https://doi.org/10.1109/TNET.2023.3321641) | 2023 | Security and Angle-Frequency Coupling in Terahertz WLANs | Chia-Yi Yeh et al. | IEEE/ACM ToN 2023 | [10.1109/TNET.2023.3321641](https://doi.org/10.1109/TNET.2023.3321641) | core |
 | [T060](https://ieeexplore.ieee.org/document/10369780/) | 2023 | Optical True Time Delay Compensation Network-Based Beam Tracking for THz Massive MIMO Systems | Shilong Jia et al. | ACP/POEM 2023 | [10.1109/ACP/POEM59049.2023.10369780](https://doi.org/10.1109/ACP/POEM59049.2023.10369780) | core |
 | [T061](https://ieeexplore.ieee.org/document/10437313/?arnumber=10437313) | 2023 | Delay-Phase Precoding to Alleviate Beam Defocus Effect for Circular Arrays | Zidong Wu & Linglong Dai | IEEE GLOBECOM 2023 | [10.1109/GLOBECOM54140.2023.10437313](https://doi.org/10.1109/GLOBECOM54140.2023.10437313) | core |
 | [T062](https://ieeexplore.ieee.org/document/10437220/?arnumber=10437220) | 2023 | Structured Two-Stage True-Time-Delay Array Codebook Design for Multi-User Wideband Beam Training | Aditya Wadaskar et al. | IEEE GLOBECOM 2023 | [10.1109/GLOBECOM54140.2023.10437220](https://doi.org/10.1109/GLOBECOM54140.2023.10437220) | core |
@@ -465,6 +482,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T117](https://opg.optica.org/abstract.cfm?URI=oe-33-10-20619) | 2025 | Integrated sensing and communication system based on a photonic integrated broadband multi-beamformer | Ruixuan Wang et al. | Opt. Express 2025 | [10.1364/OE.555053](https://doi.org/10.1364/OE.555053) | core |
 | [T118](https://ieeexplore.ieee.org/document/11161602/) | 2025 | Hybrid True-Time-Delay Array-Based Subband Beam Design for Multi-User Data Communication | Aditya Wadaskar & Danijela Cabric | IEEE ICC 2025 | [10.1109/ICC52391.2025.11161602](https://doi.org/10.1109/ICC52391.2025.11161602) | core |
 | [T119](https://ieeexplore.ieee.org/document/11143537/) | 2025 | Deep Learning Based Near-Field Positioning in True-Time-Delay Array Systems | Roman Klus et al. | IEEE SPAWC 2025 | [10.1109/SPAWC66079.2025.11143537](https://doi.org/10.1109/SPAWC66079.2025.11143537) | core |
+| [T165](https://doi.org/10.1109/SPAWC66079.2025.11143514) | 2025 | Multiuser Localization with Leaky Wave Antennas | Yoni Bartal et al. | IEEE SPAWC 2025 | [10.1109/SPAWC66079.2025.11143514](https://doi.org/10.1109/SPAWC66079.2025.11143514) | core |
 | [T120](https://ieeexplore.ieee.org/document/11167932/) | 2025 | Calibration for Multibeam Time-Modulated Array Antenna with Low Sidelobe Levels | Qiaoyu Chen et al. | IEEE iWEM 2025 | [10.1109/iWEM65640.2025.11167932](https://doi.org/10.1109/iWEM65640.2025.11167932) | bg |
 | [T121](https://ieeexplore.ieee.org/document/11149018/) | 2025 | CFARNet: Learning-Based High-Resolution Multi-Target Detection for Rainbow Beam Radar | Qiushi Liang et al. | IEEE ICC 2025 | [10.1109/ICCC65529.2025.11149018](https://doi.org/10.1109/ICCC65529.2025.11149018) | core |
 | [T122](https://www.nature.com/articles/s41467-025-62854-z) | 2025 | Frequency-comb-steered ultrawideband quasi-true-time-delay beamformer for integrated sensing and communication | Mian Wang et al. | Nat. Commun. 2025 | [10.1038/s41467-025-62854-z](https://doi.org/10.1038/s41467-025-62854-z) | core |
@@ -476,6 +494,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T128](https://ieeexplore.ieee.org/document/11150370/) | 2025 | A Review of True Time Delay-Based Beamforming and Analysis of Some Practical Implications | Mayur S. Marinaik & Naveen Kadayinti | IEEE Microwave Mag. 2025 | [10.1109/MMM.2024.3517545](https://doi.org/10.1109/MMM.2024.3517545) | core |
 | [T129](https://ieeexplore.ieee.org/document/10970022/) | 2025 | Channel Estimation and Hybrid Precoding for Massive MIMO-OTFS System With Doubly Squint | Mingming Duan et al. | IEEE TCOM 2025 | [10.1109/TCOMM.2025.3562357](https://doi.org/10.1109/TCOMM.2025.3562357) | core |
 | [T130](https://ieeexplore.ieee.org/document/11193673/) | 2025 | Joint Phase Time Array: Opportunities, Challenges, and System Design Considerations | Young-Han Nam et al. | IEEE Commun. Mag. 2025 | [10.1109/MCOM.001.2400677](https://doi.org/10.1109/MCOM.001.2400677) | core |
+| [T166](https://doi.org/10.1109/TWC.2025.3627643) | 2025 | Wideband THz Multi-User Downlink Communications With Leaky Wave Antennas | Natalie Lang et al. | IEEE TWC 2025 | [10.1109/TWC.2025.3627643](https://doi.org/10.1109/TWC.2025.3627643) | core |
 | [T131](https://doi.org/10.1007/s11277-025-11891-4) | 2025 | Delay-Phase Joint Optimization for Wideband Hybrid Precoding Massive MIMO Systems with Angular Spread | J. Kavitha et al. | Wireless Pers. Commun. 2025 | [10.1007/s11277-025-11891-4](https://doi.org/10.1007/s11277-025-11891-4) | core |
 | [T132](http://arxiv.org/abs/2512.18600) | 2025 | Embracing Beam-Squint Effects for Wideband LEO Satellite Communications: A 3D Rainbow Beamforming Approach | Juha Park et al. | arXiv 2025 | [10.48550/arXiv.2512.18600](https://doi.org/10.48550/arXiv.2512.18600) | core |
 | [T133](http://arxiv.org/abs/2512.08162) | 2025 | Millimeter-Wave True-Time Delay Array Beamforming with Robustness to Mobility | Benjamin W. Domae et al. | arXiv 2025 | [10.48550/arXiv.2512.08162](https://doi.org/10.48550/arXiv.2512.08162) | core |
@@ -487,6 +506,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T139](https://ieeexplore.ieee.org/document/11447364/) | 2026 | Hybrid Near/Far-Field Frequency-Dependent Beamforming via Phase-Time Arrays With Single RF Chain | Yeyue Cai et al. | IEEE TWC 2026 | [10.1109/TWC.2026.3673927](https://doi.org/10.1109/TWC.2026.3673927) | core |
 | [T140](https://ieeexplore.ieee.org/document/11389848/) | 2026 | Low-Overhead Sensing-Aided Communication with Frequency-Compensated Rainbow Beams | Cong Yu et al. | IEEE TCOM 2026 | [10.1109/TCOMM.2026.3663508](https://doi.org/10.1109/TCOMM.2026.3663508) | core |
 | [T141](https://ieeexplore.ieee.org/document/11531197/) | 2026 | Mitigating Beam Squint in Wideband Transmission: A Hardware-Aware TTD Precoding for XL Arrays | Muhammad Qurratulain Khan et al. | IEEE TWC 2026 | [10.1109/TWC.2026.3693793](https://doi.org/10.1109/TWC.2026.3693793) | core |
+| [T168](https://doi.org/10.23919/NRSM68586.2026.11551087) | 2026 | One-Shot Beam Training for Reconfigurable Intelligent Surfaces | Qiufeng Rui et al. | USNC-URSI NRSM 2026 | [10.23919/NRSM68586.2026.11551087](https://doi.org/10.23919/NRSM68586.2026.11551087) | core |
 | [T142](https://ieeexplore.ieee.org/document/11721147/) | 2026 | Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Links | Do Ngoc Tuan et al. | IEEE CL 2026 | [10.1109/LCOMM.2026.3740964](https://doi.org/10.1109/LCOMM.2026.3740964) | core |
 | [T143](https://ieeexplore.ieee.org/document/11738913/) | 2026 | Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Applications, and Technical Challenges | Juha Park et al. | IEEE Commun. Mag. 2026 | [10.1109/MCOM.001.2600104](https://doi.org/10.1109/MCOM.001.2600104) | core |
 | [T144](https://ieeexplore.ieee.org/document/11422914/) | 2026 | SPOT: Single-Shot Positioning via Trainable Near-Field Rainbow Beamforming | Yeyue Cai et al. | IEEE WCL 2026 | [10.1109/LWC.2026.3671452](https://doi.org/10.1109/LWC.2026.3671452) | core |
@@ -502,6 +522,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | [T154](https://link.springer.com/10.1007/s11432-025-4884-2) | 2026 | Design of a wideband phased array using true-time-delay and phase-shifter (TTD-PS) hybrid beamforming for beam squint mitigation | Shan Jiang et al. | Sci. China Inf. Sci. 2026 | [10.1007/s11432-025-4884-2](https://doi.org/10.1007/s11432-025-4884-2) | core |
 | [T155](http://arxiv.org/abs/2605.06930) | 2026 | Homomorphic Directional Beamforming with Analog True Time Delay Arrays | Ibrahim Pehlivan & Danijela Cabric | arXiv 2026 | [10.48550/arXiv.2605.06930](https://doi.org/10.48550/arXiv.2605.06930) | core |
 | [T156](https://ieeexplore.ieee.org/document/11464689/) | 2026 | Near-Field Wideband Beamforming for ISAC via Algorithm Unrolling | Lei Wang et al. | IEEE ICASSP 2026 | [10.1109/ICASSP55912.2026.11464689](https://doi.org/10.1109/ICASSP55912.2026.11464689) | core |
+| [T167](https://doi.org/10.1109/INFOCOM59046.2026.11571374) | 2026 | WiFocus: Bandwidth-Aware Beam Focusing in Wideband Sub-Terahertz Wireless Networks | Qiufeng Rui et al. | IEEE INFOCOM 2026 | [10.1109/INFOCOM59046.2026.11571374](https://doi.org/10.1109/INFOCOM59046.2026.11571374) | core |
 | [T157](https://ieeexplore.ieee.org/document/11602475/) | 2026 | A 0.14-mm2 Mixed-Type True-Time Delay Circuit Based on Slow-Wave Transmission Lines Covering 52.8ps for 5G/B5G Carrier Aggregation | Qingbin Li et al. | IEEE IMS-RFTT 2026 | [10.1109/IMSRFTT43070.2026.11602475](https://doi.org/10.1109/IMSRFTT43070.2026.11602475) | core |
 | [T158](https://ieeexplore.ieee.org/document/11441973/) | 2026 | Beyond Beam Sweeping: One-Shot Satellite Acquisition With Doppler-Aware Rainbow Beamforming | Juha Park et al. | IEEE TVT 2026 | [10.1109/TVT.2026.3675366](https://doi.org/10.1109/TVT.2026.3675366) | core |
 | [T159](https://www.nature.com/articles/s44459-026-00058-7) | 2026 | Wireless wavefront shaping for non-coherent few-shot near-field localization | Vahid Yazdnian & Yasaman Ghasempour | npj Wireless Technol. 2026 | [10.1038/s44459-026-00058-7](https://doi.org/10.1038/s44459-026-00058-7) | core |
@@ -513,7 +534,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 ## Scope and method
 
 - **Scope**: devices, circuits, array architectures, signal processing and systems for phase-time array beamforming — delay elements and ICs, photonic and leaky-wave devices, hybrid beamforming architectures, beam-squint and beam-split mitigation, beam training and codebooks, delay-phase precoding, near-field wideband focusing, rainbow beams and frequency-direction mapping, sensing, localization and ISAC.
-- **Data source**: entry metadata come from the maintainer's Zotero library (collection TTD), fetched by `tools/fetch_zotero.py`, normalized by `tools/build_data.py` and rendered by `tools/build_site.py`.
+- **Data source**: entry metadata come from the maintainer's Zotero library (collection TTD), fetched by `tools/fetch_zotero.py`, normalized by `tools/build_data.py` and rendered by `tools/build_site.py`. Entries in `data/manual_additions.yml` are also normalized through the same cleaning, deduplication and numbering pipeline.
 - **Deduplication**: where a work appears as preprint and formal paper, or as conference and journal version, only the formal one is kept, with priority journal > conference > preprint. **9** duplicate groups were merged; details in `data/merges.csv`.
 - **Verification level**: bibliographic fields are machine-checked for every entry. Metrics marked † come from the title or abstract and were not checked line by line; metrics without † come from the body text (`verified: full` in `data/pta.json`). Any remaining blank means the source does not disclose it or it has not been reviewed yet — `data/review.csv` lists the fields still to fill.
 - **Excluded**: 2 non-literature items (attachments, web snapshots) are not indexed.
@@ -528,7 +549,7 @@ The data source is `data/pta.json`; rendering lives in `assets/app.js`. To add o
 ```bash
 python tools/fetch_zotero.py     # 1. fetch fresh metadata from Zotero (or --csv for an export)
 python tools/fetch_affiliations.py  # 1.5 fetch author affiliations from OpenAlex; rerun only when they change
-python tools/build_data.py       # 2. clean, dedupe, number, infer facets -> data/pta.json
+python tools/build_data.py       # 2. clean, dedupe, number, infer facets (incl. manual_additions.yml) -> data/pta.json
 python tools/build_site.py       # 3. regenerate assets/data.js, README.md and README.en.md
 python tools/plot_figs.py        # 4. (optional) redraw both Chinese and English figures
 ```

@@ -24,6 +24,7 @@ OUT = os.path.join(ROOT, "data", "pta.json")
 REVIEW = os.path.join(ROOT, "data", "review.csv")
 MERGES = os.path.join(ROOT, "data", "merges.csv")
 LEGACY_IDS = os.path.join(ROOT, "data", "legacy_ids.json")
+MANUAL_ADD = os.path.join(ROOT, "data", "manual_additions.yml")
 ZOTERO_KEY = re.compile(r"[A-Z0-9]{8}")
 
 TYPE_RANK = {"journalArticle": 3, "conferencePaper": 2, "preprint": 1}
@@ -110,6 +111,18 @@ def load_overrides():
     if not os.path.exists(p):
         return {}
     with open(p, encoding="utf-8") as fh:
+        return yaml.safe_load(fh) or {}
+
+
+def load_manual_additions():
+    """data/manual_additions.yml：不在 Zotero、但属于本索引范围的补录条目。
+
+    条目结构与 Zotero 原始 item 对齐，`override` 与 overrides.yml 同义；
+    内部 key 同样须为 8 位大写字母/数字，并在 legacy_ids.json 中分配稳定编号。
+    """
+    if not os.path.exists(MANUAL_ADD):
+        return {}
+    with open(MANUAL_ADD, encoding="utf-8") as fh:
         return yaml.safe_load(fh) or {}
 
 
@@ -479,8 +492,15 @@ def content_differs(a, b):
 def build(args):
     tax = load_taxonomy()
     ovr = load_overrides()
+    additions = load_manual_additions()
+    for key, d in additions.items():
+        if not isinstance(key, str) or not ZOTERO_KEY.fullmatch(key):
+            raise ValueError(f"manual_additions.yml: {key!r} 应为 8 位大写字母/数字 key")
+        if not isinstance(d, dict):
+            raise ValueError(f"manual_additions.yml: {key} 应为映射")
+        ovr[key] = d.get("override") or {}
     aff_cache, aff_manual, aff_zh, aff_alias = load_affiliations()
-    validate_override_keys(ovr, "overrides.yml")
+    validate_override_keys(ovr, "overrides.yml / manual_additions.yml")
     validate_override_keys(aff_manual, "affiliations_manual.yml")
     with open(LEGACY_IDS, encoding="utf-8") as fh:
         legacy_ids = json.load(fh)
@@ -490,6 +510,28 @@ def build(args):
     with open(args.raw, encoding="utf-8") as fh:
         payload = json.load(fh)
     raw_items = payload["items"]
+    # 人工补录条目伪装成 Zotero item，并入同一条清洗/去重/编号流水线
+    for key, d in additions.items():
+        t = d.get("itemType")
+        if t not in TYPE_RANK:
+            raise ValueError(f"manual_additions.yml: {key} 的 itemType 不受支持: {t!r}")
+        venue = str(d.get("venue") or "")
+        raw_items.append({
+            "key": key,
+            "data": {
+                "itemType": t,
+                "title": str(d.get("title") or ""),
+                "creators": [{"creatorType": "author", "name": a}
+                             for a in (d.get("authors") or [])],
+                "publicationTitle": venue if t == "journalArticle" else "",
+                "proceedingsTitle": venue if t == "conferencePaper" else "",
+                "date": str(d.get("date") or ""),
+                "DOI": str(d.get("doi") or ""),
+                "url": str(d.get("url") or ""),
+                "abstractNote": str(d.get("abstract") or ""),
+            },
+            "meta": {"parsedDate": str(d.get("date") or "")},
+        })
     dropped = []
 
     records = []
@@ -707,7 +749,15 @@ def build(args):
         elif o.get("facets") or o.get("metrics"):
             rec["verified"] = "meta"
 
-        affs, aff_src = affiliations_for(rec, aff_cache, aff_manual, aff_zh, aff_alias,
+        # manual_additions 可直接在 override.affiliations 写单位，优先级同人工核定
+        aff_manual_eff = aff_manual
+        if o.get("affiliations"):
+            aff_manual_eff = dict(aff_manual)
+            aff_manual_eff[rec["zotero_key"]] = {
+                "source": "manual_additions.yml",
+                "insts": o["affiliations"],
+            }
+        affs, aff_src = affiliations_for(rec, aff_cache, aff_manual_eff, aff_zh, aff_alias,
                                          tax.get("country") or {})
         rec["affiliations"] = affs
         rec["affil_source"] = aff_src if affs else ""
