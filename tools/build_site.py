@@ -383,7 +383,7 @@ TEMPLATE_ZH = """# 相时阵波束赋形索引 · Phase Time Array Beamforming: 
 
 本索引区分两类条目：**核心（core，{nc} 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，{nb} 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
 
-在线浏览（可搜索、按八个维度筛选含研究团队与作者，顶部导航可切换中英文）：<{site}>
+在线浏览（可搜索、按八个维度筛选含单位与作者，顶部导航可切换中英文）：<{site}>
 
 * * *
 
@@ -510,8 +510,8 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - **剔除**：{nd} 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 - **双语**：本文件为中文版，英文版见 [README.en.md](README.en.md)；在线站点右上角可切换中英文，默认按浏览器语言选择。
-- **检索与排序**：支持空格分隔多词搜索与八个维度筛选（含研究团队与高频作者）；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。编号按发表日期升序分配（`T001` 最早）。
-- **卡片内容**：卡片显示由结构化标签与已核指标生成的一句话「要点」（不直接贴摘要），并在底部给出 DOI／出版方论文链接。
+- **检索与排序**：支持空格分隔多词搜索与八个维度筛选（含单位与高频作者）；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。编号按发表日期升序分配（`T001` 最早）。
+- **卡片内容**：卡片显示逐篇人工核定的一句话「要点」（不直接贴摘要），并在底部给出 DOI／出版方论文链接。
 
 ## 贡献方式
 
@@ -568,7 +568,7 @@ A literature index for **phase-time array beamforming**: **{n}** works published
 
 Entries come in two scopes: **core ({nc})** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background ({nb})** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
-Browse online (searchable, eight facet filters including research team and author, Chinese/English toggle in the header): <{site}>
+Browse online (searchable, eight facet filters including affiliation and author, Chinese/English toggle in the header): <{site}>
 
 * * *
 
@@ -694,8 +694,8 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 - **Excluded**: {nd} non-literature items (attachments, web snapshots) are not indexed.
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
-- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including research team and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs are assigned in ascending publication date (`T001` is the earliest).
-- **Card content**: cards show a one-sentence Highlights line generated from structured facets and verified metrics (not the abstract), plus a DOI / publisher link at the bottom.
+- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including affiliation and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs are assigned in ascending publication date (`T001` is the earliest).
+- **Card content**: cards show a curated, paper-specific Highlights line (not the abstract), plus a DOI / publisher link at the bottom.
 
 ## Contributing
 

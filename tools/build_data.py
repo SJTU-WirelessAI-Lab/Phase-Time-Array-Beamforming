@@ -25,6 +25,7 @@ REVIEW = os.path.join(ROOT, "data", "review.csv")
 MERGES = os.path.join(ROOT, "data", "merges.csv")
 LEGACY_IDS = os.path.join(ROOT, "data", "legacy_ids.json")
 MANUAL_ADD = os.path.join(ROOT, "data", "manual_additions.yml")
+SUMMARIES = os.path.join(ROOT, "data", "summaries.json")
 ZOTERO_KEY = re.compile(r"[A-Z0-9]{8}")
 
 TYPE_RANK = {"journalArticle": 3, "conferencePaper": 2, "preprint": 1}
@@ -124,6 +125,14 @@ def load_manual_additions():
         return {}
     with open(MANUAL_ADD, encoding="utf-8") as fh:
         return yaml.safe_load(fh) or {}
+
+
+def load_summaries():
+    """逐篇人工要点：键为 Zotero key，值为 {zh, en}；优先级高于模板生成。"""
+    if not os.path.exists(SUMMARIES):
+        return {}
+    with open(SUMMARIES, encoding="utf-8") as fh:
+        return json.load(fh) or {}
 
 
 def validate_override_keys(overrides, filename):
@@ -568,6 +577,7 @@ def make_summary(rec, tax, lang):
 def build(args):
     tax = load_taxonomy()
     ovr = load_overrides()
+    summaries = load_summaries()
     additions = load_manual_additions()
     for key, d in additions.items():
         if not isinstance(key, str) or not ZOTERO_KEY.fullmatch(key):
@@ -827,8 +837,14 @@ def build(args):
         elif o.get("facets") or o.get("metrics"):
             rec["verified"] = "meta"
 
-        # 卡片要点：优先人工核定，其次已有中文按语；否则由标签与指标生成。
-        # 不取摘要原文——摘要保留在数据里供检索，卡片只显示一句话要点。
+        # 卡片要点：逐篇人工要点 > 人工覆盖层 > 已核中文按语 > 模板生成。
+        sm = summaries.get(rec["zotero_key"]) or {}
+        if sm.get("zh"):
+            rec["summary_zh"] = sm["zh"]
+        if sm.get("en"):
+            rec["summary_en"] = sm["en"]
+
+        # 不取摘要原文——摘要保留在数据里供检索，卡片只显示凝练要点。
         note = clean_text(rec.get("notes"))
         if not rec["summary_zh"]:
             rec["summary_zh"] = (note[:180] + "…") if len(note) > 180 else note

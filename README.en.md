@@ -6,7 +6,7 @@ A literature index for **phase-time array beamforming**: **168** works published
 
 Entries come in two scopes: **core (153)** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background (15)** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
-Browse online (searchable, eight facet filters including research team and author, Chinese/English toggle in the header): <https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
+Browse online (searchable, eight facet filters including affiliation and author, Chinese/English toggle in the header): <https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
 
 * * *
 
@@ -540,8 +540,8 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 - **Excluded**: 2 non-literature items (attachments, web snapshots) are not indexed.
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
-- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including research team and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs are assigned in ascending publication date (`T001` is the earliest).
-- **Card content**: cards show a one-sentence Highlights line generated from structured facets and verified metrics (not the abstract), plus a DOI / publisher link at the bottom.
+- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including affiliation and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs are assigned in ascending publication date (`T001` is the earliest).
+- **Card content**: cards show a curated, paper-specific Highlights line (not the abstract), plus a DOI / publisher link at the bottom.
 
 ## Contributing
 

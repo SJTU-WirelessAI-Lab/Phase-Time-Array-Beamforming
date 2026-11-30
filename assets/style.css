@@ -493,10 +493,7 @@ td .more { margin-left: 4px; }
   color: var(--ink-2);
   padding-left: 9px;
   border-left: 2px solid var(--accent-line);
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  overflow-wrap: anywhere;
 }
 .card .summary .lbl {
   display: inline-block;
