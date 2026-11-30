@@ -489,6 +489,82 @@ def content_differs(a, b):
     return bool(diff)
 
 
+def _tax_label(tax, group, key, lang):
+    v = (tax.get(group) or {}).get(key) or {}
+    return v.get(lang) or v.get("zh") or v.get("en") or str(key)
+
+
+def _summary_metrics(m, lang):
+    """把已核指标压成短语，只列原文披露的量，不推测。"""
+    m = m or {}
+    out = []
+    if m.get("delay_max_ps") is not None:
+        s = "%g" % m["delay_max_ps"]
+        out.append("最大延时 %s ps" % s if lang == "zh" else "delay up to %s ps" % s)
+    elif m.get("delay_min_ps") is not None:
+        s = "%g" % m["delay_min_ps"]
+        out.append("最小延时 %s ps" % s if lang == "zh" else "delay from %s ps" % s)
+    if m.get("res_ps") is not None:
+        s = "%g" % m["res_ps"]
+        out.append("步进 %s ps" % s if lang == "zh" else "resolution %s ps" % s)
+    if m.get("bits") is not None:
+        s = "%g" % m["bits"]
+        out.append("%s bit" % s)
+    if m.get("freq_lo_ghz") is not None or m.get("freq_hi_ghz") is not None:
+        lo, hi = m.get("freq_lo_ghz"), m.get("freq_hi_ghz")
+        s = ("%g–%g GHz" % (lo, hi)) if lo is not None and hi is not None else \
+            ("%g GHz" % (hi if hi is not None else lo))
+        out.append("工作于 %s" % s if lang == "zh" else "over %s" % s)
+    if m.get("n_ant") is not None:
+        s = "%g" % m["n_ant"]
+        out.append("%s 阵元" % s if lang == "zh" else "%s elements" % s)
+    if m.get("area_mm2") is not None:
+        s = "%g" % m["area_mm2"]
+        out.append("面积 %s mm²" % s if lang == "zh" else "area %s mm²" % s)
+    if m.get("tech") or m.get("node_nm") is not None:
+        t = str(m.get("tech") or ("%g nm" % m["node_nm"]))
+        out.append(t)
+    return out
+
+
+def make_summary(rec, tax, lang):
+    """由结构化标签与已核指标生成一句话要点；不是摘要原文。"""
+    f = rec.get("facets") or {}
+    def lab(group, key):
+        return _tax_label(tax, group, key, lang) if key else ""
+
+    band = lab("band", f.get("band")) if f.get("band") not in (None, "", "na") else ""
+    if band:
+        band = band.split(" / ")[0] if lang == "en" else band.split("/")[0]
+    layers = [lab("layer", k) for k in (f.get("layer") or [])[:2]]
+    funcs = [lab("function", k) for k in (f.get("function") or [])[:2]]
+    pt = lab("pt_mode", f.get("pt_mode")) if f.get("pt_mode") not in (None, "", "na") else ""
+    impls = [lab("delay_impl", k) for k in (f.get("delay_impl") or [])
+             if k and k != "na"][:2]
+    bits = _summary_metrics(rec.get("metrics"), lang)
+
+    if lang == "zh":
+        scope = []
+        if band: scope.append(band + "频段")
+        if layers: scope.append("、".join(layers) + "层")
+        head = ("面向" + "".join(scope)) if scope else "本工作"
+        parts = [head]
+        if funcs: parts.append("聚焦" + "／".join(funcs))
+        if pt: parts.append("采用" + pt + "架构")
+        if impls: parts.append("以" + "／".join(impls) + "实现")
+        if bits: parts.append("披露" + "、".join(bits))
+        return "，".join(parts) + "。"
+
+    head = "A %s study" % band if band else "This work"
+    if layers: head += " at the %s level" % " / ".join(layers)
+    parts = [head]
+    if funcs: parts.append("on %s" % " / ".join(funcs))
+    if pt: parts.append("using %s" % pt)
+    if impls: parts.append("with %s" % " / ".join(impls))
+    if bits: parts.append("reporting %s" % ", ".join(bits))
+    return " ".join(parts) + "."
+
+
 def build(args):
     tax = load_taxonomy()
     ovr = load_overrides()
@@ -728,13 +804,15 @@ def build(args):
             },
             "metrics": dict(tmetrics),
             "metrics_auto": list(tauto),
+            "summary_zh": "",
+            "summary_en": "",
             "notes": "",
             "zotero_collections": [col2name.get(c, c) for c in r["zotero_collections"]],
         }
 
         # 人工覆盖层
         for k in ("scope", "title", "venue", "venue_short", "year", "month", "notes",
-                  "first_affiliation", "verified"):
+                  "summary_zh", "summary_en", "first_affiliation", "verified"):
             if k in o:
                 rec[k] = o[k]
         if "facets" in o:
@@ -748,6 +826,16 @@ def build(args):
             rec["metrics_auto"] = []
         elif o.get("facets") or o.get("metrics"):
             rec["verified"] = "meta"
+
+        # 卡片要点：优先人工核定，其次已有中文按语；否则由标签与指标生成。
+        # 不取摘要原文——摘要保留在数据里供检索，卡片只显示一句话要点。
+        note = clean_text(rec.get("notes"))
+        if not rec["summary_zh"]:
+            rec["summary_zh"] = (note[:180] + "…") if len(note) > 180 else note
+        if not rec["summary_zh"]:
+            rec["summary_zh"] = make_summary(rec, tax, "zh")
+        if not rec["summary_en"]:
+            rec["summary_en"] = make_summary(rec, tax, "en")
 
         # manual_additions 可直接在 override.affiliations 写单位，优先级同人工核定
         aff_manual_eff = aff_manual
@@ -784,7 +872,7 @@ def build(args):
         if not affs:
             missing.append("affiliation")
         review_rows.append([rid, r["zotero_key"], rec["venue_short"], rec["year"] or "",
-                            ";".join(missing), ";".join(inferred), rec["title"][:80]])
+                            ";".join(missing), ";".join(inferred), rec["title"][:80].strip()])
 
         final.append(rec)
 

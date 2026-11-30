@@ -8,7 +8,7 @@
   var TAX = DATA.taxonomy || {};
   var S = DATA.stats || {};
 
-  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, team: null, view: "card", sort: "year", dir: -1, limit: 48 };
+  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, team: null, author: null, view: "card", sort: "year", dir: -1, limit: 48 };
 
   // 研究团队：按首作者单位归并。key 用 OpenAlex 原名（跨语言稳定），
   // 显示名取自数据里的 disp_zh / disp（与卡片单位行同源）。
@@ -22,6 +22,18 @@
     var t = TEAM[key];
     return t ? (LANG === "zh" ? t.zh : t.en) : key;
   }
+
+  // 作者名按原文拼接，先聚成去重清单，再按出现次数取高频者。
+  var AUTHOR = [];
+  (function () {
+    var seen = {};
+    R.forEach(function (r) {
+      (r.authors || []).forEach(function (a) {
+        var n = String(a || "").trim();
+        if (n && !seen[n]) { seen[n] = 1; AUTHOR.push(n); }
+      });
+    });
+  })();
 
   var $ = function (id) { return document.getElementById(id); };
 
@@ -70,6 +82,7 @@
       f_band: "频段",
       f_scope: "范围",
       f_team: "研究团队",
+      f_author: "作者",
       facet_more: "更多 +{n}",
       facet_less: "收起",
       scope_core: "核心",
@@ -88,6 +101,9 @@
       c_impl: "实现方式",
       c_band: "频段",
       lbl_affil: "单位",
+      lbl_summary: "要点",
+      lbl_link: "论文链接",
+      no_link: "暂无公开链接",
       affil_more: "等 {n} 个单位",
       tbd: "待核",
       cite: "<strong>引用</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).",
@@ -136,6 +152,7 @@
       f_band: "Band",
       f_scope: "Scope",
       f_team: "Research team",
+      f_author: "Author",
       facet_more: "more +{n}",
       facet_less: "less",
       scope_core: "Core",
@@ -154,6 +171,9 @@
       c_impl: "Implementation",
       c_band: "Band",
       lbl_affil: "Affiliation",
+      lbl_summary: "Highlights",
+      lbl_link: "Paper",
+      no_link: "No public link",
       affil_more: "+{n} more",
       tbd: "to verify",
       cite: "<strong>Cite</strong>　Mo, Jianhua &amp; SJTU Wireless AI Lab, <em>Phase Time Array Beamforming: An Index</em> (2026).",
@@ -291,8 +311,9 @@
   }
 
   function hrefOf(r) {
-    if (r.url) return r.url;
-    if (r.doi) return "https://doi.org/" + r.doi;
+    var u = String(r.url || "").trim();
+    if (/^https?:\/\//i.test(u)) return u;
+    if (r.doi) return "https://doi.org/" + String(r.doi).trim();
     return null;
   }
 
@@ -350,6 +371,7 @@
       if (group === "layer" || group === "function" || group === "delay_impl") return (f[group] || []).indexOf(key) >= 0;
       if (group === "scope") return r.scope === key;
       if (group === "team") return !!((r.affiliations || [])[0]) && r.affiliations[0].name === key;
+      if (group === "author") return (r.authors || []).indexOf(key) >= 0;
       return f[group] === key;
     }).length;
   }
@@ -357,11 +379,13 @@
   var FACETS = [
     ["layer", "f_layer"], ["pt_mode", "f_pt"], ["function", "f_func"],
     ["delay_impl", "f_impl"], ["band", "f_band"], ["scope", "f_scope"],
-    ["team", "f_team"]
+    ["team", "f_team"], ["author", "f_author"]
   ];
-  // 团队值多（首作者单位上百家），单行超过此数即折叠，避免筛选区过长。
+  // 团队与作者取值多，单行超过此数即折叠，避免筛选区过长。
+  // 作者只列撰写 >=3 篇相关工作的高频作者，避免把一次性作者铺满整屏。
   var FACET_MAX = 10;
-  var TEAM_EXPAND = false;
+  var AUTHOR_MIN = 3;
+  var EXPANDED = {};
 
   function renderFacets() {
     var html = FACETS.map(function (pair) {
@@ -370,12 +394,17 @@
       var keys = [];
       if (group === "scope") {
         keys = ["core", "bg"];
-      } else if (group === "team") {
-        // 团队取值来自数据本身，按出现次数降序；已选中的即使被折叠也保留可见。
-        Object.keys(TEAM).forEach(function (k) {
-          if (countBy("team", k) > 0) keys.push(k);
+      } else if (group === "team" || group === "author") {
+        // 团队/作者取值来自数据本身，按出现次数降序；已选中的即使被折叠也保留可见。
+        var pool = group === "team" ? Object.keys(TEAM) : AUTHOR;
+        pool.forEach(function (k) {
+          var n = countBy(group, k);
+          if (n > 0 && (group !== "author" || n >= AUTHOR_MIN)) keys.push(k);
         });
-        keys.sort(function (a, b) { return countBy("team", b) - countBy("team", a); });
+        keys.sort(function (a, b) {
+          var d = countBy(group, b) - countBy(group, a);
+          return d || String(a).localeCompare(String(b));
+        });
       } else {
         Object.keys(dict).forEach(function (k) {
           if (countBy(group, k) > 0) keys.push(k);
@@ -383,20 +412,21 @@
         keys.sort(function (a, b) { return countBy(group, b) - countBy(group, a); });
       }
       var cur = currentOf(group);
-      var folded = group === "team" && keys.length > FACET_MAX && !TEAM_EXPAND;
+      var folded = (group === "team" || group === "author") &&
+        keys.length > FACET_MAX && !EXPANDED[group];
       var shown = folded ? keys.slice(0, FACET_MAX) : keys;
       if (cur && shown.indexOf(cur) < 0) shown = [cur].concat(shown);
       var chips = shown.map(function (k) {
         var nm = group === "scope"
           ? (k === "core" ? T("scope_core") : T("scope_bg"))
-          : (group === "team" ? teamName(k) : label(group, k));
+          : (group === "team" ? teamName(k) : (group === "author" ? k : label(group, k)));
         var on = cur === k ? " on" : "";
         return '<button class="chip' + on + '" data-group="' + group + '" data-key="' + esc(k) + '">' +
           esc(nm) + "<i>" + countBy(group, k) + "</i></button>";
       }).join("");
-      if (group === "team" && keys.length > FACET_MAX) {
-        chips += '<button class="chip chip-more" data-more="team">' +
-          esc(TEAM_EXPAND ? T("facet_less") : T("facet_more").replace("{n}", keys.length - FACET_MAX)) + "</button>";
+      if ((group === "team" || group === "author") && keys.length > FACET_MAX) {
+        chips += '<button class="chip chip-more" data-more="' + group + '">' +
+          esc(EXPANDED[group] ? T("facet_less") : T("facet_more").replace("{n}", keys.length - FACET_MAX)) + "</button>";
       }
       return '<div class="frow"><span class="flabel">' + esc(T(labelKey)) + "</span>" + chips + "</div>";
     }).join("");
@@ -417,6 +447,7 @@
     else if (group === "delay_impl") state.impl = state.impl === key ? null : key;
     else if (group === "scope") state.scope = state.scope === key ? null : key;
     else if (group === "team") state.team = state.team === key ? null : key;
+    else if (group === "author") state.author = state.author === key ? null : key;
     else state[group] = state[group] === key ? null : key;
     state.limit = 48;
     renderFacets();
@@ -432,6 +463,7 @@
     if (state.impl && (r.facets.delay_impl || []).indexOf(state.impl) < 0) return false;
     if (state.scope && r.scope !== state.scope) return false;
     if (state.team && (!r.affiliations || !r.affiliations[0] || r.affiliations[0].name !== state.team)) return false;
+    if (state.author && (r.authors || []).indexOf(state.author) < 0) return false;
     if (state.q) {
       var aff = (r.affiliations || []).map(function (a) {
         return [a.name, a.disp || "", a.zh || "", a.disp_zh || "", a.cc_zh || "", a.cc_en || ""].join(" ");
@@ -477,6 +509,14 @@
     if (m.power_mw != null) bits.push(T("m_power") + " " + num(m.power_mw, 1) + " mW");
     if (m.bits != null) bits.push(num(m.bits, 0) + " bit");
     var metricLine = bits.length ? '<p class="metrics">' + esc(bits.join(" · ")) + "</p>" : "";
+    var sum = LANG === "zh" ? (r.summary_zh || r.summary_en) : (r.summary_en || r.summary_zh);
+    var sumLine = sum
+      ? '<p class="summary"><span class="lbl">' + esc(T("lbl_summary")) + "</span>" + esc(sum) + "</p>"
+      : "";
+    var linkLine = h
+      ? '<p class="paperlink"><a href="' + esc(h) + '" target="_blank" rel="noopener">' +
+        esc(T("lbl_link")) + ' ↗</a>' + (r.doi ? '<span class="doi">' + esc(r.doi) + "</span>" : "") + "</p>"
+      : '<p class="paperlink muted">' + esc(T("no_link")) + "</p>";
 
     return '<article class="card">' +
       '<div class="top"><span class="id">' +
@@ -486,9 +526,10 @@
       '<p class="by">' + authorStr(r) + "</p>" +
       affilHTML(r) +
       '<p class="venue">' + esc(r.venue_short || "—") + "</p>" +
-      (r.abstract_snip ? '<p class="snip">' + esc(r.abstract_snip) + "</p>" : "") +
+      sumLine +
       '<div class="tags">' + ptTag + band + tags + bgTag + "</div>" +
       metricLine +
+      linkLine +
       "</article>";
   }
 
@@ -566,7 +607,12 @@
     var lb = e.target.closest && e.target.closest("[data-lang]");
     if (lb) { setLang(lb.getAttribute("data-lang")); return; }
     var more = e.target.closest && e.target.closest(".chip[data-more]");
-    if (more) { TEAM_EXPAND = !TEAM_EXPAND; renderFacets(); return; }
+    if (more) {
+      var g = more.getAttribute("data-more");
+      EXPANDED[g] = !EXPANDED[g];
+      renderFacets();
+      return;
+    }
     var chip = e.target.closest && e.target.closest(".chip[data-group]");
     if (chip) { setFacet(chip.getAttribute("data-group"), chip.getAttribute("data-key")); return; }
     var th = e.target.closest && e.target.closest("th.sortable");
@@ -598,9 +644,9 @@
   });
 
   function resetAll() {
-    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = state.team = null;
+    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = state.team = state.author = null;
     state.sort = "year"; state.dir = -1; state.limit = 48;
-    TEAM_EXPAND = false;
+    EXPANDED = {};
     $("q").value = "";
     syncSort();
     renderFacets(); render();
