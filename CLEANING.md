@@ -243,4 +243,4 @@ ORCID 0000-0002-4494-499X、IEEE Xplore 作者页与期刊页面。**未发现�
   （`T002`，EMERGING 2016 会议论文），已在 `data/review.csv` 以 `pub_month` 标注。
 - **同日兜底**：同一天的多条按题名升序，保证重跑结果稳定。
 - **复核**：`python tools/build_data.py` 后按编号排序，检查 `(年, 月, 日)` 是否单调不减；
-  当前 168 条违例为 0。重排流程：`build_data.py` → 重排脚本 → `build_data.py` → `build_site.py`。
+  当前 168 条违例为 0。重排流程：`python tools/build_data.py` → `python tools/renumber_ids.py` → `python tools/build_data.py` → `python tools/build_site.py`。`renumber_ids.py` 只改编号与其引用，不改判定内容。
