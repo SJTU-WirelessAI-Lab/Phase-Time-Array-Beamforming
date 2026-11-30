@@ -8,7 +8,7 @@
   var TAX = DATA.taxonomy || {};
   var S = DATA.stats || {};
 
-  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, team: null, view: "card", sort: null, dir: 1, limit: 48 };
+  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, team: null, view: "card", sort: "year", dir: -1, limit: 48 };
 
   // 研究团队：按首作者单位归并。key 用 OpenAlex 原名（跨语言稳定），
   // 显示名取自数据里的 disp_zh / disp（与卡片单位行同源）。
@@ -43,6 +43,16 @@
       view_card: "卡片",
       view_table: "表格",
       reset: "清除筛选",
+      reset_all: "重置",
+      sort_label: "排序",
+      sort_year_desc: "年份（新→旧）",
+      sort_year_asc: "年份（旧→新）",
+      sort_id_asc: "编号（升序）",
+      sort_id_desc: "编号（降序）",
+      sort_title_asc: "题名（A→Z）",
+      sort_venue_asc: "出处（A→Z）",
+      sort_affil_asc: "单位（A→Z）",
+      sort_author_asc: "首作者（A→Z）",
       more: "显示更多",
       more_left: "显示更多（还剩 {n} 条）",
       count: "共 {n} 条",
@@ -99,6 +109,16 @@
       view_card: "Cards",
       view_table: "Table",
       reset: "Clear filters",
+      reset_all: "Reset",
+      sort_label: "Sort",
+      sort_year_desc: "Year (newest first)",
+      sort_year_asc: "Year (oldest first)",
+      sort_id_asc: "ID (ascending)",
+      sort_id_desc: "ID (descending)",
+      sort_title_asc: "Title (A–Z)",
+      sort_venue_asc: "Venue (A–Z)",
+      sort_affil_asc: "Affiliation (A–Z)",
+      sort_author_asc: "First author (A–Z)",
       more: "Show more",
       more_left: "Show more ({n} left)",
       count: "{n} entries",
@@ -213,6 +233,28 @@
     if (LANG === "zh") return a.disp_zh || a.zh || a.disp || a.name;
     return a.disp || a.name;
   }
+
+  // 排序键：年份取数值，其余取当前语言下的显示文本（忽略大小写）
+  function sortVal(r, key) {
+    if (key === "year") return Number(r.year || 0);
+    if (key === "title") return String(r.title || "").toLowerCase();
+    if (key === "venue") return String(r.venue_short || "").toLowerCase();
+    if (key === "affil") {
+      var a = (r.affiliations || [])[0];
+      return a ? String(affName(a)).toLowerCase() : "";
+    }
+    if (key === "first_author") return String((r.authors || [])[0] || "").toLowerCase();
+    return String(r.id || "").toLowerCase();
+  }
+
+  // 下拉框与表格表头共用同一状态，切换后始终同步
+  function syncSort() {
+    var sel = $("sort");
+    if (!sel) return;
+    var v = state.sort + "_" + (state.dir === -1 ? "desc" : "asc");
+    if (Array.prototype.some.call(sel.options, function (o) { return o.value === v; })) sel.value = v;
+  }
+
   // 表格里只放首单位，多单位补计数——列宽有限，全名单交给卡片与 tooltip。
   function affilCell(r) {
     var list = r.affiliations || [];
@@ -409,12 +451,10 @@
     var key = state.sort;
     if (!key) return list;
     list.sort(function (a, b) {
-      var va, vb;
-      if (key === "year") { va = a.year || 0; vb = b.year || 0; }
-      else if (key === "venue") { va = a.venue_short || ""; vb = b.venue_short || ""; }
-      else { va = a.id; vb = b.id; }
-      if (va === vb) return 0;
-      return (va > vb ? 1 : -1) * state.dir;
+      var va = sortVal(a, key), vb = sortVal(b, key);
+      if (va !== vb) return (va > vb ? 1 : -1) * state.dir;
+      // 同值按编号升序兜底，保证排序稳定
+      return a.id < b.id ? -1 : (a.id > b.id ? 1 : 0);
     });
     return list;
   }
@@ -457,15 +497,20 @@
     return [
       ["id", T("c_id"), "mono"], ["year", T("c_year"), "mono"], ["title", T("c_title"), ""],
       ["first_author", T("c_author"), ""], ["affil", T("c_affil"), ""],
-      ["venue_short", T("c_venue"), ""],
+      ["venue", T("c_venue"), ""],
       ["pt", T("c_pt"), ""], ["impl", T("c_impl"), ""], ["band", T("c_band"), ""]
     ];
   }
 
   function tableHTML(list) {
     var head = cols().map(function (c) {
-      var cls = (c[2] ? c[2] + " " : "") + (c[0] === "id" || c[0] === "year" || c[0] === "venue" ? "sortable" : "");
-      return '<th class="' + cls + '" data-sort="' + c[0] + '">' + esc(c[1]) + "</th>";
+      var sortable = ["id", "year", "title", "first_author", "affil", "venue"].indexOf(c[0]) >= 0;
+      var cls = (c[2] ? c[2] + " " : "") + (sortable ? "sortable" : "");
+      if (sortable && c[0] === state.sort) cls += " sorted";
+      var aria = sortable
+        ? ' aria-sort="' + (c[0] === state.sort ? (state.dir === -1 ? "descending" : "ascending") : "none") + '"'
+        : "";
+      return '<th class="' + cls + '" data-sort="' + c[0] + '"' + aria + ">" + esc(c[1]) + "</th>";
     }).join("");
     var body = list.map(function (r) {
       var h = hrefOf(r);
@@ -527,8 +572,9 @@
     var th = e.target.closest && e.target.closest("th.sortable");
     if (th) {
       var k = th.getAttribute("data-sort");
-      state.dir = (state.sort === k) ? -state.dir : 1;
+      state.dir = (state.sort === k) ? -state.dir : (k === "year" ? -1 : 1);
       state.sort = k;
+      syncSort();
       render();
     }
   });
@@ -544,13 +590,24 @@
 
   $("more").addEventListener("click", function () { state.limit += 48; render(); });
 
-  $("reset").addEventListener("click", function () {
-    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = state.team = null;
-    TEAM_EXPAND = false;
-    state.limit = 48;
-    $("q").value = "";
-    renderFacets(); render();
+  $("sort").addEventListener("change", function (e) {
+    var p = e.target.value.split("_");
+    state.sort = p[0];
+    state.dir = p[1] === "desc" ? -1 : 1;
+    render();
   });
+
+  function resetAll() {
+    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = state.team = null;
+    state.sort = "year"; state.dir = -1; state.limit = 48;
+    TEAM_EXPAND = false;
+    $("q").value = "";
+    syncSort();
+    renderFacets(); render();
+  }
+
+  $("reset").addEventListener("click", resetAll);
+  $("reset-all").addEventListener("click", resetAll);
 
   LANG = detectLang();
   applyLang();

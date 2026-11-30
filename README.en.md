@@ -519,6 +519,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 - **Excluded**: 2 non-literature items (attachments, web snapshots) are not indexed.
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
+- **Search and sort**: the site supports space-separated multi-term queries and seven facets. The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers.
 
 ## Contributing
 

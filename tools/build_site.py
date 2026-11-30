@@ -508,6 +508,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - **剔除**：{nd} 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 - **双语**：本文件为中文版，英文版见 [README.en.md](README.en.md)；在线站点右上角可切换中英文，默认按浏览器语言选择。
+- **检索与排序**：支持空格分隔多词搜索与七个维度筛选；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。
 
 ## 贡献方式
 
@@ -690,6 +691,7 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 - **Excluded**: {nd} non-literature items (attachments, web snapshots) are not indexed.
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
+- **Search and sort**: the site supports space-separated multi-term queries and seven facets. The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers.
 
 ## Contributing
 

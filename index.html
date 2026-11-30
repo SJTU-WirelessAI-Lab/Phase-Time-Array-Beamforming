@@ -6,7 +6,7 @@
 <title>相时阵波束赋形索引 · Phase Time Array Beamforming</title>
 <meta name="description" content="相时阵（TTD / JPTA / 时延-相位预编码）波束赋形文献索引：器件、阵列架构、算法与系统。">
 <!-- v= 为缓存版本号：改动 style.css / app.js / data.js 后同步递增，避免访客读到旧缓存 -->
-  <link rel="stylesheet" href="assets/style.css?v=11">
+  <link rel="stylesheet" href="assets/style.css?v=12">
 </head>
 <body>
 <header class="site-header">
@@ -52,6 +52,20 @@
         <button id="view-card" class="on" role="tab" aria-selected="true" data-i18n="view_card">卡片</button>
         <button id="view-table" role="tab" aria-selected="false" data-i18n="view_table">表格</button>
       </div>
+      <label class="sortbox" for="sort">
+        <span data-i18n="sort_label">排序</span>
+        <select id="sort">
+          <option value="year_desc" data-i18n="sort_year_desc">年份（新→旧）</option>
+          <option value="year_asc" data-i18n="sort_year_asc">年份（旧→新）</option>
+          <option value="id_asc" data-i18n="sort_id_asc">编号（升序）</option>
+          <option value="id_desc" data-i18n="sort_id_desc">编号（降序）</option>
+          <option value="title_asc" data-i18n="sort_title_asc">题名（A→Z）</option>
+          <option value="venue_asc" data-i18n="sort_venue_asc">出处（A→Z）</option>
+          <option value="affil_asc" data-i18n="sort_affil_asc">单位（A→Z）</option>
+          <option value="author_asc" data-i18n="sort_author_asc">首作者（A→Z）</option>
+        </select>
+      </label>
+      <button id="reset-all" class="resetbtn" data-i18n="reset_all">重置</button>
     </div>
     <div class="facetbar" id="facets"></div>
   </section>
@@ -74,6 +88,6 @@
 </footer>
 
 <script src="assets/data.js?v=8"></script>
-<script src="assets/app.js?v=11"></script>
+<script src="assets/app.js?v=12"></script>
 </body>
 </html>
