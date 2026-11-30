@@ -381,7 +381,7 @@ TEMPLATE_ZH = """# 相时阵波束赋形索引 · Phase Time Array Beamforming: 
 
 本索引区分两类条目：**核心（core，{nc} 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，{nb} 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
 
-在线浏览（可搜索、按五个维度筛选，右上角可切换中英文）：<{site}>
+在线浏览（可搜索、按七个维度筛选含研究团队，顶部导航可切换中英文）：<{site}>
 
 * * *
 
@@ -564,7 +564,7 @@ A literature index for **phase-time array beamforming**: **{n}** works published
 
 Entries come in two scopes: **core ({nc})** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background ({nb})** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
-Browse online (searchable, five facet filters, Chinese/English toggle at the top right): <{site}>
+Browse online (searchable, seven facet filters including research team, Chinese/English toggle in the header): <{site}>
 
 * * *
 

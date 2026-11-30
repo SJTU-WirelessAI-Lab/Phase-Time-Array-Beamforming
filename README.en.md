@@ -6,7 +6,7 @@ A literature index for **phase-time array beamforming**: **161** works published
 
 Entries come in two scopes: **core (146)** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background (15)** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
-Browse online (searchable, five facet filters, Chinese/English toggle at the top right): <https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
+Browse online (searchable, seven facet filters including research team, Chinese/English toggle in the header): <https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
 
 * * *
 

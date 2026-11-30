@@ -8,7 +8,20 @@
   var TAX = DATA.taxonomy || {};
   var S = DATA.stats || {};
 
-  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, view: "card", sort: null, dir: 1, limit: 48 };
+  var state = { q: "", layer: null, pt: null, func: null, band: null, impl: null, scope: null, team: null, view: "card", sort: null, dir: 1, limit: 48 };
+
+  // 研究团队：按首作者单位归并。key 用 OpenAlex 原名（跨语言稳定），
+  // 显示名取自数据里的 disp_zh / disp（与卡片单位行同源）。
+  var TEAM = {};
+  R.forEach(function (r) {
+    var a = (r.affiliations || [])[0];
+    if (!a || !a.name) return;
+    TEAM[a.name] = { zh: a.disp_zh || a.zh || a.disp || a.name, en: a.disp || a.name };
+  });
+  function teamName(key) {
+    var t = TEAM[key];
+    return t ? (LANG === "zh" ? t.zh : t.en) : key;
+  }
 
   var $ = function (id) { return document.getElementById(id); };
 
@@ -17,11 +30,16 @@
     zh: {
       title: "相时阵波束赋形索引 · Phase Time Array Beamforming",
       desc: "相时阵（TTD / JPTA / 时延-相位预编码）波束赋形文献索引：器件、阵列架构、算法与系统。",
+      brand_name: "相时阵波束赋形",
+      brand_sub: "SJTU Wireless AI Lab",
+      nav_catalog: "文献清单",
+      sec_catalog: "文献清单",
+      sec_catalog_p: "逐条给出发表时间、首作者、所在单位、层级、相时结构、实现方式与频段；支持搜索与多维筛选，可按研究团队追溯各单位的文献。",
       kicker: "SJTU Wireless AI Lab · 文献索引",
       h1: "相时阵波束赋形索引",
       subtitle: "Phase Time Array Beamforming: An Index",
       lede: "统一编号、四个正交维度，覆盖真时延器件与电路、阵列架构、波束训练与彩虹波束、时延-相位预编码、近场宽带赋形与感知定位。",
-      search_ph: "搜索题名、作者、出处、编号…",
+      search_ph: "搜索题名、作者、单位、团队、出处、编号…（空格分隔多词）",
       view_card: "卡片",
       view_table: "表格",
       reset: "清除筛选",
@@ -41,6 +59,9 @@
       f_impl: "实现方式",
       f_band: "频段",
       f_scope: "范围",
+      f_team: "研究团队",
+      facet_more: "更多 +{n}",
+      facet_less: "收起",
       scope_core: "核心",
       scope_bg: "背景",
       tag_bg: "背景",
@@ -65,11 +86,16 @@
     en: {
       title: "Phase Time Array Beamforming: An Index · 相时阵波束赋形索引",
       desc: "An index of phase-time array beamforming (TTD / JPTA / delay-phase precoding): devices, array architectures, algorithms and systems.",
+      brand_name: "Phase-Time Array Beamforming",
+      brand_sub: "SJTU Wireless AI Lab",
+      nav_catalog: "Catalog",
+      sec_catalog: "Literature index",
+      sec_catalog_p: "Each entry records publication date, first author, affiliation, layer, structure, delay implementation and band. Search and filter across dimensions, including by research team.",
       kicker: "SJTU Wireless AI Lab · Literature index",
       h1: "Phase Time Array Beamforming",
       subtitle: "An Index · 相时阵波束赋形索引",
       lede: "One identifier per work, four orthogonal facets, covering true-time-delay devices and circuits, array architectures, beam training and rainbow beams, delay-phase precoding, near-field wideband focusing and sensing/localization.",
-      search_ph: "Search title, author, venue, ID…",
+      search_ph: "Search title, author, affiliation, team, venue, ID… (space-separated terms)",
       view_card: "Cards",
       view_table: "Table",
       reset: "Clear filters",
@@ -89,6 +115,9 @@
       f_impl: "Implementation",
       f_band: "Band",
       f_scope: "Scope",
+      f_team: "Research team",
+      facet_more: "more +{n}",
+      facet_less: "less",
       scope_core: "Core",
       scope_bg: "Background",
       tag_bg: "bg",
@@ -278,14 +307,19 @@
       var f = r.facets || {};
       if (group === "layer" || group === "function" || group === "delay_impl") return (f[group] || []).indexOf(key) >= 0;
       if (group === "scope") return r.scope === key;
+      if (group === "team") return !!((r.affiliations || [])[0]) && r.affiliations[0].name === key;
       return f[group] === key;
     }).length;
   }
 
   var FACETS = [
     ["layer", "f_layer"], ["pt_mode", "f_pt"], ["function", "f_func"],
-    ["delay_impl", "f_impl"], ["band", "f_band"], ["scope", "f_scope"]
+    ["delay_impl", "f_impl"], ["band", "f_band"], ["scope", "f_scope"],
+    ["team", "f_team"]
   ];
+  // 团队值多（首作者单位上百家），单行超过此数即折叠，避免筛选区过长。
+  var FACET_MAX = 10;
+  var TEAM_EXPAND = false;
 
   function renderFacets() {
     var html = FACETS.map(function (pair) {
@@ -294,6 +328,12 @@
       var keys = [];
       if (group === "scope") {
         keys = ["core", "bg"];
+      } else if (group === "team") {
+        // 团队取值来自数据本身，按出现次数降序；已选中的即使被折叠也保留可见。
+        Object.keys(TEAM).forEach(function (k) {
+          if (countBy("team", k) > 0) keys.push(k);
+        });
+        keys.sort(function (a, b) { return countBy("team", b) - countBy("team", a); });
       } else {
         Object.keys(dict).forEach(function (k) {
           if (countBy(group, k) > 0) keys.push(k);
@@ -301,14 +341,21 @@
         keys.sort(function (a, b) { return countBy(group, b) - countBy(group, a); });
       }
       var cur = currentOf(group);
-      var chips = keys.map(function (k) {
+      var folded = group === "team" && keys.length > FACET_MAX && !TEAM_EXPAND;
+      var shown = folded ? keys.slice(0, FACET_MAX) : keys;
+      if (cur && shown.indexOf(cur) < 0) shown = [cur].concat(shown);
+      var chips = shown.map(function (k) {
         var nm = group === "scope"
           ? (k === "core" ? T("scope_core") : T("scope_bg"))
-          : label(group, k);
+          : (group === "team" ? teamName(k) : label(group, k));
         var on = cur === k ? " on" : "";
         return '<button class="chip' + on + '" data-group="' + group + '" data-key="' + esc(k) + '">' +
           esc(nm) + "<i>" + countBy(group, k) + "</i></button>";
       }).join("");
+      if (group === "team" && keys.length > FACET_MAX) {
+        chips += '<button class="chip chip-more" data-more="team">' +
+          esc(TEAM_EXPAND ? T("facet_less") : T("facet_more").replace("{n}", keys.length - FACET_MAX)) + "</button>";
+      }
       return '<div class="frow"><span class="flabel">' + esc(T(labelKey)) + "</span>" + chips + "</div>";
     }).join("");
     $("facets").innerHTML = html;
@@ -327,6 +374,7 @@
     else if (group === "function") state.func = state.func === key ? null : key;
     else if (group === "delay_impl") state.impl = state.impl === key ? null : key;
     else if (group === "scope") state.scope = state.scope === key ? null : key;
+    else if (group === "team") state.team = state.team === key ? null : key;
     else state[group] = state[group] === key ? null : key;
     state.limit = 48;
     renderFacets();
@@ -341,9 +389,10 @@
     if (state.band && r.facets.band !== state.band) return false;
     if (state.impl && (r.facets.delay_impl || []).indexOf(state.impl) < 0) return false;
     if (state.scope && r.scope !== state.scope) return false;
+    if (state.team && (!r.affiliations || !r.affiliations[0] || r.affiliations[0].name !== state.team)) return false;
     if (state.q) {
       var aff = (r.affiliations || []).map(function (a) {
-        return [a.name, a.zh || "", a.cc_zh || "", a.cc_en || ""].join(" ");
+        return [a.name, a.disp || "", a.zh || "", a.disp_zh || "", a.cc_zh || "", a.cc_en || ""].join(" ");
       }).join(" ");
       var hay = [r.id, r.title, r.venue, r.venue_short, (r.authors || []).join(" "),
         aff, r.abstract_snip || "", r.doi || ""].join(" ").toLowerCase();
@@ -471,6 +520,8 @@
   document.addEventListener("click", function (e) {
     var lb = e.target.closest && e.target.closest("[data-lang]");
     if (lb) { setLang(lb.getAttribute("data-lang")); return; }
+    var more = e.target.closest && e.target.closest(".chip[data-more]");
+    if (more) { TEAM_EXPAND = !TEAM_EXPAND; renderFacets(); return; }
     var chip = e.target.closest && e.target.closest(".chip[data-group]");
     if (chip) { setFacet(chip.getAttribute("data-group"), chip.getAttribute("data-key")); return; }
     var th = e.target.closest && e.target.closest("th.sortable");
@@ -494,7 +545,8 @@
   $("more").addEventListener("click", function () { state.limit += 48; render(); });
 
   $("reset").addEventListener("click", function () {
-    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = null;
+    state.q = ""; state.layer = state.pt = state.func = state.band = state.impl = state.scope = state.team = null;
+    TEAM_EXPAND = false;
     state.limit = 48;
     $("q").value = "";
     renderFacets(); render();

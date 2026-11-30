@@ -6,7 +6,7 @@
 
 本索引区分两类条目：**核心（core，146 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，15 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
 
-在线浏览（可搜索、按五个维度筛选，右上角可切换中英文）：<https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
+在线浏览（可搜索、按七个维度筛选含研究团队，顶部导航可切换中英文）：<https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
 
 * * *
 
