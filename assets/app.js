@@ -92,7 +92,7 @@
       m_area: "面积",
       m_power: "功耗",
       c_id: "编号",
-      c_year: "年份",
+      c_year: "年月",
       c_title: "题名",
       c_author: "首作者",
       c_affil: "单位",
@@ -162,7 +162,7 @@
       m_area: "Area",
       m_power: "Power",
       c_id: "ID",
-      c_year: "Year",
+      c_year: "Date",
       c_title: "Title",
       c_author: "First author",
       c_affil: "Affiliation",
@@ -509,12 +509,19 @@
   }
 
   // ---------- 卡片 ----------
-  // 右上角年月徽标：YYYY-MM；月份不可考时只给年份，不猜 1 月。
-  function ymBadge(r) {
+  // 年月文本：YYYY-MM；月份不可考时只给年份，不猜 1 月。卡片徽标与表格列共用。
+  function ymText(r) {
     var y = r.year ? String(r.year) : "";
     var mi = Number(r.month) || 0;
+    if (!y) return "—";
+    return mi ? y + "-" + (mi < 10 ? "0" + mi : "" + mi) : y;
+  }
+
+  function ymBadge(r) {
+    var txt = ymText(r);
+    var mi = Number(r.month) || 0;
     var di = Number(r.day) || 0;
-    var txt = y ? (mi ? y + "-" + (mi < 10 ? "0" + mi : "" + mi) : y) : "—";
+    // 完整到日的日期只放进 title；月份未知时连日期一起不猜
     var tip = mi ? txt + (di ? "-" + (di < 10 ? "0" + di : "" + di) : "") : txt;
     return '<span class="ym" title="' + esc(tip) + '">' + esc(txt) + "</span>";
   }
@@ -584,7 +591,7 @@
       var h = hrefOf(r);
       return "<tr>" +
         '<td class="mono">' + (h ? '<a href="' + esc(h) + '" target="_blank" rel="noopener">' + esc(r.id) + "</a>" : esc(r.id)) + "</td>" +
-        '<td class="mono">' + esc(r.year || "—") + "</td>" +
+        '<td class="mono">' + esc(ymText(r)) + "</td>" +
         "<td>" + esc(r.title) + "</td>" +
         "<td>" + authorStr(r) + "</td>" +
         "<td>" + affilCell(r) + "</td>" +
