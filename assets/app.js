@@ -509,6 +509,16 @@
   }
 
   // ---------- 卡片 ----------
+  // 右上角年月徽标：YYYY-MM；月份不可考时只给年份，不猜 1 月。
+  function ymBadge(r) {
+    var y = r.year ? String(r.year) : "";
+    var mi = Number(r.month) || 0;
+    var di = Number(r.day) || 0;
+    var txt = y ? (mi ? y + "-" + (mi < 10 ? "0" + mi : "" + mi) : y) : "—";
+    var tip = mi ? txt + (di ? "-" + (di < 10 ? "0" + di : "" + di) : "") : txt;
+    return '<span class="ym" title="' + esc(tip) + '">' + esc(txt) + "</span>";
+  }
+
   function cardHTML(r) {
     var h = hrefOf(r);
     var ptTag = '<span class="tag pt">' + esc(label("pt_mode", r.facets.pt_mode)) + "</span>";
@@ -538,7 +548,7 @@
     return '<article class="card">' +
       '<div class="top"><span class="id">' +
       (h ? '<a href="' + esc(h) + '" target="_blank" rel="noopener">' + esc(r.id) + "</a>" : esc(r.id)) +
-      '</span><span class="year">' + esc(r.year || "—") + "</span></div>" +
+      '</span>' + ymBadge(r) + "</div>" +
       "<h3>" + esc(r.title) + "</h3>" +
       '<p class="by">' + authorStr(r) + "</p>" +
       affilHTML(r) +

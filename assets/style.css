@@ -425,7 +425,24 @@ h1 {
 /* 卡片内部的段落间距一律交给 .card 的 flex gap */
 .card p { margin: 0; }
 
-.card .top { display: flex; justify-content: space-between; gap: 12px; }
+/* 卡片右上角年月徽标：胶囊底 + 等宽数字，配色沿用交大红系（软底／描边），
+   与标签（.tag）区分开——它是元信息而非分类。 */
+.card .top { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; }
+
+.card .top .ym {
+  flex: none;
+  font-family: var(--mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: .02em;
+  color: var(--accent);
+  background: var(--accent-soft);
+  border: 1px solid var(--accent-line);
+  border-radius: 7px;
+  padding: 1px 8px 0;
+  white-space: nowrap;
+}
 
 .id {
   font-family: var(--mono);
@@ -437,8 +454,6 @@ h1 {
 
 .id a { color: inherit; text-decoration: none; }
 .id a:hover { text-decoration: underline; }
-
-.year { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); }
 
 .card h3 {
   margin: 0;
