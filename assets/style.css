@@ -15,6 +15,14 @@
   --accent-line: #f0c4c8;
   --teal: #0f6e56;
   --teal-soft: #e1f5ee;
+  /* 层级分类色：图例六色需在 10px 色块上彼此可辨，故分散到紫红/橙/青绿/蓝；
+     站点主色与「核心文献」仍沿用交大红。 */
+  --layer-device: #7b2d5e;
+  --layer-array: #d97706;
+  --layer-algorithm: #0f766e;
+  --layer-system: #2b5fa8;
+  --scope-core: var(--accent);
+  --scope-bg: #c8ccd2;
   --radius: 12px;
   --shadow-sm: 0 1px 2px rgba(120, 24, 32, .05), 0 1px 3px rgba(120, 24, 32, .04);
   --shadow: 0 2px 6px rgba(120, 24, 32, .06), 0 8px 24px rgba(120, 24, 32, .06);
@@ -655,12 +663,12 @@ footer.site {
 .legend-line { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0 14px; font-size: 12.5px; color: var(--ink-2); }
 .tdot { display: inline-flex; align-items: center; gap: 6px; }
 .tdot::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--line-strong); }
-.tdot.t-device::before { background: #a5121a; }
-.tdot.t-array::before { background: #c8161e; }
-.tdot.t-algorithm::before { background: #0f6e56; }
-.tdot.t-system::before { background: #7a5a1e; }
-.tdot.t-core::before { background: var(--accent); }
-.tdot.t-bg::before { background: var(--line-strong); }
+.tdot.t-device::before { background: var(--layer-device); }
+.tdot.t-array::before { background: var(--layer-array); }
+.tdot.t-algorithm::before { background: var(--layer-algorithm); }
+.tdot.t-system::before { background: var(--layer-system); }
+.tdot.t-core::before { background: var(--scope-core); }
+.tdot.t-bg::before { background: var(--scope-bg); }
 
 .major-section { padding: 8px 0 34px; }
 .major-section.alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-top: 34px; }
@@ -670,10 +678,10 @@ footer.site {
 /* 卡片左侧沿层级着色，与图例一一对应 */
 .card { position: relative; }
 .card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; border-radius: var(--radius) 0 0 var(--radius); background: var(--line); }
-.card.layer-device::before { background: #a5121a; }
-.card.layer-array::before { background: #c8161e; }
-.card.layer-algorithm::before { background: #0f6e56; }
-.card.layer-system::before { background: #7a5a1e; }
+.card.layer-device::before { background: var(--layer-device); }
+.card.layer-array::before { background: var(--layer-array); }
+.card.layer-algorithm::before { background: var(--layer-algorithm); }
+.card.layer-system::before { background: var(--layer-system); }
 .card h3 a { color: inherit; text-decoration: none; }
 .card h3 a:hover { color: var(--accent); text-decoration: underline; }
 .metrics .lbl, .summary .lbl { color: var(--ink-3); font-weight: 650; margin-right: 6px; }
@@ -692,10 +700,10 @@ footer.site {
 .mx-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 10px; }
 .mx-head h3 { margin: 0; font-size: 16px; font-weight: 680; display: flex; align-items: center; gap: 8px; }
 .mx-head h3::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--line-strong); }
-.mx-head.g-device h3::before { background: #a5121a; }
-.mx-head.g-array h3::before { background: #c8161e; }
-.mx-head.g-algorithm h3::before { background: #0f6e56; }
-.mx-head.g-system h3::before { background: #7a5a1e; }
+.mx-head.g-device h3::before { background: var(--layer-device); }
+.mx-head.g-array h3::before { background: var(--layer-array); }
+.mx-head.g-algorithm h3::before { background: var(--layer-algorithm); }
+.mx-head.g-system h3::before { background: var(--layer-system); }
 .mx-head .cnt { font-family: var(--mono); font-size: 11.5px; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 6px; }
 .mx-head p { margin: 0; flex: 1 1 320px; font-size: 12.5px; color: var(--ink-3); }
 .mx-note { margin: 14px 0 0; font-size: 12.5px; color: var(--ink-3); text-align: right; }
@@ -715,8 +723,8 @@ table.matrix td.mx-name a:hover { color: var(--accent); text-decoration: underli
 /* 分布与趋势 */
 .findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 20px; }
 .finding { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow-sm); }
-.finding.alt { border-left-color: #0f6e56; }
-.finding.warn { border-left-color: #7a5a1e; }
+.finding.alt { border-left-color: var(--layer-algorithm); }
+.finding.warn { border-left-color: var(--layer-system); }
 .finding .fnum { font-size: 26px; font-weight: 720; line-height: 1.15; letter-spacing: -.02em; }
 .finding .fnum small { font-size: 13px; color: var(--ink-3); margin-left: 3px; font-weight: 500; }
 .finding h4 { margin: 3px 0 5px; font-size: 13.5px; font-weight: 680; }
@@ -729,10 +737,10 @@ table.matrix td.mx-name a:hover { color: var(--accent); text-decoration: underli
 .dist-label { color: var(--ink-2); text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .dist-bar { height: 9px; border-radius: 5px; background: var(--bg-tint); overflow: hidden; }
 .dist-fill { display: block; height: 100%; border-radius: 5px; background: var(--accent); opacity: .85; }
-.dist-fill.f-device { background: #a5121a; }
-.dist-fill.f-array { background: #c8161e; }
-.dist-fill.f-algorithm { background: #0f6e56; }
-.dist-fill.f-system { background: #7a5a1e; }
+.dist-fill.f-device { background: var(--layer-device); }
+.dist-fill.f-array { background: var(--layer-array); }
+.dist-fill.f-algorithm { background: var(--layer-algorithm); }
+.dist-fill.f-system { background: var(--layer-system); }
 .dist-num { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
 
 /* 缩写表 */
