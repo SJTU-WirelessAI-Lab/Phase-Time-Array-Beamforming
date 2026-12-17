@@ -783,6 +783,18 @@
     return '<span class="ym" title="' + esc(tip) + '">' + esc(txt) + "</span>";
   }
 
+  // 层级徽章：文字取图例同源键，颜色由 .l-* 类与卡片顶边共用同一组层级变量。
+  function layerBadge(r) {
+    var layers = (r.facets || {}).layer || [];
+    if (!layers.length) return "";
+    var p = layers[0];
+    var k = "legend_" + p;
+    var txt = T(k);
+    if (!txt || txt === k) txt = label("layer", p);
+    if (layers.length > 1) txt += LANG === "zh" ? " 等" + layers.length + "类" : " +" + (layers.length - 1);
+    return '<span class="layer-badge l-' + esc(p) + '">' + esc(txt) + "</span>";
+  }
+
   function cardHTML(r) {
     var h = hrefOf(r);
     var ptTag = '<span class="tag pt">' + esc(label("pt_mode", r.facets.pt_mode)) + "</span>";
@@ -827,9 +839,9 @@
       : esc(r.title);
 
     return '<article class="card layer-' + esc(layer0) + '">' +
-      '<div class="top"><span class="id">' +
+      '<div class="top"><span class="idwrap"><span class="id">' +
       (h ? '<a href="' + esc(h) + '" target="_blank" rel="noopener">' + esc(r.id) + "</a>" : esc(r.id)) +
-      '</span>' + ymBadge(r) + "</div>" +
+      '</span>' + layerBadge(r) + '</span>' + ymBadge(r) + "</div>" +
       "<h3>" + titleHTML + "</h3>" +
       '<p class="by">' + authorStr(r) + "</p>" +
       affilHTML(r) +

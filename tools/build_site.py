@@ -541,7 +541,7 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 - **双语**：本文件为中文版，英文版见 [README.en.md](README.en.md)；在线站点右上角可切换中英文，默认按浏览器语言选择。
 - **检索与排序**：支持空格分隔多词搜索与 11 个维度筛选（含年代、文献类型、国家／地区、单位与高频作者），维度间取交集、计数交叉过滤；排序下拉提供年份、编号、题名、出处、单位与首作者六个键，年份排序同年内按月、日与编号细排，卡片与表格共用同一状态，表格表头点击亦可切换。编号按发表时间（年 → 月 → 日）升序分配，仅知年份的条目排在当年末尾，日期来源见 `data/pubdates.yml`。
-- **卡片内容**：卡片显示逐篇人工核定、可加长的「要点」（不直接贴摘要）与「关键结果」指标行，题名直达论文，右上角标 `YYYY-MM`；底部给出 DOI／出版方论文链接与默认收起的「出处与作者」区（完整引用、作者、第一作者单位全称、DOI、Zotero key）。
+- **卡片内容**：卡片顶部按层级显示与图例同色的文字徽章（器件／阵列／算法／系统），顶边为同色 4px 色条；显示逐篇人工核定、可加长的「要点」（不直接贴摘要）与「关键结果」指标行，题名直达论文，右上角标 `YYYY-MM`；底部给出 DOI／出版方论文链接与默认收起的「出处与作者」区（完整引用、作者、第一作者单位全称、DOI、Zotero key）。
 
 ## 数据与复现
 
@@ -764,7 +764,7 @@ The table below shares `data/abbr.json` with the site's Abbreviations section ({
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
 - **Search and sort**: the site supports space-separated multi-term queries and 11 facets (including decade, document type, country/region, affiliation and prolific authors); facets are AND-ed and counts are cross-filtered. The sort control covers year, ID, title, venue, affiliation and first author; the year sort breaks ties within a year by month, day and ID, and card/table views share one sort state that can also be toggled from table headers. IDs follow publication time (year, then month, then day); entries known only by year sit at the end of that year, with date provenance recorded in `data/pubdates.yml`.
-- **Card content**: cards show a curated, expandable paper-specific highlight (not the abstract) and a "Key result" metric line, with a linked title and a `YYYY-MM` badge; the bottom offers a DOI / publisher link and a collapsed "Citation & authors" block (full citation, authors, first affiliation, DOI and Zotero key).
+- **Card content**: cards carry a layer badge (Devices / Arrays / Algorithms / Systems) matching the legend beside the ID, with a 4px top edge in the same color; they show a curated, expandable paper-specific highlight (not the abstract) and a "Key result" metric line, with a linked title and a `YYYY-MM` badge; the bottom offers a DOI / publisher link and a collapsed "Citation & authors" block (full citation, authors, first affiliation, DOI and Zotero key).
 
 ## Data & reproduction
 
