@@ -6,7 +6,9 @@
 
 本索引区分两类条目：**核心（core，153 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，15 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
 
-在线浏览（可搜索、按八个维度筛选含单位与作者，顶部导航可切换中英文）：<https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>
+在线浏览：<https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>（五个锚点区块、11 个筛选维度、8 项排序、卡片／表格双视图，中英双语可切换）
+
+站点导航：[文献清单](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#catalog) · [技术路线矩阵](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#matrix) · [分布与趋势](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#trends) · [术语缩写](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#abbr) · [关于本索引](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#about)
 
 * * *
 
@@ -18,7 +20,9 @@ This repository indexes **168** publications (2016–2026) on phase-time array b
 
 ## 目录
 
+- [Abstract（英文摘要）](#abstract)
 - [索引速览](#索引速览)
+- [站点功能](#站点功能)
 - [相时结构谱系](#相时结构谱系)
 - [延时器件与电路](#延时器件与电路)
 - [阵列架构](#阵列架构)
@@ -26,9 +30,10 @@ This repository indexes **168** publications (2016–2026) on phase-time array b
 - [预编码、斜视抑制与近场](#预编码斜视抑制与近场)
 - [感知定位与系统理论](#感知定位与系统理论)
 - [统计口径](#统计口径)
+- [术语与缩写](#术语与缩写)
 - [文献总表](#文献总表)
 - [收录说明](#收录说明)
-- [贡献方式](#贡献方式)
+- [数据与复现](#数据与复现)
 - [引用](#引用)
 - [许可](#许可)
 
@@ -62,6 +67,20 @@ This repository indexes **168** publications (2016–2026) on phase-time array b
 ![年度增长与累积](assets/fig-cumulative.png)
 
 ![按相时结构的年度构成](assets/fig-structure.png)
+
+* * *
+
+## 站点功能
+
+在线站点把同一份数据组织为五个可跳转区块，所有统计与清单同源，不另设数据源：
+
+1. **文献清单**：11 个筛选维度（层级、相时结构、功能、实现方式、频段、关联度、文献类型、年代、国家／地区、单位、作者）。每个维度点击切换一个取值（再次点击取消），维度间取交集；每行计数在排除本维度后的结果上计算，筛选区显示「已选 N 项」并可一键清除。搜索覆盖题名、作者、单位、出处、编号、双语要点、标签双语名、国家／地区与 Zotero key，多词需同时出现。
+2. **技术路线矩阵**：按器件／阵列／算法／系统四组横向对照编号、年月、频段、相时结构、功能、实现方式与首单位；一篇可跨多层。
+3. **分布与趋势**：四张发现卡与九个纯 CSS 条形面板，全部由页面加载时的数据实时计算；多值维度按标签出现次数计数。
+4. **术语缩写**：38 条双语术语，带搜索框，词表见下节。
+5. **关于本索引**：收录范围、字段口径、数据与复现、引用与许可四面板。
+
+排序提供八个选项：年份与编号可升可降，题名／出处／单位／首作者按字母升序；表格表头点击亦可切换方向。年份排序在同一年内按月、日与编号细排——编号越大越新，因此「年份（新→旧）」时同年内编号也递减。卡片与表格共用排序状态，表头可点击切换；卡片右上角与表格第二列统一显示 `YYYY-MM`（月份不可考时只给年份），卡片内可展开完整出处、作者、第一作者单位、DOI 与 Zotero key。
 
 * * *
 
@@ -352,8 +371,57 @@ This repository indexes **168** publications (2016–2026) on phase-time array b
 | 延时范围 | 原文声明的可编程延时区间。标 † 者为题名或摘要中给出的数值，未与正文核对；无 † 者取自正文。 |
 | 频段 | 优先取原文给出的频率数值并按区间归类；仅作定性表述（“毫米波”“太赫兹”）时按键词归一；跨两个区间记「跨频段」；原文未给出频率且无法归类者记「未限定」。 |
 | 工艺／面积／功耗／位数 | 仅在原文明确给出时填写。**不做推算**，空缺以「—」表示。 |
+| 文献类型 | 由出版方元数据归一为 `journal` / `conference` / `preprint`；同一工作只保留正式版。 |
+| 年代／国家地区 | 年代按发表年份归入 2010s／2020s；国家／地区取第一作者单位的 `cc_en` / `cc_zh`，中国台湾规范表述为「中国台湾」。 |
 | 范围 | `core` 为直接研究相时阵/真时延的工作；`bg` 为提供背景的相关文献。 |
 | 指标定义 | 延迟带宽积 DBP = τ_max × B；延迟分辨率位数 = log2(τ_max/Δτ)；面积效率以 ns/mm² 计；TTD 密度 = N_TTD/N_ant。 |
+
+* * *
+
+## 术语与缩写
+
+下表与在线站点「术语缩写」区共用 `data/abbr.json`，共 38 条，涵盖频段、相时结构、阵列架构与近场等常用术语。
+
+| 缩写 / 术语 | 英文全称与中文释义 |
+|---|---|
+| TTD | True Time Delay（真时延） |
+| TTD line | 真时延线；以传播延迟替代相移实现频率无关指向 |
+| PTA | Phase-Time Array（相时阵） |
+| JPTA | Joint Phase-Time Array（相时联合阵） |
+| DPP | Delay-Phase Precoder（时延-相位预编码） |
+| Phase-only | 纯相移阵列（宽带下作为对照基线） |
+| Quasi-TTD | 准真时延；子集或近似实现真时延效果 |
+| Beam squint | 波束斜视；宽带下不同频点主瓣指向偏移 |
+| Rainbow beam | 彩虹波束；按频率分开指向以覆盖宽带 |
+| Frequency-division beamforming | 频分波束赋形；不同子载波/频段指向不同方向 |
+| Near-field | 近场；需同时刻画角度与距离的辐射区 |
+| Far-field | 远场；可用平面波假设的辐射区 |
+| Fresnel region | 菲涅耳区；近场的主要区域 |
+| Rayleigh distance | 瑞利距离；远近场分界 2D²/λ |
+| ULA | Uniform Linear Array（均匀线阵） |
+| UPA | Uniform Planar Array（均匀面阵） |
+| AoA / AoD | 到达角 / 离开角 |
+| mmWave | 毫米波（约 30–300 GHz） |
+| THz | 太赫兹（约 0.1–10 THz） |
+| Sub-THz | sub-THz（约 100–300 GHz） |
+| RIS | Reconfigurable Intelligent Surface（可重构智能表面） |
+| IRS | Intelligent Reflecting Surface（智能反射面） |
+| Hybrid beamforming | 混合波束赋形；模拟相移与数字基带结合 |
+| Fully digital | 全数字阵列；每个阵元独立射频链 |
+| Phase shifter | 移相器；只改变相位、不随频率补偿时延 |
+| Switched delay line | 开关时延线；用可切换路径长度离散实现 TTD |
+| Switched capacitor | 开关电容延时；以采样保持实现可调延迟 |
+| Slow-wave TL | 慢波传输线；以慢波结构压缩时延线尺寸 |
+| Leaky-wave | 漏波结构；沿传播方向连续辐射并产生频扫 |
+| Photonic TTD | 光子真时延；用光延迟线/波导实现大带宽延迟 |
+| OTTD | Optical True Time Delay（光真时延） |
+| Metasurface | 超表面；亚波长单元调控幅度/相位/群时延 |
+| Group delay | 群时延；相位对频率的负导数 |
+| Delay spread | 时延扩展；多径信道的到达时间离散程度 |
+| ISAC | Integrated Sensing and Communication（通感一体化） |
+| WPT | Wireless Power Transfer（无线传能） |
+| LoS / NLoS | 视距 / 非视距传播 |
+| Zotero key | Zotero 条目键；用于回溯原始文献元数据 |
 
 * * *
 
@@ -541,22 +609,32 @@ This repository indexes **168** publications (2016–2026) on phase-time array b
 - **剔除**：2 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 - **双语**：本文件为中文版，英文版见 [README.en.md](README.en.md)；在线站点右上角可切换中英文，默认按浏览器语言选择。
-- **检索与排序**：支持空格分隔多词搜索与八个维度筛选（含单位与高频作者）；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。编号按发表时间（年 → 月 → 日）升序分配，同年内按月排列；仅知年份的条目排在当年末尾，日期来源见 `data/pubdates.yml`。
-- **卡片内容**：卡片显示逐篇人工核定的一句话「要点」（不直接贴摘要），并在底部给出 DOI／出版方论文链接。
+- **检索与排序**：支持空格分隔多词搜索与 11 个维度筛选（含年代、文献类型、国家／地区、单位与高频作者），维度间取交集、计数交叉过滤；排序下拉提供年份、编号、题名、出处、单位与首作者六个键，年份排序同年内按月、日与编号细排，卡片与表格共用同一状态，表格表头点击亦可切换。编号按发表时间（年 → 月 → 日）升序分配，仅知年份的条目排在当年末尾，日期来源见 `data/pubdates.yml`。
+- **卡片内容**：卡片显示逐篇人工核定、可加长的「要点」（不直接贴摘要）与「关键结果」指标行，题名直达论文，右上角标 `YYYY-MM`；底部给出 DOI／出版方论文链接与默认收起的「出处与作者」区（完整引用、作者、第一作者单位全称、DOI、Zotero key）。
 
-## 贡献方式
+## 数据与复现
 
-数据源在 `data/pta.json`，页面渲染在 `assets/app.js`。新增或修订条目的路径：
+数据源是 `data/pta.json`，页面渲染在 `assets/app.js`，词表在 `data/abbr.json`。新增或修订条目的路径：
 
 ```bash
 python tools/fetch_zotero.py     # 1. 从 Zotero 抓取最新元数据（或 --csv 指定导出文件）
 python tools/fetch_affiliations.py  # 1.5 抓取作者单位（OpenAlex）；单位有变动时才需重跑
-python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet（含 manual_additions.yml）-> data/pta.json
-python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / README.en.md
+python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet -> data/pta.json
+python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / README.en.md（含缩写表）
 python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
 ```
 
-需要修正自动推断时，用 Zotero 条目 key 写入 `data/overrides.yml` 后重跑第 2、3 步；同一工作的多版本合并用 `merge_into` 声明。
+人工覆盖层按用途分文件，均以 Zotero 条目 key 为索引；改动后重跑第 2、3 步即可。不要手改 `README.md`、`README.en.md` 或 `assets/data.js`——它们会在第 3 步被重新生成覆盖：
+
+| 文件 | 作用 |
+|---|---|
+| `data/overrides.yml` | 修正自动推断的字段；同一工作的多版本合并用 `merge_into` 声明 |
+| `data/manual_additions.yml` | 补录不在 Zotero 中但属于本索引范围的论文，走同一清洗与编号流水线 |
+| `data/pubdates.yml` | 补全仅知年份条目的年月／日，来源为 Crossref / OpenAlex / 会期；不猜月份 |
+| `data/summaries.json` | 逐篇人工撰写的双语要点，优先级高于自动摘要 |
+| `data/abbr.json` | 站点与本节共用的中英术语缩写表 |
+
+编号若因补录需要整体后移，运行 `python tools/renumber_ids.py`，再按「build_data → renumber_ids → build_data → build_site」顺序重跑；编号唯一真源是 `data/legacy_ids.json`。
 
 ## 引用
 

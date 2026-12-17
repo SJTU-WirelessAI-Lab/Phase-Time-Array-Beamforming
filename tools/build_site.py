@@ -384,7 +384,9 @@ TEMPLATE_ZH = """# 相时阵波束赋形索引 · Phase Time Array Beamforming: 
 
 本索引区分两类条目：**核心（core，{nc} 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，{nb} 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
 
-在线浏览（可搜索、按八个维度筛选含单位与作者，顶部导航可切换中英文）：<{site}>
+在线浏览：<{site}>（五个锚点区块、11 个筛选维度、8 项排序、卡片／表格双视图，中英双语可切换）
+
+站点导航：[文献清单]({site}#catalog) · [技术路线矩阵]({site}#matrix) · [分布与趋势]({site}#trends) · [术语缩写]({site}#abbr) · [关于本索引]({site}#about)
 
 * * *
 
@@ -396,7 +398,9 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 
 ## 目录
 
+- [Abstract（英文摘要）](#abstract)
 - [索引速览](#索引速览)
+- [站点功能](#站点功能)
 - [相时结构谱系](#相时结构谱系)
 - [延时器件与电路](#延时器件与电路)
 - [阵列架构](#阵列架构)
@@ -404,9 +408,10 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - [预编码、斜视抑制与近场](#预编码斜视抑制与近场)
 - [感知定位与系统理论](#感知定位与系统理论)
 - [统计口径](#统计口径)
+- [术语与缩写](#术语与缩写)
 - [文献总表](#文献总表)
 - [收录说明](#收录说明)
-- [贡献方式](#贡献方式)
+- [数据与复现](#数据与复现)
 - [引用](#引用)
 - [许可](#许可)
 
@@ -427,6 +432,20 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 ![年度增长与累积](assets/fig-cumulative.png)
 
 ![按相时结构的年度构成](assets/fig-structure.png)
+
+* * *
+
+## 站点功能
+
+在线站点把同一份数据组织为五个可跳转区块，所有统计与清单同源，不另设数据源：
+
+1. **文献清单**：11 个筛选维度（层级、相时结构、功能、实现方式、频段、关联度、文献类型、年代、国家／地区、单位、作者）。每个维度点击切换一个取值（再次点击取消），维度间取交集；每行计数在排除本维度后的结果上计算，筛选区显示「已选 N 项」并可一键清除。搜索覆盖题名、作者、单位、出处、编号、双语要点、标签双语名、国家／地区与 Zotero key，多词需同时出现。
+2. **技术路线矩阵**：按器件／阵列／算法／系统四组横向对照编号、年月、频段、相时结构、功能、实现方式与首单位；一篇可跨多层。
+3. **分布与趋势**：四张发现卡与九个纯 CSS 条形面板，全部由页面加载时的数据实时计算；多值维度按标签出现次数计数。
+4. **术语缩写**：{nab} 条双语术语，带搜索框，词表见下节。
+5. **关于本索引**：收录范围、字段口径、数据与复现、引用与许可四面板。
+
+排序提供八个选项：年份与编号可升可降，题名／出处／单位／首作者按字母升序；表格表头点击亦可切换方向。年份排序在同一年内按月、日与编号细排——编号越大越新，因此「年份（新→旧）」时同年内编号也递减。卡片与表格共用排序状态，表头可点击切换；卡片右上角与表格第二列统一显示 `YYYY-MM`（月份不可考时只给年份），卡片内可展开完整出处、作者、第一作者单位、DOI 与 Zotero key。
 
 * * *
 
@@ -491,8 +510,18 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 | 延时范围 | 原文声明的可编程延时区间。标 † 者为题名或摘要中给出的数值，未与正文核对；无 † 者取自正文。 |
 | 频段 | 优先取原文给出的频率数值并按区间归类；仅作定性表述（“毫米波”“太赫兹”）时按键词归一；跨两个区间记「跨频段」；原文未给出频率且无法归类者记「未限定」。 |
 | 工艺／面积／功耗／位数 | 仅在原文明确给出时填写。**不做推算**，空缺以「—」表示。 |
+| 文献类型 | 由出版方元数据归一为 `journal` / `conference` / `preprint`；同一工作只保留正式版。 |
+| 年代／国家地区 | 年代按发表年份归入 2010s／2020s；国家／地区取第一作者单位的 `cc_en` / `cc_zh`，中国台湾规范表述为「中国台湾」。 |
 | 范围 | `core` 为直接研究相时阵/真时延的工作；`bg` 为提供背景的相关文献。 |
 | 指标定义 | 延迟带宽积 DBP = τ_max × B；延迟分辨率位数 = log2(τ_max/Δτ)；面积效率以 ns/mm² 计；TTD 密度 = N_TTD/N_ant。 |
+
+* * *
+
+## 术语与缩写
+
+下表与在线站点「术语缩写」区共用 `data/abbr.json`，共 {nab} 条，涵盖频段、相时结构、阵列架构与近场等常用术语。
+
+{table_abbr}
 
 * * *
 
@@ -511,22 +540,32 @@ This repository indexes **{n}** publications (2016–2026) on phase-time array b
 - **剔除**：{nd} 条非文献条目（附件、网页快照）未计入索引。
 - **单位**：延时以 ps 或 ns 计、频率以 GHz 计、面积以 mm² 计、功耗以 mW 计。
 - **双语**：本文件为中文版，英文版见 [README.en.md](README.en.md)；在线站点右上角可切换中英文，默认按浏览器语言选择。
-- **检索与排序**：支持空格分隔多词搜索与八个维度筛选（含单位与高频作者）；排序下拉提供年份、编号、题名、出处、单位与首作者，卡片与表格共用同一排序状态，表格表头点击亦可切换。编号按发表时间（年 → 月 → 日）升序分配，同年内按月排列；仅知年份的条目排在当年末尾，日期来源见 `data/pubdates.yml`。
-- **卡片内容**：卡片显示逐篇人工核定的一句话「要点」（不直接贴摘要），并在底部给出 DOI／出版方论文链接。
+- **检索与排序**：支持空格分隔多词搜索与 11 个维度筛选（含年代、文献类型、国家／地区、单位与高频作者），维度间取交集、计数交叉过滤；排序下拉提供年份、编号、题名、出处、单位与首作者六个键，年份排序同年内按月、日与编号细排，卡片与表格共用同一状态，表格表头点击亦可切换。编号按发表时间（年 → 月 → 日）升序分配，仅知年份的条目排在当年末尾，日期来源见 `data/pubdates.yml`。
+- **卡片内容**：卡片显示逐篇人工核定、可加长的「要点」（不直接贴摘要）与「关键结果」指标行，题名直达论文，右上角标 `YYYY-MM`；底部给出 DOI／出版方论文链接与默认收起的「出处与作者」区（完整引用、作者、第一作者单位全称、DOI、Zotero key）。
 
-## 贡献方式
+## 数据与复现
 
-数据源在 `data/pta.json`，页面渲染在 `assets/app.js`。新增或修订条目的路径：
+数据源是 `data/pta.json`，页面渲染在 `assets/app.js`，词表在 `data/abbr.json`。新增或修订条目的路径：
 
 ```bash
 python tools/fetch_zotero.py     # 1. 从 Zotero 抓取最新元数据（或 --csv 指定导出文件）
 python tools/fetch_affiliations.py  # 1.5 抓取作者单位（OpenAlex）；单位有变动时才需重跑
-python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet（含 manual_additions.yml）-> data/pta.json
-python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / README.en.md
+python tools/build_data.py       # 2. 清洗、去重、编号、推断 facet -> data/pta.json
+python tools/build_site.py       # 3. 生成 assets/data.js 与 README.md / README.en.md（含缩写表）
 python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
 ```
 
-需要修正自动推断时，用 Zotero 条目 key 写入 `data/overrides.yml` 后重跑第 2、3 步；同一工作的多版本合并用 `merge_into` 声明。
+人工覆盖层按用途分文件，均以 Zotero 条目 key 为索引；改动后重跑第 2、3 步即可。不要手改 `README.md`、`README.en.md` 或 `assets/data.js`——它们会在第 3 步被重新生成覆盖：
+
+| 文件 | 作用 |
+|---|---|
+| `data/overrides.yml` | 修正自动推断的字段；同一工作的多版本合并用 `merge_into` 声明 |
+| `data/manual_additions.yml` | 补录不在 Zotero 中但属于本索引范围的论文，走同一清洗与编号流水线 |
+| `data/pubdates.yml` | 补全仅知年份条目的年月／日，来源为 Crossref / OpenAlex / 会期；不猜月份 |
+| `data/summaries.json` | 逐篇人工撰写的双语要点，优先级高于自动摘要 |
+| `data/abbr.json` | 站点与本节共用的中英术语缩写表 |
+
+编号若因补录需要整体后移，运行 `python tools/renumber_ids.py`，再按「build_data → renumber_ids → build_data → build_site」顺序重跑；编号唯一真源是 `data/legacy_ids.json`。
 
 ## 引用
 
@@ -569,7 +608,9 @@ A literature index for **phase-time array beamforming**: **{n}** works published
 
 Entries come in two scopes: **core ({nc})** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background ({nb})** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
 
-Browse online (searchable, eight facet filters including affiliation and author, Chinese/English toggle in the header): <{site}>
+Browse online: <{site}> (five linked sections, 11 facets, 8 sort keys, card/table views, Chinese/English toggle)
+
+Site map: [Catalog]({site}#catalog) · [Roadmap matrix]({site}#matrix) · [Distribution & trends]({site}#trends) · [Abbreviations]({site}#abbr) · [About]({site}#about)
 
 * * *
 
@@ -581,7 +622,9 @@ Browse online (searchable, eight facet filters including affiliation and author,
 
 ## Contents
 
+- [摘要（中文）](#摘要)
 - [At a glance](#at-a-glance)
+- [Site features](#site-features)
 - [Phase-time structure taxonomy](#phase-time-structure-taxonomy)
 - [Delay devices and circuits](#delay-devices-and-circuits)
 - [Array architectures](#array-architectures)
@@ -589,9 +632,10 @@ Browse online (searchable, eight facet filters including affiliation and author,
 - [Precoding, squint mitigation and near field](#precoding-squint-mitigation-and-near-field)
 - [Sensing, localization and system theory](#sensing-localization-and-system-theory)
 - [Field definitions](#field-definitions)
+- [Abbreviations](#abbreviations)
 - [Full bibliography](#full-bibliography)
 - [Scope and method](#scope-and-method)
-- [Contributing](#contributing)
+- [Data & reproduction](#data--reproduction)
 - [Citation](#citation)
 - [License](#license)
 
@@ -612,6 +656,20 @@ The cross-tabulation below counts entries by year and phase-time structure. "TTD
 ![Entries per year and cumulative total](assets/fig-cumulative-en.png)
 
 ![Yearly composition by phase-time structure](assets/fig-structure-en.png)
+
+* * *
+
+## Site features
+
+The online site organizes the same data into five linked sections; all figures and the catalog share one source:
+
+1. **Catalog** — 11 facets (layer, phase-time structure, function, implementation, band, scope, document type, decade, country/region, affiliation, author). Each facet selects one value at a time (click again to clear) and facets are AND-ed; each count is computed with that facet excluded, with a selected-count badge and a clear button. Search spans titles, authors, affiliations, venues, IDs, bilingual highlights, facet labels, country/region and Zotero keys; all terms must match.
+2. **Roadmap matrix** — four side-by-side tracks (devices, arrays, algorithms, systems) listing ID, year-month, band, structure, function, implementation and first affiliation; one paper may appear in several tracks.
+3. **Distribution & trends** — four finding cards and nine pure-CSS bar panels, all computed live on page load; multi-value facets count tag occurrences.
+4. **Abbreviations** — {nab} bilingual terms with a search box; see the next section.
+5. **About** — four panels on scope, field definitions, data & reproduction, citation & license.
+
+Eight sort options are available: year and ID in both directions, title, venue, affiliation and first author ascending; table headers also toggle direction. Within a year, the year sort compares month, day and ID: a larger ID is newer, so year-descending also puts larger IDs first. Cards and the table share one sort state, and table headers are clickable. The card badge and the table's second column both show `YYYY-MM` (year only when the month is unknown); each card can expand to reveal the full citation, authors, first affiliation, DOI and Zotero key.
 
 * * *
 
@@ -676,7 +734,17 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 | Delay range | The programmable delay span declared in the source. † marks values given in the title or abstract that were not checked against the body text; values without † come from the body text. |
 | Band | Numeric frequencies from the source are preferred and bucketed by range; purely qualitative wording ("mmWave", "THz") is normalized by keyword; spanning two buckets is recorded as "Multi-band"; no frequency and no classifiable wording is recorded as "Unspecified". |
 | Process / area / power / bits | Filled only when the source states them. **No value is imputed**; a dash means not disclosed. |
+| Document type | Normalized from publisher metadata to `journal` / `conference` / `preprint`; only the formal version of a work is kept. |
+| Decade / country | Decades group publication years into 2010s / 2020s; country/region follows the first affiliation's `cc_en` / `cc_zh`, using "Taiwan, China" as the compliant English form. |
 | Metric definitions | Delay-bandwidth product DBP = τ_max × B; delay resolution in bits = log2(τ_max/Δτ); area efficiency in ns/mm²; TTD density = N_TTD/N_ant. |
+
+* * *
+
+## Abbreviations
+
+The table below shares `data/abbr.json` with the site's Abbreviations section ({nab} entries).
+
+{table_abbr}
 
 * * *
 
@@ -695,22 +763,32 @@ Sensing and ISAC work that exploits beam squint as a source of position informat
 - **Excluded**: {nd} non-literature items (attachments, web snapshots) are not indexed.
 - **Units**: delay in ps or ns, frequency in GHz, area in mm², power in mW.
 - **Bilingual**: this file is the English version; the Chinese version is [README.md](README.md). The online site has a ZH/EN toggle at the top right and follows the browser language by default.
-- **Search and sort**: the site supports space-separated multi-term queries and eight facets (including affiliation and prolific authors). The sort control covers year, ID, title, venue, affiliation and first author; card and table views share one sort state, which can also be toggled from table headers. IDs follow publication time (year, then month, then day); entries known only by year sit at the end of that year, with date provenance recorded in `data/pubdates.yml`.
-- **Card content**: cards show a curated, paper-specific Highlights line (not the abstract), plus a DOI / publisher link at the bottom.
+- **Search and sort**: the site supports space-separated multi-term queries and 11 facets (including decade, document type, country/region, affiliation and prolific authors); facets are AND-ed and counts are cross-filtered. The sort control covers year, ID, title, venue, affiliation and first author; the year sort breaks ties within a year by month, day and ID, and card/table views share one sort state that can also be toggled from table headers. IDs follow publication time (year, then month, then day); entries known only by year sit at the end of that year, with date provenance recorded in `data/pubdates.yml`.
+- **Card content**: cards show a curated, expandable paper-specific highlight (not the abstract) and a "Key result" metric line, with a linked title and a `YYYY-MM` badge; the bottom offers a DOI / publisher link and a collapsed "Citation & authors" block (full citation, authors, first affiliation, DOI and Zotero key).
 
-## Contributing
+## Data & reproduction
 
-The data source is `data/pta.json`; rendering lives in `assets/app.js`. To add or revise an entry:
+The data source is `data/pta.json`, rendering lives in `assets/app.js`, and the term list in `data/abbr.json`. To add or revise an entry:
 
 ```bash
 python tools/fetch_zotero.py     # 1. fetch fresh metadata from Zotero (or --csv for an export)
 python tools/fetch_affiliations.py  # 1.5 fetch author affiliations from OpenAlex; rerun only when they change
-python tools/build_data.py       # 2. clean, dedupe, number, infer facets (incl. manual_additions.yml) -> data/pta.json
-python tools/build_site.py       # 3. regenerate assets/data.js, README.md and README.en.md
+python tools/build_data.py       # 2. clean, dedupe, number, infer facets -> data/pta.json
+python tools/build_site.py       # 3. regenerate assets/data.js, README.md and README.en.md (incl. abbreviations)
 python tools/plot_figs.py        # 4. (optional) redraw both Chinese and English figures
 ```
 
-To correct an automatic inference, add an override keyed by the Zotero item key to `data/overrides.yml` and rerun steps 2 and 3; multiple versions of the same work are merged with `merge_into`.
+Manual overlays are keyed by Zotero item key; after editing one, rerun steps 2 and 3. Do not hand-edit `README.md`, `README.en.md` or `assets/data.js` — step 3 regenerates them:
+
+| File | Purpose |
+|---|---|
+| `data/overrides.yml` | Correct inferred fields; merge versions of one work via `merge_into` |
+| `data/manual_additions.yml` | Add in-scope papers absent from Zotero through the same cleaning and numbering pipeline |
+| `data/pubdates.yml` | Supply year-month/day for entries known only by year, sourced from Crossref / OpenAlex / conference dates; months are never guessed |
+| `data/summaries.json` | Hand-written bilingual highlights, taking precedence over generated snippets |
+| `data/abbr.json` | Bilingual abbreviation list shared by the site and this section |
+
+If IDs need to shift after an addition, run `python tools/renumber_ids.py`, then repeat build_data → renumber_ids → build_data → build_site. The single source of truth for IDs is `data/legacy_ids.json`.
 
 ## Citation
 
@@ -746,7 +824,24 @@ Data and code are licensed separately:
 """
 
 
+
+def build_table_abbr(abbr, lang):
+    """由 data/abbr.json 生成 README 缩写表；与站点术语区共用同一词表。"""
+    if lang == "zh":
+        head = ["| 缩写 / 术语 | 英文全称与中文释义 |", "|---|---|"]
+        body = ["| %s | %s |" % (a["abbr"], a["zh"]) for a in abbr]
+    else:
+        head = ["| Abbreviation / term | Full form & Chinese gloss |", "|---|---|"]
+        body = ["| %s | %s |" % (a["abbr"], a["en"]) for a in abbr]
+    return "\n".join(head + body)
+
 def main():
+    # 缩写表是人工维护的静态词表，与 Zotero 数据无关；读不到时给空表，README 与站点都不报错。
+    try:
+        with open(ABBR, "r", encoding="utf-8") as fh:
+            abbr = json.load(fh)
+    except (OSError, ValueError):
+        abbr = []
     d = load()
     R = d["records"]
     S = d["stats"]
@@ -771,7 +866,7 @@ def main():
         vp=S["by_venue_type"].get("preprint", 0),
         ld=S["by_layer"].get("device", 0), la=S["by_layer"].get("array", 0),
         ll=S["by_layer"].get("algorithm", 0), ls=S["by_layer"].get("system", 0),
-        nm=S["dedup_merged"], nd=S["dropped"], url=REPO_URL, site=SITE_URL,
+        nm=S["dedup_merged"], nd=S["dropped"], nab=len(abbr), url=REPO_URL, site=SITE_URL,
     )
 
     out = {}
@@ -790,15 +885,12 @@ def main():
             table_e=build_lit_table(pr, tax, lang),
             table_f=build_lit_table(se, tax, lang),
             table_z=build_table_z(R, lang),
+            table_abbr=build_table_abbr(abbr, lang),
         )
         md = tpl.format(**ctx)
         with open(path, "w", encoding="utf-8") as fh:
             fh.write(md)
         out[lang] = len(md)
-
-    # 缩写表是人工维护的静态词表，与 Zotero 数据无关；读不到就给空表，站点不会报错。
-    with open(ABBR, "r", encoding="utf-8") as fh:
-        abbr = json.load(fh)
 
     payload = {
         "meta": d["meta"],
