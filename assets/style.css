@@ -633,3 +633,139 @@ footer.site {
   .flabel { flex-basis: 100%; padding-top: 0; }
   .grid { grid-template-columns: 1fr; }
 }
+
+
+/* ================= 扩展区块：矩阵 / 趋势 / 缩写 / 关于 =================
+   沿用交大红主色；浅底区块只做背景区分，不引入新色系。 */
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 28px; }
+.btn {
+  display: inline-block; padding: 9px 15px; border-radius: 8px;
+  border: 1px solid var(--line-strong); background: #fff; color: var(--ink);
+  font-size: 13px; font-weight: 600; text-decoration: none;
+  transition: transform .12s, border-color .15s, box-shadow .15s;
+}
+.btn:hover { transform: translateY(-1px); border-color: var(--accent); color: var(--accent-deep); text-decoration: none; box-shadow: var(--shadow-sm); }
+.btn-primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn-primary:hover { background: var(--accent-deep); color: #fff; }
+
+.facet-hint { margin: 10px 0 0; font-size: 12px; color: var(--ink-3); }
+.active-count { font-size: 12.5px; color: var(--ink-2); margin: 0 8px; }
+.active-count b { color: var(--accent); }
+
+.legend-line { display: flex; flex-wrap: wrap; gap: 14px; margin: 18px 0 14px; font-size: 12.5px; color: var(--ink-2); }
+.tdot { display: inline-flex; align-items: center; gap: 6px; }
+.tdot::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--line-strong); }
+.tdot.t-device::before { background: #a5121a; }
+.tdot.t-array::before { background: #c8161e; }
+.tdot.t-algorithm::before { background: #0f6e56; }
+.tdot.t-system::before { background: #7a5a1e; }
+.tdot.t-core::before { background: var(--accent); }
+.tdot.t-bg::before { background: var(--line-strong); }
+
+.major-section { padding: 8px 0 34px; }
+.major-section.alt { background: var(--bg-soft); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding-top: 34px; }
+.major-section .section-head { padding-top: 34px; }
+.major-section.alt .section-head { padding-top: 0; }
+
+/* 卡片左侧沿层级着色，与图例一一对应 */
+.card { position: relative; }
+.card::before { content: ""; position: absolute; left: 0; top: 0; bottom: 0; width: 3px; border-radius: var(--radius) 0 0 var(--radius); background: var(--line); }
+.card.layer-device::before { background: #a5121a; }
+.card.layer-array::before { background: #c8161e; }
+.card.layer-algorithm::before { background: #0f6e56; }
+.card.layer-system::before { background: #7a5a1e; }
+.card h3 a { color: inherit; text-decoration: none; }
+.card h3 a:hover { color: var(--accent); text-decoration: underline; }
+.metrics .lbl, .summary .lbl { color: var(--ink-3); font-weight: 650; margin-right: 6px; }
+
+.card details.more { font-size: 12.5px; color: var(--ink-2); }
+.card details.more summary { cursor: pointer; color: var(--ink-3); font-weight: 600; list-style: none; }
+.card details.more summary::-webkit-details-marker { display: none; }
+.card details.more summary::before { content: "▸ "; color: var(--accent); }
+.card details.more[open] summary::before { content: "▾ "; }
+.more-body { display: grid; gap: 4px; margin-top: 7px; padding: 9px 11px; border-radius: 8px; background: var(--bg-soft); }
+.more-body p { margin: 0; line-height: 1.55; overflow-wrap: anywhere; }
+.more-body .lbl { display: inline-block; min-width: 88px; color: var(--ink-3); font-weight: 650; }
+
+/* 技术路线矩阵 */
+.mx-group + .mx-group { margin-top: 30px; }
+.mx-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 10px; margin-bottom: 10px; }
+.mx-head h3 { margin: 0; font-size: 16px; font-weight: 680; display: flex; align-items: center; gap: 8px; }
+.mx-head h3::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--line-strong); }
+.mx-head.g-device h3::before { background: #a5121a; }
+.mx-head.g-array h3::before { background: #c8161e; }
+.mx-head.g-algorithm h3::before { background: #0f6e56; }
+.mx-head.g-system h3::before { background: #7a5a1e; }
+.mx-head .cnt { font-family: var(--mono); font-size: 11.5px; color: var(--accent); background: var(--accent-soft); padding: 2px 8px; border-radius: 6px; }
+.mx-head p { margin: 0; flex: 1 1 320px; font-size: 12.5px; color: var(--ink-3); }
+.mx-note { margin: 14px 0 0; font-size: 12.5px; color: var(--ink-3); text-align: right; }
+.matrix-wrap { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); overflow: hidden; }
+.matrix-scroll { overflow-x: auto; max-height: 560px; overflow-y: auto; }
+table.matrix { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.matrix th, table.matrix td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; line-height: 1.5; }
+table.matrix th { position: sticky; top: 0; background: var(--bg-tint); color: var(--ink-2); font-size: 12px; font-weight: 650; white-space: nowrap; }
+table.matrix tr:last-child td { border-bottom: 0; }
+table.matrix td.mx-name { min-width: 280px; max-width: 430px; }
+table.matrix td:last-child { min-width: 130px; }
+table.matrix td.mx-name .code { font-family: var(--mono); font-size: 11px; color: var(--accent); margin-right: 7px; }
+table.matrix td.mx-name .yr { font-family: var(--mono); font-size: 11px; color: var(--ink-3); margin-left: 7px; }
+table.matrix td.mx-name a { color: var(--ink); text-decoration: none; }
+table.matrix td.mx-name a:hover { color: var(--accent); text-decoration: underline; }
+
+/* 分布与趋势 */
+.findings { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-bottom: 20px; }
+.finding { background: #fff; border: 1px solid var(--line); border-left: 4px solid var(--accent); border-radius: var(--radius); padding: 16px 18px; box-shadow: var(--shadow-sm); }
+.finding.alt { border-left-color: #0f6e56; }
+.finding.warn { border-left-color: #7a5a1e; }
+.finding .fnum { font-size: 26px; font-weight: 720; line-height: 1.15; letter-spacing: -.02em; }
+.finding .fnum small { font-size: 13px; color: var(--ink-3); margin-left: 3px; font-weight: 500; }
+.finding h4 { margin: 3px 0 5px; font-size: 13.5px; font-weight: 680; }
+.finding p { margin: 0; font-size: 12.5px; color: var(--ink-2); line-height: 1.55; }
+.dist-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(360px, 1fr)); gap: 16px; }
+.dist-panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; box-shadow: var(--shadow-sm); }
+.dist-panel h3 { margin: 0 0 4px; font-size: 14px; font-weight: 680; }
+.dist-panel .sub { margin: 0 0 12px; font-size: 12px; color: var(--ink-3); }
+.dist-row { display: grid; grid-template-columns: 132px 1fr 38px; align-items: center; gap: 9px; margin-bottom: 6px; font-size: 12.3px; }
+.dist-label { color: var(--ink-2); text-align: right; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dist-bar { height: 9px; border-radius: 5px; background: var(--bg-tint); overflow: hidden; }
+.dist-fill { display: block; height: 100%; border-radius: 5px; background: var(--accent); opacity: .85; }
+.dist-fill.f-device { background: #a5121a; }
+.dist-fill.f-array { background: #c8161e; }
+.dist-fill.f-algorithm { background: #0f6e56; }
+.dist-fill.f-system { background: #7a5a1e; }
+.dist-num { font-family: var(--mono); font-size: 11.5px; color: var(--ink-3); text-align: right; font-variant-numeric: tabular-nums; }
+
+/* 缩写表 */
+.abbr-tools { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-bottom: 14px; }
+#abbr-search { flex: 0 1 360px; min-width: 220px; border: 1px solid var(--line-strong); border-radius: 8px; padding: 9px 12px; font: inherit; font-size: 13px; }
+#abbr-search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px rgba(200, 22, 30, .08); }
+.abbr-count { font-size: 12.5px; color: var(--ink-3); }
+table.abbr { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+table.abbr th, table.abbr td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+table.abbr th { position: sticky; top: 0; background: var(--bg-tint); font-size: 12px; color: var(--ink-2); }
+table.abbr td:first-child { width: 180px; font-family: var(--mono); font-weight: 600; color: var(--accent-deep); }
+table.abbr tr:last-child td { border-bottom: 0; }
+.abbr-none { color: var(--ink-3); }
+
+/* 关于 / 页脚 */
+.about-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; padding-bottom: 12px; }
+.about-grid .panel { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px 22px; box-shadow: var(--shadow-sm); }
+.about-grid .panel h3 { margin: 0 0 8px; font-size: 15px; font-weight: 680; }
+.about-grid .panel p { margin: 0 0 8px; font-size: 12.8px; color: var(--ink-2); line-height: 1.65; }
+.about-grid .panel ul { margin: 8px 0 0; padding-left: 18px; }
+.about-grid .panel li { font-size: 12.5px; color: var(--ink-2); line-height: 1.65; margin-bottom: 3px; }
+.about-grid code { font-family: var(--mono); font-size: 11.8px; background: var(--bg-tint); padding: 1px 4px; border-radius: 4px; }
+.about-grid a, .foot-links a { color: var(--accent-deep); text-decoration: none; }
+.about-grid a:hover, .foot-links a:hover { text-decoration: underline; }
+.foot-links { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0 8px; font-size: 12.5px; }
+.foot-copy { margin: 0; font-size: 12px; color: var(--ink-3); }
+
+@media (max-width: 720px) {
+  .hero-actions { gap: 8px; }
+  .btn { padding: 8px 12px; font-size: 12.5px; }
+  .legend-line { gap: 10px; }
+  .dist-grid { grid-template-columns: 1fr; }
+  .dist-row { grid-template-columns: 100px 1fr 32px; }
+  .about-grid { grid-template-columns: 1fr; }
+  .mx-note { text-align: left; }
+}

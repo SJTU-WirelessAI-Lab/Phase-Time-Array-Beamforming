@@ -16,6 +16,7 @@ SRC = os.path.join(ROOT, "data", "pta.json")
 README_ZH = os.path.join(ROOT, "README.md")
 README_EN = os.path.join(ROOT, "README.en.md")
 DATAJS = os.path.join(ROOT, "assets", "data.js")
+ABBR = os.path.join(ROOT, "data", "abbr.json")
 REPO_URL = "https://github.com/SJTU-WirelessAI-Lab/Phase-Time-Array-Beamforming"
 SITE_URL = "https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/"
 
@@ -795,6 +796,10 @@ def main():
             fh.write(md)
         out[lang] = len(md)
 
+    # 缩写表是人工维护的静态词表，与 Zotero 数据无关；读不到就给空表，站点不会报错。
+    with open(ABBR, "r", encoding="utf-8") as fh:
+        abbr = json.load(fh)
+
     payload = {
         "meta": d["meta"],
         "taxonomy": d["taxonomy"],
@@ -803,6 +808,9 @@ def main():
     with open(DATAJS, "w", encoding="utf-8") as fh:
         fh.write("window.PTA_DATA = ")
         json.dump(payload, fh, ensure_ascii=False, separators=(",", ":"))
+        fh.write(";\n")
+        fh.write("window.PTA_ABBR = ")
+        json.dump(abbr, fh, ensure_ascii=False, separators=(",", ":"))
         fh.write(";\n")
 
     print("[ok] README.md %d chars, %d records" % (out["zh"], len(R)))
