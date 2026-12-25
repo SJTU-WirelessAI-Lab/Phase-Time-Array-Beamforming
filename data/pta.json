@@ -361,8 +361,8 @@
    "2026": 35
   },
   "by_venue_type": {
-   "journal": 111,
-   "conference": 50,
+   "journal": 110,
+   "conference": 51,
    "preprint": 12
   },
   "by_layer": {
@@ -413,9 +413,9 @@
    "IEEE TCOM": 8,
    "IEEE WCL": 7,
    "IEEE ICC": 6,
+   "IEEE WCNC": 5,
    "IEEE Commun. Mag.": 4,
    "IEEE TCAS-I": 4,
-   "IEEE WCNC": 4,
    "IEEE CL": 4,
    "IEEE Access": 4
   },
@@ -8423,15 +8423,15 @@
    ],
    "first_author": "Mr Chenhao Luo",
    "first_affiliation": "Shanghai Jiao Tong University",
-   "venue": "IEEE Wireless Communications and Networking Conference",
-   "venue_short": "IEEE Wireless Communicatio…",
-   "venue_type": "journal",
+   "venue": "2025 IEEE Wireless Communications and Networking Conference (WCNC)",
+   "venue_short": "IEEE WCNC",
+   "venue_type": "conference",
    "year": 2025,
    "month": 3,
    "day": 1,
    "sort_date": "2025-03-01",
-   "doi": "",
-   "url": "",
+   "doi": "10.1109/WCNC61545.2025.10978809",
+   "url": "https://doi.org/10.1109/WCNC61545.2025.10978809",
    "abstract": "Integrated sensing and communications (ISAC) has attracted great attention in recent years. Thanks to the large available bandwidth and large antenna array, terahertz (THz) ISAC has the potential to achieve high range and angle resolution for wireless sensing. Considering the cost and complexity of implementing THz radio frequency (RF) chains, analog beamforming with a single RF chain is a more practical choice. However, due to the extremely narrow THz beamwidth, the timedivision sweeping for angle estimation may lead to unacceptable overhead. Therefore, how to achieve efﬁcient angle estimation under a single RF chain is a challenging problem. In this paper, we leverage the ThzPrism architecture to enhance the angle coverage, which can spread the beams at different subcarriers in different directions. We show that the angle and range estimations are coupled under the ThzPrism architecture. To this end, a joint angle and range estimation problem is formulated. By utilizing the sparse feature of target distribution, a multi-measurement vector (MMV) compressed sensing algorithm is proposed to resolve this problem. Moreover, to reduce the complexity of the algorithm, we leverage the beam-spreading feature of ThzPrism to partition the whole angle coverage area into many small subareas, which can effectively reduce the dimension of the original compressed sensing problem. The effectiveness of our proposed scheme is validated by simulation results, which show a better performance of both angle and range estimations than the existing scheme.",
    "scope": "core",
    "verified": "meta",
@@ -8450,7 +8450,7 @@
    "metrics_auto": [],
    "summary_zh": "在单射频链 THz 通感一体中借用 ThzPrism 把子载波波束铺向不同方向，避免窄波束时分扫描的巨开销；指出该架构下角度与距离估计存在耦合，并据此设计高效联合估计算法。",
    "summary_en": "Uses ThzPrism in single-RF-chain THz ISAC to spread subcarrier beams and avoid costly narrow-beam sweeping; identifies angle-range estimation coupling under this architecture and designs an efficient joint estimator.",
-   "notes": "",
+   "notes": "原 Zotero 条目误录为期刊（publicationTitle 仅写会议全称、itemType=journalArticle）且缺 DOI；据 IEEE Xplore 更正为 WCNC 2025（2025-03-24～27，意大利米兰，pp. 1–6）会议论文",
    "zotero_collections": [
     "TTD",
     "ISAC, Sensing & Localization"

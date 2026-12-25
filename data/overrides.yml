@@ -1,7 +1,7 @@
 # 人工覆盖层：构建时优先级最高，用于修正自动推断。
 # 键及 merge_into 目标均使用 Zotero 条目 key。
-# 可覆盖字段：scope / title / venue / venue_short / year / month / notes /
-#             first_affiliation / facets / metrics
+# 可覆盖字段：scope / title / venue / venue_short / venue_type / year / month / doi / url / notes /
+#             summary_zh / summary_en / first_affiliation / verified / facets / metrics
 # drop: true            剔除该条（误收）
 # merge_into: <key>     并入另一条（同一工作的会议版/arXiv 版），源条不再单独计数
 
@@ -282,3 +282,12 @@ IXY4YQN5:   # T160
 QXYDV32Z:   # T032
   merge_into: 3UKE33JC
   merge_note: "同组同第一作者（Chung-Ching Lin），同为 4 阵元 800 MHz 带宽 TTD 空间信号处理器；会议版并入 JSSC 2022 期刊版"
+
+# ---- 出处更正（2026-12-26）----
+WBCY5PKI:   # T104
+  venue: "2025 IEEE Wireless Communications and Networking Conference (WCNC)"
+  venue_short: "IEEE WCNC"
+  venue_type: conference
+  doi: "10.1109/WCNC61545.2025.10978809"
+  url: "https://doi.org/10.1109/WCNC61545.2025.10978809"
+  notes: "原 Zotero 条目误录为期刊（publicationTitle 仅写会议全称、itemType=journalArticle）且缺 DOI；据 IEEE Xplore 更正为 WCNC 2025（2025-03-24～27，意大利米兰，pp. 1–6）会议论文"

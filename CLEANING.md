@@ -298,3 +298,11 @@ ORCID 0000-0002-4494-499X、IEEE Xplore 作者页与期刊页面。**未发现�
 - **单位与中文名**：新增阿米尔卡比尔理工大学、谢里夫理工大学、韩国科学技术院、三星研究院、忠南大学、英特尔、苹果公司、崇实大学 8 条机构中文名，写入 `data/institutions_zh.yml`（该表顺手按名称排序）。
 - **要点与摘要**：5 条均在 `override` 内给出 `summary_zh` / `summary_en`（中文要约 120–170 字，英文对应），含实测关键指标；摘要取自出版商页，未逐字核对全文，`verified` 保持 `meta`。
 - **版本**：`assets/data.js?v=14`、`assets/app.js?v=21`；`style.css` 未改动。README 双语、`data/pta.json`、`data/legacy_ids.json`、`data/affiliations.json`、四张分布/累积图均由脚本重建。
+
+
+## 十九、出处更正：T104 改为 WCNC 2025 会议论文（2026-12-26）
+
+- **问题**：T104（`WBCY5PKI`，Luo & Tang，THz ISAC 单射频链联合角度-距离估计）的 Zotero 原始条目被著录为 `journalArticle`，`publicationTitle` 只写了会议全称，导致文献类型误判为期刊、短名被截断为「IEEE Wireless Communicatio…」，且缺 DOI。
+- **更正**：在 `data/overrides.yml` 新增 `WBCY5PKI` 条目：`venue` 改为 `2025 IEEE Wireless Communications and Networking Conference (WCNC)`，`venue_short` 改为 `IEEE WCNC`，`venue_type` 改为 `conference`，补 DOI `10.1109/WCNC61545.2025.10978809`（URL 用 DOI 链接）。依据：IEEE Xplore 文档 10978809，2025-03-24 发表，Milan, Italy，pp. 1–6。出版月份沿用 `data/pubdates.yml` 的 `2025-03`（会期 2025-03-24～27），与其他 WCNC 条目的记月惯例一致。
+- **生成器**：`tools/build_data.py` 的 override 可覆盖字段新增 `venue_type` / `doi` / `url`（此前无法改这几项），`data/overrides.yml` 顶部字段注释同步更新。
+- **影响**：文献类型统计期刊 111→110、会议 50→51（预印本 12 不变）；T104 在各表补上 DOI 链接，`data/review.csv` 不再标 `doi` 缺失。`assets/data.js?v=15`；`app.js` 与 `style.css` 未改动。

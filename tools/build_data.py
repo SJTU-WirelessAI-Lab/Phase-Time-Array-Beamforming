@@ -905,7 +905,8 @@ def build(args):
         }
 
         # 人工覆盖层
-        for k in ("scope", "title", "venue", "venue_short", "year", "month", "notes",
+        for k in ("scope", "title", "venue", "venue_short", "venue_type", "year",
+                  "month", "doi", "url", "notes",
                   "summary_zh", "summary_en", "first_affiliation", "verified"):
             if k in o:
                 rec[k] = o[k]

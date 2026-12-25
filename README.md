@@ -42,7 +42,7 @@ This repository indexes **173** publications (2016–2026) on phase-time array b
 ## 索引速览
 
 - 条目总数 **173**（核心 158 / 背景 15），时间跨度 **2016 – 2026**，覆盖 **11** 个年份。
-- 出处类型：期刊 **111** 篇、会议 **50** 篇、预印本 **12** 篇。
+- 出处类型：期刊 **110** 篇、会议 **51** 篇、预印本 **12** 篇。
 - 层级分布：器件与电路 **39** 篇、阵列架构 **16** 篇、算法与处理 **106** 篇、系统与理论 **43** 篇（一篇可跨层，故合计大于总数）。
 - 高频出处：IEEE TWC(19)、arXiv(12)、IEEE JSSC(11)、IEEE JSAC(10)、IEEE TCOM(8)、IEEE WCL(7)。
 - 高产首作者：Veljko Boljanovic(5)、Dang Qua Nguyen(3)、Qiuyan Xu(3)、Ish Kumar Jain(3)、Aditya Wadaskar(3)、Ibrahim Pehlivan(3)。
@@ -344,7 +344,7 @@ This repository indexes **173** publications (2016–2026) on phase-time array b
 | [T100](https://ieeexplore.ieee.org/document/10934783/?arnumber=10934783&tag=1) | 2025 | Xiangrong Wang et al. | 北京航空航天大学（中国）等 4 家 | Wideband Near-Field Integrated Sensing and Communications: A hybrid precoding perspective | 不涉及 | 未限定 | IEEE SPM |
 | [T101](https://jeit.ac.cn/en/article/doi/10.11999/JEIT240789) | 2025 | H. a. O. Wanming et al. | 郑州大学（中国）等 3 家 | Fast Sensing Method Based on Beam Squint and Beam Split of Terahertz Reflective Intelligent Surfaces | 纯时延阵 | THz | 电子与信息学报 |
 | [T103](https://ieeexplore.ieee.org/document/10931777/?arnumber=10931777&tag=1) | 2025 | Qiuyan Xu et al. | 华盛顿州立大学（美国）等 3 家 | A TTD-Based Fast Precise Localization Enabled by Passive–Active Signal Combiner With Negative-Capacitance Stabilized RAMP | 纯时延阵 | sub-6 GHz | IEEE JSSC |
-| T104 | 2025 | Mr Chenhao Luo & Dr Aimin Tang | 上海交通大学（中国） | An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With Single RF Chain | 纯相移（对照） | THz | IEEE Wireless Communicatio… |
+| [T104](https://doi.org/10.1109/WCNC61545.2025.10978809) | 2025 | Mr Chenhao Luo & Dr Aimin Tang | 上海交通大学（中国） | An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With Single RF Chain | 纯相移（对照） | THz | IEEE WCNC |
 | [T108](https://ieeexplore.ieee.org/document/10811819/) | 2025 | Wenhao Wang et al. | 华东师范大学（中国）等 4 家 | Optimal Resource Allocation Design for Wideband Integrated Sensing and Communication Systems | 纯时延阵 | 未限定 | IEEE TWC |
 | [T111](https://ieeexplore.ieee.org/document/10983769/) | 2025 | Aditya Wadaska et al. | 加州大学洛杉矶分校（美国）等 2 家 | Demonstration of Fast OTA Chirp-Based Beam Training Using Analog TTD Array with Millimeter Wave Testbed for Applications in Radar Systems | 纯时延阵 | 毫米波 | IEEE CICC |
 | [T112](https://ieeexplore.ieee.org/document/10845820/) | 2025 | Gui Zhou et al. | 埃尔朗根-纽伦堡大学（德国）等 3 家 | Radar Rainbow Beams for Wideband mmWave Communication: Beam Training and Tracking | 纯时延阵 | 毫米波 | IEEE JSAC |
@@ -540,7 +540,7 @@ This repository indexes **173** publications (2016–2026) on phase-time array b
 | [T101](https://jeit.ac.cn/en/article/doi/10.11999/JEIT240789) | 2025 | Fast Sensing Method Based on Beam Squint and Beam Split of Terahertz Reflective Intelligent Surfaces | H. a. O. Wanming et al. | 电子与信息学报 2025 | [10.11999/JEIT240789](https://doi.org/10.11999/JEIT240789) | core |
 | [T102](https://ieeexplore.ieee.org/document/10786241/) | 2025 | Near-Field Wideband Beam Training Based on Distance-Dependent Beam Split | Tianyue Zheng et al. | IEEE TWC 2025 | [10.1109/TWC.2024.3507795](https://doi.org/10.1109/TWC.2024.3507795) | core |
 | [T103](https://ieeexplore.ieee.org/document/10931777/?arnumber=10931777&tag=1) | 2025 | A TTD-Based Fast Precise Localization Enabled by Passive–Active Signal Combiner With Negative-Capacitance Stabilized RAMP | Qiuyan Xu et al. | IEEE JSSC 2025 | [10.1109/JSSC.2025.3546958](https://doi.org/10.1109/JSSC.2025.3546958) | core |
-| T104 | 2025 | An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With Single RF Chain | Mr Chenhao Luo & Dr Aimin Tang | IEEE Wireless Communicatio… 2025 | — | core |
+| [T104](https://doi.org/10.1109/WCNC61545.2025.10978809) | 2025 | An Efficient Joint Angle and Range Estimation Scheme for THz ISAC Systems With Single RF Chain | Mr Chenhao Luo & Dr Aimin Tang | IEEE WCNC 2025 | [10.1109/WCNC61545.2025.10978809](https://doi.org/10.1109/WCNC61545.2025.10978809) | core |
 | [T105](https://ieeexplore.ieee.org/document/10961432/) | 2025 | Delay-Phase Optimization for Hybrid Precoding in WideBand Massive MIMO System* | T Siva Kumar et al. | IEEE ICVADV 2025 | [10.1109/ICVADV63329.2025.10961432](https://doi.org/10.1109/ICVADV63329.2025.10961432) | core |
 | [T106](https://ieeexplore.ieee.org/document/10914514/?arnumber=10914514) | 2025 | Fast 3D Beam Training with True-Time-Delay Arrays in Wideband Millimeter-Wave Systems | Aditya Wadaskar et al. | IEEE TWC 2025 | [10.1109/TWC.2025.3546157](https://doi.org/10.1109/TWC.2025.3546157) | core |
 | [T107](https://ieeexplore.ieee.org/document/10978711/) | 2025 | Frequency-Dependent Beamforming for Hybrid Near-Far Field Communications Through Joint Phase-Time Arrays | Yeyue Cai et al. | IEEE WCNC 2025 | [10.1109/WCNC61545.2025.10978711](https://doi.org/10.1109/WCNC61545.2025.10978711) | core |
