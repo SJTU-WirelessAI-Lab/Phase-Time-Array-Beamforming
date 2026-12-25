@@ -237,3 +237,191 @@ MAN00007:
     affiliations:
       - {name: Princeton University, cc: US, type: education, first: true}
       - {name: University of California San Diego, cc: US, type: education}
+
+MAN00008:
+  itemType: journalArticle
+  title: "An 8–16 GHz Low-Loss Variation 125 ps Active Trombone True Time Delay Cell"
+  authors:
+    - A. Besharati Rad
+    - M. Ghazizadeh
+    - Ali Medi
+  venue: IEEE Microwave and Wireless Technology Letters
+  date: "2026-12-01"
+  doi: 10.1109/LMWT.2026.3693945
+  url: https://doi.org/10.1109/LMWT.2026.3693945
+  abstract: |
+    Proposes a wideband 8–16 GHz 125 ps trombone true time delay (TTD) cell in 0.18-μm CMOS.
+    The trombone implementation provides a positive gain slope that compensates the increasing
+    insertion loss versus frequency of other TTD cells in a delay chain, realised with a
+    center-tapped all-pass network (APN) whose input-to-center transfer function is designed
+    for loss compensation. Combined with a previously introduced 5-bit delay chain the cell
+    reaches 250 ps maximum delay with a flat S21 magnitude profile; measured delay error is
+    within ±5 ps over 8–16 GHz and the 5-bit chain achieves 4.6 ps RMS delay error with
+    better than −0.37 dB/GHz gain slope. The chip occupies 1.46×1.75 mm² active area and
+    draws 27 mA from a 3.3 V supply.
+  override:
+    venue_short: IEEE MWTL
+    scope: core
+    facets:
+      layer: [device]
+      function: [delay_circuit]
+      pt_mode: ttd_only
+      delay_impl: [var_line, lc]
+      band: cmwave
+    notes: "0.18 μm CMOS 有源长号式（trombone）TTD 单元：中心抽头全通网络提供正增益斜率以补偿延时链插损，8–16 GHz 单胞 125 ps，配 5 bit 链最大 250 ps、时延误差 ±5 ps，芯片 1.46×1.75 mm²、3.3 V 下 27 mA"
+    summary_zh: "在 8–16 GHz 提出有源长号式真时延单元：把中心抽头全通网络嵌入延时路径，使单元具备正增益斜率，以抵消多级延时链随频率上升的插损；0.18 μm CMOS 实测单胞 125 ps、带内时延误差优于 ±5 ps，接入 5 bit 延时链后最大 250 ps，S21 幅度平坦，5 bit 链 RMS 时延误差 4.6 ps。"
+    summary_en: "An active trombone true-time-delay cell at 8–16 GHz embeds a center-tapped all-pass network so the element exhibits a positive gain slope that compensates the rising insertion loss of a delay chain. In 0.18-μm CMOS the cell delivers 125 ps with ±5 ps delay error over 8–16 GHz, and a 5-bit chain reaches 250 ps with flat S21 and 4.6 ps RMS delay error."
+    affiliations:
+      - {name: Amirkabir University of Technology, cc: IR, type: education, first: true}
+      - {name: Sharif University of Technology, cc: IR, type: education}
+
+MAN00009:
+  itemType: journalArticle
+  title: "Joint Phase Shift and True Time Delay-Based 57–71 GHz Transmit Beamformer With a ±25° Squint-Free Beam Scanning Range"
+  authors:
+    - Kyung Pil Jung
+    - J. Kim
+  venue: IEEE Microwave and Wireless Technology Letters
+  date: "2026-12-01"
+  doi: 10.1109/LMWT.2026.3697975
+  url: https://doi.org/10.1109/LMWT.2026.3697975
+  abstract: |
+    Presents a two-element broadband squint-free beamformer operating at 57–71 GHz based on
+    a joint phase shift (PS) and true time delay (TTD) array with frequency-dependent phase
+    shifts. A novel switchless tunable coupled all-pass network (CAPN) is introduced at the
+    intermediate frequency band as the TTD, occupying 0.14×0.12 mm², providing up to 6 ps
+    maximum TTD with measured insertion loss below 3 dB over 14–28 GHz. The beamformer IC is
+    assembled with a dipole antenna-in-package (AiP); it improves beam direction accuracy by
+    up to 7° and keeps radiated power loss below 3.2 dB, giving a ±25° squint-free scanning
+    range.
+  override:
+    venue_short: IEEE MWTL
+    scope: core
+    facets:
+      layer: [device, array]
+      function: [delay_circuit, squint_mitigation]
+      pt_mode: joint_phase_time
+      delay_impl: [lc]
+      band: mmwave
+    notes: "57–71 GHz 两阵元无斜视发射波束赋形：中频段无开关可调耦合全通网络（CAPN）TTD（14–28 GHz 内最大 6 ps、插损 <3 dB，核心 0.14×0.12 mm²）与频变相移联合，配封装天线实现 ±25° 无斜视扫描"
+    summary_zh: "面向 57–71 GHz 提出相移与真时延联合的两阵元发射波束赋形器：在中频用无开关可调耦合全通网络实现宽带低损 TTD（14–28 GHz 内最大 6 ps、插损低于 3 dB），以频变相移配合 TTD 补偿阵列斜视，结合封装天线（AiP）实测将波束指向精度最多提升 7°，实现 ±25° 无斜视扫描。"
+    summary_en: "A two-element 57–71 GHz transmit beamformer combines frequency-dependent phase shift with true time delay: a switchless tunable coupled all-pass network at IF provides up to 6 ps TTD with under 3 dB loss over 14–28 GHz in 0.14×0.12 mm². The joint PS/TTD control improves beam pointing accuracy by up to 7° and, with a dipole antenna-in-package, keeps radiated loss below 3.2 dB for ±25° squint-free scanning."
+    affiliations:
+      - {name: Korea Advanced Institute of Science and Technology, cc: KR, type: education, first: true}
+      - {name: Samsung Research, cc: KR, type: company}
+      - {name: Chungnam National University, cc: KR, type: education}
+
+MAN00010:
+  itemType: journalArticle
+  title: "A 110–135 GHz Ultracompact True Time Delay With Low Delay Variation in 22-nm CMOS FDSOI"
+  authors:
+    - Yu-Qi Liu
+    - Peter Baumgartner
+    - Hua Wang
+  venue: IEEE Microwave and Wireless Technology Letters
+  date: "2026-12-01"
+  doi: 10.1109/LMWT.2026.3700708
+  url: https://doi.org/10.1109/LMWT.2026.3700708
+  abstract: |
+    Presents an ultracompact true time delay (TTD) circuit operating at 110–135 GHz for D-band
+    phased-array systems with combined phase shift and time delay to mitigate beam squinting.
+    Capacitor-loaded transmission lines serve as delay-enhanced unit cells that inherently
+    absorb switch parasitics and remove bulky matching networks; proper selection of design
+    variables improves tolerance to loading-capacitance variation for calibration lightness,
+    and strategically arranged unit cells simplify layout and scale with uniform delay steps.
+    Fabricated in 22-nm CMOS silicon-on-insulator technology, the prototype achieves 10.33 ps
+    relative delay in a 0.06 mm² core with 13.2% delay variation and 19.6 dB insertion loss,
+    offering superior delay density for hybrid phase-shift/time-delay D-band beamformers.
+  override:
+    venue_short: IEEE MWTL
+    scope: core
+    facets:
+      layer: [device]
+      function: [delay_circuit]
+      pt_mode: ttd_only
+      delay_impl: [slow_wave_tl]
+      band: subthz
+    notes: "22 nm CMOS FDSOI 110–135 GHz 超紧凑 TTD：电容加载传输线作延时增强单元并吸收开关寄生，核心 0.06 mm²、相对延时 10.33 ps、延时波动 13.2%、插损 19.6 dB"
+    summary_zh: "面向 D 波段相时混合阵列，在 110–135 GHz 用 22 nm CMOS FDSOI 实现超紧凑真时延单元：以电容加载传输线作为延时增强单元并天然吸收开关寄生电容，省去匹配网络；合理选取设计变量提升对负载电容波动的容忍度以减轻校准负担，核心面积仅 0.06 mm²，相对延时 10.33 ps、延时波动 13.2%、插损 19.6 dB，延时密度优于同期方案。"
+    summary_en: "A D-band true-time-delay unit at 110–135 GHz in 22-nm CMOS FDSOI uses capacitor-loaded transmission lines as delay-enhanced cells that absorb switch parasitics without matching networks. Careful choice of design variables relaxes calibration sensitivity, and the prototype occupies a 0.06 mm² core with 10.33 ps relative delay, 13.2% delay variation and 19.6 dB insertion loss, giving superior delay density for hybrid phase-shift/time-delay arrays."
+    affiliations:
+      - {name: ETH Zurich, cc: CH, type: education, first: true}
+      - {name: Intel, cc: DE, type: company}
+
+MAN00011:
+  itemType: journalArticle
+  title: "Dual-Path Reactance Cell Theory and Its Application to a 6-bit K-Band True-Time-Delay Circuit"
+  authors:
+    - Soo-Sung Kim
+    - Changkun Park
+  venue: "IEEE Transactions on Circuits and Systems I: Regular Papers"
+  date: "2026-10-01"
+  doi: 10.1109/TCSI.2026.3692512
+  url: https://doi.org/10.1109/TCSI.2026.3692512
+  abstract: |
+    Presents a 6-bit true-time-delay circuit for wideband phased-array beamforming and
+    proposes a dual-path reactance cell theory that enables systematic design of compact,
+    low-loss small-delay elements. The theory gives closed-form design rules to obtain
+    initial component values from target reactances and establishes a feasibility condition
+    deciding whether a given delay requirement can be realised with single-pole double-throw
+    switches. Applying it to small-delay cells reduces switch count and insertion loss.
+    Transmission-line and artificial-transmission-line structures are used for medium and
+    large delay cells, and a folded layout minimises chip area while suppressing coupling.
+    Fabricated in 65-nm CMOS with a die size of 1.02×0.84 mm², the circuit measures a maximum
+    insertion loss of 14.8 dB over 21–25 GHz with RMS group-delay error and gain error below
+    1.06 ps and 1.15 dB.
+  override:
+    venue_short: IEEE TCAS-I
+    scope: core
+    facets:
+      layer: [device]
+      function: [delay_circuit]
+      pt_mode: ttd_only
+      delay_impl: [switched_line, slow_wave_tl]
+      band: cmwave
+    notes: "6 bit K 波段 TTD 芯片：双路径电抗单元理论给出由目标电抗闭式求初始元件值的规则与单刀双掷开关可实现性判据；中/大延时分别用传输线与人工传输线，65 nm CMOS、21–25 GHz，最大插损 14.8 dB，RMS 群时延误差 1.06 ps"
+    summary_zh: "提出双路径电抗单元理论：由目标电抗闭式求出初始元件值，并给出单刀双掷开关能否实现给定延时量的可行性判据，把该理论用于小延时单元可同时减少开关数与插损。基于该理论在 65 nm CMOS 实现 6 bit K 波段（21–25 GHz）真时延电路，中、大延时单元分别采用传输线与人工传输线并折叠布局，芯片 1.02×0.84 mm²，最大插损 14.8 dB，RMS 群时延误差与增益误差分别低于 1.06 ps 与 1.15 dB。"
+    summary_en: "Proposes a dual-path reactance cell theory that yields closed-form initial component values from target reactances and a feasibility condition for single-pole double-throw switch realisation, cutting switch count and insertion loss in small-delay cells. A 6-bit K-band (21–25 GHz) true-time-delay circuit in 65-nm CMOS uses transmission lines and artificial transmission lines for medium and large delays with a folded layout, measuring 1.02×0.84 mm², 14.8 dB maximum insertion loss, and RMS group-delay and gain errors below 1.06 ps and 1.15 dB."
+    affiliations:
+      - {name: Soongsil University, cc: KR, type: education, first: true}
+
+MAN00012:
+  itemType: journalArticle
+  title: "A 2–32 GHz RF Spectrum-Sensing Front End Based on a Programmable Phase-Delay Array"
+  authors:
+    - Li-Wen Zhong
+    - Mei-Jun Tian
+    - Woo-Ram Lee
+  venue: IEEE Journal of Solid-State Circuits
+  date: "2026-12-01"
+  doi: 10.1109/JSSC.2026.3744891
+  url: https://doi.org/10.1109/JSSC.2026.3744891
+  abstract: |
+    Presents a 2–32 GHz RF spectrum-sensing front end that employs a programmable
+    phase-delay array for energy-efficient broadband spectrum sensing. Inspired by the
+    beam-steering principle of phased-array receivers, the architecture steers a
+    pencil-like bandpass response across frequency by exploiting frequency-dependent
+    interference in a phase-delay array built from digitally controlled broadband phase
+    shifters and true-time-delay lines. The passband peak frequency is linearly controlled
+    with a 5-bit broadband digital phase shifter based on a vector modulator, and a
+    distributed negative conductance with RC degeneration compensates the frequency-dependent
+    loss of the broadband delay line with negligible dispersion. A ten-element array is
+    fabricated in GlobalFoundries 22-nm FDX within 5 mm²; the prototype scans 2–32 GHz with
+    an average 1.2 GHz frequency step, achieving 3.4 GHz (4.1 GHz with amplitude tapering)
+    average resolution bandwidth and 11.7 dB (21.7 dB) sidelobe suppression, 14 dB noise
+    figure and 101 mW DC power.
+  override:
+    venue_short: IEEE JSSC
+    scope: core
+    facets:
+      layer: [device, array]
+      function: [hardware_sys]
+      pt_mode: joint_phase_time
+      delay_impl: [slow_wave_tl]
+      band: multi
+    notes: "2–32 GHz 可编程相位-延时阵列频谱感知前端：10 阵元宽带相移器+真时延线使窄带通响应随频率扫描，5 bit 矢量调制器相移、平均步进 1.2 GHz，22 nm FDX、5 mm²、101 mW，平均 RBW 3.4 GHz、旁瓣抑制 11.7 dB"
+    summary_zh: "把相控阵波束扫描思路用于接收机：用 5 bit 矢量调制器宽带相移器与真时延线构成 10 阵元相位-延时阵列，利用其频率相关干涉使笔形带通响应随频率线性移动，实现 2–32 GHz 射频频谱感知；分布式负电导加 RC 退化补偿宽带延时线的频率相关损耗，22 nm FDX 工艺、5 mm²、101 mW，扫描范围 2–32 GHz 内平均分辨率带宽 3.4 GHz（加幅度加权 4.1 GHz）、旁瓣抑制 11.7 dB（21.7 dB），噪声系数 14 dB。"
+    summary_en: "Applies phased-array beam steering to a receiver: a 10-element phase-delay array of 5-bit vector-modulator phase shifters and true-time-delay lines steers a pencil-shaped bandpass response across frequency for 2–32 GHz spectrum sensing, with distributed negative conductance and RC degeneration compensating the delay line's frequency-dependent loss. Fabricated in 22-nm FDX within 5 mm², it consumes 101 mW and achieves 3.4 GHz (4.1 GHz with amplitude tapering) average resolution bandwidth, 11.7 dB (21.7 dB) sidelobe suppression and 14 dB noise figure."
+    affiliations:
+      - {name: Apple, cc: US, type: company, first: true}
+      - {name: University of Illinois Urbana-Champaign, cc: US, type: education}

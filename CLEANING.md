@@ -285,3 +285,16 @@ ORCID 0000-0002-4494-499X、IEEE Xplore 作者页与期刊页面。**未发现�
 - **着色**：`assets/style.css` 把 `.card::before` 从左侧 3px 竖条改为顶部 4px 全宽色条；`.layer-badge.l-*` 与顶边共用 `--layer-*` 变量。
 - **图例同步**：图例从「小色块 + 文字」改为实心胶囊，与卡片徽章同款同色（核心文献交大红、背景文献浅灰深字）；改色仍只需改 `:root` 的变量。
 - **版本**：`app.js?v=20`、`style.css?v=18`；README 双语模板的「卡片内容」同步描述，重建后 `assets/data.js` 无变化。
+
+
+## 十八、2026-12 补录五篇器件与芯片工作（2026-12-25）
+
+- **新增条目**：按「最新上线」补录 5 篇 2026-10/12 的 TTD 器件与芯片论文，均经人工核定 facet，写入 `data/manual_additions.yml`（`MAN00008`–`MAN00012`），编号经 `renumber_ids.py` 重排为 `T169`–`T173`，总记录 173 条（核心 158 / 背景 15）。
+  - `T172`（MAN00008）8–16 GHz 有源长号式 TTD 单元（0.18 μm CMOS，IEEE MWTL 2026-12）：`layer=device`、`function=delay_circuit`、`pt_mode=ttd_only`、`delay_impl=[var_line, lc]`、`band=cmwave`。
+  - `T173`（MAN00009）57–71 GHz 相移+真时延联合发射波束赋形器（IEEE MWTL 2026-12）：`layer=[device, array]`、`function=[delay_circuit, squint_mitigation]`、`pt_mode=joint_phase_time`、`delay_impl=[lc]`、`band=mmwave`。
+  - `T170`（MAN00010）110–135 GHz 22 nm CMOS FDSOI 超紧凑 TTD（IEEE MWTL 2026-12）：`layer=device`、`function=delay_circuit`、`pt_mode=ttd_only`、`delay_impl=[slow_wave_tl]`、`band=subthz`。
+  - `T171`（MAN00012）2–32 GHz 可编程相位-延时阵列频谱感知前端（IEEE JSSC 2026-12）：`layer=[device, array]`、`function=[hardware_sys]`、`pt_mode=joint_phase_time`、`delay_impl=[slow_wave_tl]`、`band=multi`。
+  - `T169`（MAN00011）6 bit K 波段双路径电抗单元 TTD 电路（IEEE TCAS-I 2026-10）：`layer=device`、`function=delay_circuit`、`pt_mode=ttd_only`、`delay_impl=[switched_line, slow_wave_tl]`、`band=cmwave`。
+- **单位与中文名**：新增阿米尔卡比尔理工大学、谢里夫理工大学、韩国科学技术院、三星研究院、忠南大学、英特尔、苹果公司、崇实大学 8 条机构中文名，写入 `data/institutions_zh.yml`（该表顺手按名称排序）。
+- **要点与摘要**：5 条均在 `override` 内给出 `summary_zh` / `summary_en`（中文要约 120–170 字，英文对应），含实测关键指标；摘要取自出版商页，未逐字核对全文，`verified` 保持 `meta`。
+- **版本**：`assets/data.js?v=14`、`assets/app.js?v=21`；`style.css` 未改动。README 双语、`data/pta.json`、`data/legacy_ids.json`、`data/affiliations.json`、四张分布/累积图均由脚本重建。

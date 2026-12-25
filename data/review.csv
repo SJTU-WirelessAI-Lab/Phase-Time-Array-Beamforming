@@ -161,9 +161,14 @@ T159,RJ65ZC8G,IEEE WCL,2026,,band?,Deep Learning-Based TTD Hybrid Beamforming fo
 T160,IDQ885C8,IEEE TVT,2026,,pt_mode?;band?,Beyond Beam Sweeping: One-Shot Satellite Acquisition With Doppler-Aware Rainbow
 T161,EX57M3XE,IEEE Access,2026,,band?,Two-Stage High-Resolution AoA Estimation with Rainbow Beams
 T162,K9ZEDWF9,npj Wireless Technol.,2026,,pt_mode?;band?,Wireless wavefront shaping for non-coherent few-shot near-field localization
-T163,D8FTSHLY,2026 29th International Wo…,2026,,band?,Homomorphic Directional Beamforming for Analog True-Time-Delay Arrays with Param
-T164,F7L6XSSZ,IEEE CL,2026,,,Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Link
-T165,HS4RSYQL,IEEE Commun. Mag.,2026,,pt_mode?;band?,"Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Appli"
-T166,NXEQFDX7,arXiv,2026,,band?,Phase-Time Array Enabled Multistatic Sensing with Multi-Level Fusion for UAV Loc
-T167,8HBG472G,IEEE TSP,2026,,pt_mode?,Subarray-Based Fast Beam Management for Wideband MIMO Systems
-T168,4PBJEP7V,IEEE IoT-J,2026,,band?,TTD-assisted Hybrid Beamfocusing for Near-Field Wideband Integrated Sensing and
+T163,MAN00011,IEEE TCAS-I,2026,,,Dual-Path Reactance Cell Theory and Its Application to a 6-bit K-Band True-Time-
+T164,D8FTSHLY,2026 29th International Wo…,2026,,band?,Homomorphic Directional Beamforming for Analog True-Time-Delay Arrays with Param
+T165,F7L6XSSZ,IEEE CL,2026,,,Pose-Aware CVaR-Certified Delay-Phase Precoding for Near-Field Wideband THz Link
+T166,HS4RSYQL,IEEE Commun. Mag.,2026,,pt_mode?;band?,"Rainbow Beamforming for Wideband LEO Satellite Communications: Principles, Appli"
+T167,NXEQFDX7,arXiv,2026,,band?,Phase-Time Array Enabled Multistatic Sensing with Multi-Level Fusion for UAV Loc
+T168,8HBG472G,IEEE TSP,2026,,pt_mode?,Subarray-Based Fast Beam Management for Wideband MIMO Systems
+T169,4PBJEP7V,IEEE IoT-J,2026,,band?,TTD-assisted Hybrid Beamfocusing for Near-Field Wideband Integrated Sensing and
+T170,MAN00010,IEEE MWTL,2026,,,A 110–135 GHz Ultracompact True Time Delay With Low Delay Variation in 22-nm CMO
+T171,MAN00012,IEEE JSSC,2026,,,A 2–32 GHz RF Spectrum-Sensing Front End Based on a Programmable Phase-Delay Arr
+T172,MAN00008,IEEE MWTL,2026,,,An 8–16 GHz Low-Loss Variation 125 ps Active Trombone True Time Delay Cell
+T173,MAN00009,IEEE MWTL,2026,,,Joint Phase Shift and True Time Delay-Based 57–71 GHz Transmit Beamformer With a
