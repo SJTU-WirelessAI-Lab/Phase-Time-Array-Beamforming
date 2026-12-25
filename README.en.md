@@ -1,12 +1,17 @@
 # Phase Time Array Beamforming: An Index
 
+> [!IMPORTANT]
+> **Browse online (web version recommended)**
+>
+> **[sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/)**
+>
+> Five linked sections, 11 facets, 8 sort keys, card/table views, Chinese/English toggle; the Markdown tables below are the static version.
+
 [中文](README.md) ｜ **English**
 
 A literature index for **phase-time array beamforming**: **173** works published between **2016** and **2026**, each normalized to publication date, first author, first-author affiliation, hardware layer (device / array / algorithm / system), phase-time structure, delay implementation, operating band and the hardware metrics disclosed in the source, with a full citation.
 
 Entries come in two scopes: **core (158)** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background (15)** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
-
-Browse online: <https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/> (five linked sections, 11 facets, 8 sort keys, card/table views, Chinese/English toggle)
 
 Site map: [Catalog](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#catalog) · [Roadmap matrix](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#matrix) · [Distribution & trends](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#trends) · [Abbreviations](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#abbr) · [About](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#about)
 

@@ -378,13 +378,18 @@ def slim(r):
 # ---------------------------------------------------------------- README
 TEMPLATE_ZH = """# 相时阵波束赋形索引 · Phase Time Array Beamforming: An Index
 
+> [!IMPORTANT]
+> **在线浏览（建议优先使用网页版）**
+>
+> **[sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming]({site})**
+>
+> 五个锚点区块、11 个筛选维度、8 项排序、卡片／表格双视图，中英双语可切换；下文 Markdown 表格为静态版本。
+
 **中文** ｜ [English](README.en.md)
 
 面向**相时阵（phase-time array）波束赋形**的文献索引：系统汇编 **{y0}–{y1}** 年间公开发表的 **{n}** 篇工作，统一给出**发表时间、首作者、所在单位、所在层级（器件／阵列／算法／系统）、相时结构、延时实现方式、工作频段**与**已披露的硬件指标**，并附完整文献出处。
 
 本索引区分两类条目：**核心（core，{nc} 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，{nb} 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
-
-在线浏览：<{site}>（五个锚点区块、11 个筛选维度、8 项排序、卡片／表格双视图，中英双语可切换）
 
 站点导航：[文献清单]({site}#catalog) · [技术路线矩阵]({site}#matrix) · [分布与趋势]({site}#trends) · [术语缩写]({site}#abbr) · [关于本索引]({site}#about)
 
@@ -602,13 +607,18 @@ python tools/plot_figs.py        # 4.（可选）重绘中英两套统计图
 
 TEMPLATE_EN = """# Phase Time Array Beamforming: An Index
 
+> [!IMPORTANT]
+> **Browse online (web version recommended)**
+>
+> **[sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming]({site})**
+>
+> Five linked sections, 11 facets, 8 sort keys, card/table views, Chinese/English toggle; the Markdown tables below are the static version.
+
 [中文](README.md) ｜ **English**
 
 A literature index for **phase-time array beamforming**: **{n}** works published between **{y0}** and **{y1}**, each normalized to publication date, first author, first-author affiliation, hardware layer (device / array / algorithm / system), phase-time structure, delay implementation, operating band and the hardware metrics disclosed in the source, with a full citation.
 
 Entries come in two scopes: **core ({nc})** — work that directly studies phase-time arrays or true-time delay (TTD), whether device, circuit, architecture, algorithm or system; and **background ({nb})** — related wideband, millimetre-wave, THz and phased-array literature that supplies context and is excluded from core counts.
-
-Browse online: <{site}> (five linked sections, 11 facets, 8 sort keys, card/table views, Chinese/English toggle)
 
 Site map: [Catalog]({site}#catalog) · [Roadmap matrix]({site}#matrix) · [Distribution & trends]({site}#trends) · [Abbreviations]({site}#abbr) · [About]({site}#about)
 

@@ -1,12 +1,17 @@
 # 相时阵波束赋形索引 · Phase Time Array Beamforming: An Index
 
+> [!IMPORTANT]
+> **在线浏览（建议优先使用网页版）**
+>
+> **[sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/)**
+>
+> 五个锚点区块、11 个筛选维度、8 项排序、卡片／表格双视图，中英双语可切换；下文 Markdown 表格为静态版本。
+
 **中文** ｜ [English](README.en.md)
 
 面向**相时阵（phase-time array）波束赋形**的文献索引：系统汇编 **2016–2026** 年间公开发表的 **173** 篇工作，统一给出**发表时间、首作者、所在单位、所在层级（器件／阵列／算法／系统）、相时结构、延时实现方式、工作频段**与**已披露的硬件指标**，并附完整文献出处。
 
 本索引区分两类条目：**核心（core，158 篇）**为直接研究相时阵／真时延（TTD）的器件、架构、算法与系统工作；**背景（bg，15 篇）**为宽带毫米波、太赫兹与相控阵的相关文献，提供问题背景，不计入核心统计。
-
-在线浏览：<https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/>（五个锚点区块、11 个筛选维度、8 项排序、卡片／表格双视图，中英双语可切换）
 
 站点导航：[文献清单](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#catalog) · [技术路线矩阵](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#matrix) · [分布与趋势](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#trends) · [术语缩写](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#abbr) · [关于本索引](https://sjtu-wirelessai-lab.github.io/Phase-Time-Array-Beamforming/#about)
 
